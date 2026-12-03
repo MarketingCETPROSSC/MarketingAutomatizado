@@ -1,0 +1,13 @@
+---
+name: reporte-diario
+description: Genera el reporte de costo por conversación de las campañas de Meta Ads y señala las que superan los límites. Usar cuando se pida un reporte de campañas.
+---
+
+# Reporte diario
+
+1. Consultar en Windsor.ai (conector `facebook`, cuenta `593147022047303`): campaign, campaign_status, adsset_optimization_goal, spend, impressions, link_clicks, actions_onsite_conversion_messaging_conversation_started_7d.
+2. Indicar el periodo exacto y advertir que el día en curso está incompleto.
+3. Calcular costo por conversación = gasto / conversaciones. Separar por marca y por tipo de optimización.
+4. Marcar `REVISAR` según `reglas/aprobacion-y-gasto.md`.
+5. Conversaciones no son matrículas: no afirmar rentabilidad sin datos de ventas.
+6. Guardar el reporte como archivo nuevo en Drive. No modificar campañas.
