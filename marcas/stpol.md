@@ -73,6 +73,7 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 - [ ] Celulares de Alex y Lidia
 - [ ] Asesor de convalidación y dueño del número 51902463838 (sus campañas mencionan a Maira y a Alex)
 - [ ] Asesores del grupo `presencial`
-- [ ] Campañas de referencia para `presencial` y `convalidacion`
+- [ ] Campaña de referencia para `general`
+- [ ] ID de los formularios de `presencial` y `convalidacion`
 - [ ] Confirmar si existe el grupo `titulacion` (Lidia); no tiene subcarpeta en Drive
 - [ ] Logo

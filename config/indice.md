@@ -14,23 +14,24 @@ Asesores: [marcas/stpol.md](../marcas/stpol.md)
 
 | Estado | Grupo | Configuración | Archivo | Campaña de referencia | Para qué |
 |---|---|---|---|---|---|
-| INACTIVA | general | general | [Stpol-config-general.md](Stpol-config-general.md) | `PAOLO-CARLOS-STPOL-TODOS-1` | Cursos, todo el Perú, 18 a 65 años |
-| INACTIVA | general | regional | [Stpol-config-regional.md](Stpol-config-regional.md) | `PAOLO-CARLOS-STPOL-TODOS-2` | Cursos, regiones seleccionadas, 22 a 65 años |
+| INACTIVA | convalidacion | convalidacion | [Stpol-config-convalidacion.md](Stpol-config-convalidacion.md) | `YANI-FORMULARIO-STPOL-CONVALIDACIONES-EDUCACION` | Formulario, todo el Perú. Incompleta: falta el ID del formulario |
+| INACTIVA | presencial | presencial | [Stpol-config-presencial.md](Stpol-config-presencial.md) | `YANI-FORMULARIO-STPOL-PRESENCIAL-AYACUCHO` | Formulario, Ayacucho. Incompleta: falta el ID del formulario |
 
-Grupos sin configuración: `presencial`, `convalidacion`.
+Grupos sin configuración: `general`.
 
 ## SantaFe
 Asesores: [marcas/santa-fe.md](../marcas/santa-fe.md)
 
 | Estado | Grupo | Configuración | Archivo | Campaña de referencia | Para qué |
 |---|---|---|---|---|---|
-| INACTIVA | titulacion | titulacion | [SantaFe-config-titulacion.md](SantaFe-config-titulacion.md) | por elegir | Incompleta |
+| INACTIVA | titulacion | titulacion | [SantaFe-config-titulacion.md](SantaFe-config-titulacion.md) | `PAOLO-INES-SANTA-FE-TODOS-1` | WhatsApp, todo el Perú, 18 a 65 años |
+| INACTIVA | certificacion | certificacion | [SantaFe-config-certificacion.md](SantaFe-config-certificacion.md) | `PAOLO-INES-SANTA-FE-TODOS-3-CERTIFICATE` | WhatsApp, regiones seleccionadas, 22 a 65 años |
 
-Grupos sin configuración: `certificacion`, `convalidacion`.
+Grupos sin configuración: `convalidacion`.
 
 ## Cintdel
 Asesores: [marcas/cintdel.md](../marcas/cintdel.md)
 
 | Estado | Grupo | Configuración | Archivo | Campaña de referencia | Para qué |
 |---|---|---|---|---|---|
-| INACTIVA | general | general | [Cintdel-config-general.md](Cintdel-config-general.md) | por elegir | Incompleta |
+| INACTIVA | general | general | [Cintdel-config-general.md](Cintdel-config-general.md) | `YANI-FORMULARIO-CINTDEL` | Formulario, todo el Perú. Incompleta: falta el ID del formulario |

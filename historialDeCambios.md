@@ -4,6 +4,20 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-03 12:24 — Configuraciones desde cinco campañas de referencia
+
+**Nuevo**
+- `config/Stpol-config-convalidacion.md`, `config/Stpol-config-presencial.md`, `config/Cintdel-config-general.md`: de formulario; incompletas, falta el ID del formulario.
+- `config/SantaFe-config-titulacion.md`, `config/SantaFe-config-certificacion.md`: de WhatsApp.
+
+**Eliminado por la persona usuaria**
+- Configuraciones anteriores, entre ellas `Stpol-config-general.md` y `Stpol-config-regional.md`. Siguen en el commit `66eac70`.
+
+**Modificado**
+- `config/indice.md`: filas nuevas, todas `INACTIVA`.
+- `.claude/skills/` (2), `reglas/revision-antes-de-publicar.md`, `plantillas/config-campana.md`: admiten campañas de formulario y la sección "Revisar antes de usar".
+- `marcas/` (pendientes) y `paraElUsuario.md`.
+
 ## 2026-12-03 12:02 — Carpetas de Drive por marca y grupo
 
 **Modificado**

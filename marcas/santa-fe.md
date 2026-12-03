@@ -69,6 +69,6 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 - [ ] Confirmar si se puede usar el logo del Ministerio de Educación que aparece en varias piezas
 - [ ] Confirmar a qué marca pertenece el 51976344774
 - [ ] Celulares de Lidia y AngelaAcevedo
-- [ ] Campañas de referencia para `titulacion` y `certificacion`
+- [ ] Campaña de referencia para `convalidacion`
 - [ ] Confirmar la página de Facebook (en la configuración)
 - [ ] Logo

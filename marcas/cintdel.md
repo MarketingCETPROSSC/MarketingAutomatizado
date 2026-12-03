@@ -48,5 +48,6 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 - [ ] 4 flyers o videos
 - [ ] Identidad, números de la marca y cursos
 - [ ] Asesores, celulares y grupos
-- [ ] Campaña de referencia y página de Facebook (en `config/Cintdel-config-general.md`)
+- [ ] ID del formulario y confirmar la página de Facebook (en `config/Cintdel-config-general.md`)
+- [ ] Confirmar si el 51941092442, que aparece en su anuncio, es de la marca o de un asesor
 - [ ] Logo

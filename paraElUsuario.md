@@ -16,10 +16,11 @@ MarketingAutomatizado/
 │   └── revision-antes-de-publicar.md ⚪  → controles de cada flyer
 ├── config/
 │   ├── indice.md ✏️                     → eliges la configuración ACTIVA
-│   ├── Stpol-config-general.md 🔸       → cursos, todo el Perú
-│   ├── Stpol-config-regional.md 🔸      → cursos, por regiones
-│   ├── SantaFe-config-titulacion.md 🔸  → incompleta
-│   └── Cintdel-config-general.md 🔸     → incompleta
+│   ├── Stpol-config-convalidacion.md 🔸   → formulario; falta su ID
+│   ├── Stpol-config-presencial.md 🔸      → formulario, Ayacucho; falta su ID
+│   ├── SantaFe-config-titulacion.md 🔸    → WhatsApp
+│   ├── SantaFe-config-certificacion.md 🔸 → WhatsApp
+│   └── Cintdel-config-general.md 🔸       → formulario; falta su ID
 ├── marcas/
 │   ├── stpol.md ✏️                      → asesores, cursos y carpetas de flyers
 │   ├── santa-fe.md ✏️                   → lo mismo para SantaFe
@@ -77,7 +78,7 @@ CAMPAÑA    Stpol-Carlos-20261203-general-01        → marca, asesor, fecha, gr
 ## Para qué nos ayuda
 
 - **Crear más rápido:** una plantilla sirve para todos los asesores del grupo.
-- **Partir de algo que ya funciona:** la de Stpol sale de una campaña que iba a S/0.52 por conversación el 2026-12-03.
+- **Partir de una campaña elegida:** cada configuración se copia de una campaña de Meta que tú señalas.
 - **Reducir errores de número:** el botón y el enlace usan el celular del mismo asesor.
 - **Ordenar:** los nombres muestran marca, asesor, fecha y grupo.
 - **Comparar:** resultados por asesor, grupo y flyer.

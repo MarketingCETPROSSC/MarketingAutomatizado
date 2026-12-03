@@ -10,9 +10,9 @@ description: Crea en pausa campañas de Meta Ads, una por asesor de venta y grup
 3. En la carpeta de Drive de la marca, abrir la subcarpeta llamada igual que el grupo. Si no existe o el grupo está bloqueado en la ficha, no crear ese grupo e informarlo. Listar todas sus imágenes y videos directos y ordenarlos por fecha de subida (`createdTime`), no de modificación: esta cambia al compartir un archivo.
 4. Leer el contenido de cada candidata y descartar duplicados. Tomar las 4 más recientes que pasen la revisión; si se descarta una, decirlo.
 5. Si faltan piezas, asesor, celular o página: no crear; informar lo que falta.
-6. Tomar título y texto de la configuración y reemplazar `{CELULAR}` por el celular del asesor. Comprobar que no quede `{CELULAR}`, un enlace `w.app` ni el número de otra persona.
+6. Tomar título y texto de la configuración y reemplazar `{CELULAR}` (con 51, sin espacios) y `{CELULAR_LEGIBLE}` (sin 51, en grupos de tres) por el celular del asesor. Mostrar los puntos de "Revisar antes de usar" y no seguir sin una decisión sobre cada uno. Comprobar que no quede `{CELULAR`, un enlace `w.app` ni el número de otra persona.
 7. Mostrar el resumen (campañas por asesor y grupo, celulares, piezas, texto final, segmentación, presupuesto diario por campaña y total) y esperar aprobación, salvo que el pedido ya apruebe ese lote.
-8. Crear campaña, conjunto y 4 anuncios con `status: paused`. En `whatsapp_phone_number` va el celular del asesor, nunca el número de la marca.
+8. Crear campaña, conjunto y 4 anuncios con `status: paused`. Si la configuración es de WhatsApp, en `whatsapp_phone_number` va el celular del asesor, nunca el número de la marca. Si es de formulario, el conjunto no lleva WhatsApp y cada anuncio usa el `lead_gen_form_id` de la configuración; los formularios no llegan solos al asesor, así que avisar quién los atenderá.
 9. Si una acción pide `confirmation_token`, no confirmarla sin aprobación.
 10. Si un paso falla o no se sabe si se creó, no repetirlo a ciegas: consultar primero.
 11. Meta es el registro de lo creado. Informar los identificadores y agregar las campañas a la hoja de control; si no se puede actualizar, decirlo.
