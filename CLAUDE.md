@@ -6,9 +6,13 @@ Instrucciones de trabajo para crear campañas de Meta Ads de tres marcas: STPOL,
 
 1. `reglas/aprobacion-y-gasto.md`
 2. `reglas/revision-antes-de-publicar.md`
-3. `config/configuracion-estandar.md`
-4. `marcas/<marca>.md`
+3. `config/indice.md` y solo la configuración marcada `ACTIVA` de la marca
+4. `marcas/<marca>.md` (datos y asesores)
 5. La skill de la tarea en `.claude/skills/`
+
+Se crea una campaña por asesor de venta, con el nombre `Marca-NombreAsesor-AAAAMMDD`. El número impreso en las piezas es de la marca; el botón de WhatsApp usa el celular del asesor.
+
+Las fichas de marca siguen la estructura de `plantillas/ficha-marca.md`.
 
 ## Dónde está cada cosa
 

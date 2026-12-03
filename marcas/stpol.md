@@ -1,24 +1,57 @@
-# STPOL
+# Stpol
 
-- Nombre en las piezas: STPOL Instituto Técnico Empresarial. Una pieza dice "Centro Técnico Empresarial": confirmar el nombre oficial.
-- Lema: "Tu primer paso a la superación".
-- Página de Facebook usada en campañas: `498748840211226`.
-- Carpetas en Drive: `FLAYERES STPOL` (`16xjS30ZHu7-Qz4j9S0LzSLWtxrUt3Ios`) y `FALYERES CONVALIDACION - AUXILAIR DE EDUCACION` (`1UbPBz-iSz-XpbbPY-RXkQgaqbfTfOMUV`).
+## 1. Identidad en anuncios
+| Dato | Valor |
+|---|---|
+| Código de marca (para nombres) | `Stpol` |
+| Nombre que se usa en anuncios | STPOL Instituto Técnico Empresarial (`POR CONFIRMAR`: una pieza dice "Centro Técnico Empresarial") |
+| Lema | Tu primer paso a la superación |
+| Autorización que se puede mencionar | `POR CONFIRMAR`: las piezas de convalidación dicen "visado por la UGEL Huamanga" |
 
-## WhatsApp
-| Número | Origen | Estado |
+## 2. Números de la marca (impresos en las piezas)
+No son destino del botón de WhatsApp.
+
+| Número | En qué piezas aparece |
+|---|---|
+| 51987289910 | Cursos |
+| 51976344774 | Convalidación de Auxiliar de Educación |
+
+## 3. Asesores de venta (destino del botón de WhatsApp)
+Cada asesor `ACTIVO` recibe su propia campaña. Estados: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
+
+| Asesor | Celular | Estado | Observación |
+|---|---|---|---|
+| Alex | | POR CONFIRMAR | Sus campañas usaron 51987289910, que es número de la marca |
+| Carlos | 51940975802 | POR CONFIRMAR | Tomado de nombres de campaña |
+| Renato | 51979132715 | POR CONFIRMAR | Tomado de nombres de campaña |
+| Milagros | 51959703336 | POR CONFIRMAR | Tomado de nombres de campaña |
+| Lidia | | POR CONFIRMAR | Sus campañas usaron números de marca |
+
+## 4. Carpetas de piezas en Drive
+| Carpeta | ID | Contenido |
 |---|---|---|
-| 51987289910 | Flyers de cursos y campañas con "Alex" | Usado en campañas |
-| 51940975802 | Campañas con "Carlos" | Usado en campañas |
-| 51979132715 | Campañas con "Renato" | Usado en campañas |
-| 51959703336 | Campañas con "Milagros" | Usado en campañas |
-| 51976344774 | Flyers de convalidación | **Sin usar en campañas consultadas: confirmar asesor y vínculo con la página** |
+| FLAYERES STPOL | `16xjS30ZHu7-Qz4j9S0LzSLWtxrUt3Ios` | Cursos |
+| FALYERES CONVALIDACION - AUXILAIR DE EDUCACION | `1UbPBz-iSz-XpbbPY-RXkQgaqbfTfOMUV` | Convalidación |
 
-La relación número–asesor se dedujo de los nombres de campaña. Confirmar.
+## 5. Oferta
+| Línea | Precio o promoción | Duración | Estado |
+|---|---|---|---|
+| Cursos, virtual y presencial | Matrícula S/30 (antes S/80), pensión mensual S/45 (antes S/120) | | POR VERIFICAR |
+| Convalidación: certificado de Auxiliar de Educación Inicial y Secundaria | | | POR VERIFICAR |
 
-## Oferta leída en flyers (verificar vigencia)
-- Cursos: matrícula S/30 (antes S/80), pensión mensual S/45 (antes S/120). Virtual y presencial.
-- Convalidación: certificado de Auxiliar de Educación Inicial y Secundaria; las piezas dicen "visado por la UGEL Huamanga" y "válido para concursos y ascensos". Confirmar ambas afirmaciones.
+## 6. Mensaje
+| Dato | Valor |
+|---|---|
+| Estructura o tono | Gancho, problema, dolor, consecuencia, oportunidad, llamado a la acción |
+| Llamada a la acción | Escríbenos "QUIERO MI VACANTE" por WhatsApp |
 
-## Voz
-Guiones de referencia: documento `GUIONES STPOL - SANTA FE - CINTDEL`. Estructura: gancho, problema, dolor, consecuencia, oportunidad, llamado a la acción.
+## 7. No decir
+- Sin restricciones propias registradas; aplican las de `reglas/revision-antes-de-publicar.md`.
+
+## 8. Pendientes
+- [ ] Nombre oficial
+- [ ] Confirmar "visado por la UGEL Huamanga" y "válido para concursos y ascensos"
+- [ ] Autorización del nombre que se ve en un diploma de una pieza de convalidación
+- [ ] Celulares de Alex y Lidia
+- [ ] Dueño del número 51902463838 (campañas de convalidación; mencionan a Maira y a Alex)
+- [ ] Logo
