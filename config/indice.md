@@ -7,7 +7,7 @@
 - `ACTIVA` solo elige la configuración. No activa campañas en Meta ni autoriza gasto.
 - Cada grupo activo crea una campaña por cada asesor `ACTIVO` de ese grupo.
 - Cada archivo se llama `NombreMarca-config-nombreDeConfiguracion.md` y sigue `plantillas/config-campana.md`. Al crear uno nuevo, agrégalo aquí.
-- Grupos: `general` (todo el catálogo), `titulacion`, `certificacion`, `convalidacion` u otro que agregues. `general` es un grupo propio; no significa "todos los grupos".
+- Cualquier marca puede tener grupos nuevos. El nombre del grupo es el mismo en Drive, en los asesores y en este índice. `general` (todo el catálogo) es un grupo propio; no significa "todos los grupos".
 
 ## Stpol
 Asesores: [marcas/stpol.md](../marcas/stpol.md)
@@ -17,7 +17,7 @@ Asesores: [marcas/stpol.md](../marcas/stpol.md)
 | INACTIVA | general | general | [Stpol-config-general.md](Stpol-config-general.md) | `PAOLO-CARLOS-STPOL-TODOS-1` | Cursos, todo el Perú, 18 a 65 años |
 | INACTIVA | general | regional | [Stpol-config-regional.md](Stpol-config-regional.md) | `PAOLO-CARLOS-STPOL-TODOS-2` | Cursos, regiones seleccionadas, 22 a 65 años |
 
-Grupos sin configuración: `convalidacion`, `titulacion`.
+Grupos sin configuración: `presencial`, `convalidacion`.
 
 ## SantaFe
 Asesores: [marcas/santa-fe.md](../marcas/santa-fe.md)

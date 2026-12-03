@@ -13,14 +13,14 @@ No son destino del botón ni del enlace de WhatsApp.
 
 | Número | En qué piezas aparece |
 |---|---|
-| 51987289910 | Cursos |
+| 51987289910 | Cursos y promoción presencial |
 | 51976344774 | Convalidación de Auxiliar de Educación |
 
 ## 3. Asesores de venta
 Cada asesor `ACTIVO` recibe una campaña por cada grupo suyo con configuración `ACTIVA`. Su celular es el destino del botón y del enlace `https://wa.me/CELULAR` del texto.
 
 - Estado: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
-- Grupos: uno o varios, separados por coma: `general`, `titulacion`, `certificacion`, `convalidacion` u otro.
+- Grupos: uno o varios, separados por coma, escritos igual que la subcarpeta de Drive.
 - Celular: con 51 y sin espacios.
 
 | Asesor | Celular | Grupos | Estado | Observación |
@@ -36,13 +36,13 @@ Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios v
 
 | Curso | Grupo | Estado |
 |---|---|---|
-| Auxiliar de Educación Inicial | general, convalidacion | POR VERIFICAR |
+| Auxiliar de Educación Inicial | general, presencial, convalidacion | POR VERIFICAR |
 | Auxiliar de Educación Primaria | general | POR VERIFICAR |
 | Auxiliar de Educación Secundaria | general, convalidacion | POR VERIFICAR |
-| Auxiliar de Enfermería | general | POR VERIFICAR |
-| Auxiliar de Farmacia | general | POR VERIFICAR |
+| Auxiliar de Enfermería | general, presencial | POR VERIFICAR |
+| Auxiliar de Farmacia | general, presencial | POR VERIFICAR |
 | Auxiliar de Geriatría | general | POR VERIFICAR |
-| Auxiliar de Fisioterapia | general | POR VERIFICAR |
+| Auxiliar de Fisioterapia | general, presencial | POR VERIFICAR |
 | Contabilidad | general | POR VERIFICAR |
 | Administración y Marketing | general | POR VERIFICAR |
 | Secretariado Ejecutivo | general | POR VERIFICAR |
@@ -50,17 +50,17 @@ Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios v
 | Computación y Diseño Gráfico | general | POR VERIFICAR |
 | Diseño Gráfico Publicitario y Web | general | POR VERIFICAR |
 | Gestión Jurídica | general | POR VERIFICAR |
-| Gastronomía | general | POR VERIFICAR |
-| Repostería y Panadería | general | POR VERIFICAR |
-| Cosmetología | general | POR VERIFICAR |
+| Gastronomía | general, presencial | POR VERIFICAR |
+| Repostería y Panadería | general, presencial | POR VERIFICAR |
+| Cosmetología | general, presencial | POR VERIFICAR |
 
-## 5. Carpetas de piezas en Drive
-Se usan solo los archivos directos de la carpeta, no los de sus subcarpetas.
+## 5. Carpeta de piezas en Drive
+Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo basta crear su subcarpeta; no hay que editar esta tabla. De cada grupo se usan solo los archivos directos.
 
-| Carpeta | ID | Grupo |
-|---|---|---|
-| FLAYERES STPOL | `16xjS30ZHu7-Qz4j9S0LzSLWtxrUt3Ios` | general |
-| FALYERES CONVALIDACION - AUXILAIR DE EDUCACION | `1UbPBz-iSz-XpbbPY-RXkQgaqbfTfOMUV` | convalidacion |
+| Dato | Valor |
+|---|---|
+| Carpeta de la marca (ID) | `193D2b84X_yDWS8PsiUdF94Wbk8ThaXgX` |
+| Grupos bloqueados | ninguno |
 
 ## 6. No decir
 - Sin restricciones propias registradas; aplican las de `reglas/revision-antes-de-publicar.md`.
@@ -72,5 +72,7 @@ Se usan solo los archivos directos de la carpeta, no los de sus subcarpetas.
 - [ ] Autorización del nombre que se ve en un diploma de una pieza de convalidación
 - [ ] Celulares de Alex y Lidia
 - [ ] Asesor de convalidación y dueño del número 51902463838 (sus campañas mencionan a Maira y a Alex)
-- [ ] Campañas de referencia para `convalidacion` y `titulacion`
+- [ ] Asesores del grupo `presencial`
+- [ ] Campañas de referencia para `presencial` y `convalidacion`
+- [ ] Confirmar si existe el grupo `titulacion` (Lidia); no tiene subcarpeta en Drive
 - [ ] Logo

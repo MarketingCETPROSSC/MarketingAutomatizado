@@ -1,0 +1,96 @@
+# Guía para el usuario
+
+Explica para qué sirve cada documento y qué se edita. Es una guía para personas: las reglas que se aplican están en los demás documentos.
+
+## Para qué sirve cada cosa
+
+✏️ = lo que editarás siempre · 🔸 = a veces · ⚪ = casi nunca
+
+```
+MarketingAutomatizado/
+├── CLAUDE.md ⚪                          → lo primero que lee Claude: el orden de trabajo
+├── paraElUsuario.md ⚪                   → esta guía
+├── historialDeCambios.md ⚪              → cambios de construcción; luego se elimina
+├── reglas/
+│   ├── aprobacion-y-gasto.md 🔸         → qué apruebas tú y alertas de costo
+│   └── revision-antes-de-publicar.md ⚪  → controles de cada flyer
+├── config/
+│   ├── indice.md ✏️                     → eliges la configuración ACTIVA
+│   ├── Stpol-config-general.md 🔸       → cursos, todo el Perú
+│   ├── Stpol-config-regional.md 🔸      → cursos, por regiones
+│   ├── SantaFe-config-titulacion.md 🔸  → incompleta
+│   └── Cintdel-config-general.md 🔸     → incompleta
+├── marcas/
+│   ├── stpol.md ✏️                      → asesores, cursos y carpetas de flyers
+│   ├── santa-fe.md ✏️                   → lo mismo para SantaFe
+│   └── cintdel.md ✏️                    → lo mismo, por completar
+├── plantillas/
+│   ├── config-campana.md ⚪             → molde para sacar una configuración de Meta
+│   ├── ficha-marca.md ⚪                → molde para una marca nueva
+│   └── textos-anuncio.md ⚪             → guía para escribir anuncios
+└── .claude/skills/
+    ├── crear-campana ⚪                 → pasos para crear campañas en pausa
+    └── reporte-diario ⚪                → pasos para el reporte de costos
+```
+
+## Lo que siempre editarás
+
+- **[marcas/stpol.md](marcas/stpol.md), [marcas/santa-fe.md](marcas/santa-fe.md) y [marcas/cintdel.md](marcas/cintdel.md):** asesor, celular, grupos y estado `ACTIVO`.
+- **[config/indice.md](config/indice.md):** qué configuración está `ACTIVA`. Solo una por marca y grupo.
+- **Drive:** subir los flyers nuevos a la carpeta de su grupo. Solo piezas aprobadas y vigentes.
+
+## Carpetas de Drive
+
+```
+MARKETING DIGITAL/
+├── Stpol/     → general, presencial, convalidacion
+├── SantaFe/   → titulacion, certificacion, convalidacion
+└── Cintdel/   → general
+```
+
+Se usan los 4 flyers o videos subidos más recientemente a cada grupo.
+
+## Cómo agregar un grupo nuevo a cualquier marca
+
+1. Crear en Drive la subcarpeta dentro de la marca, en minúsculas y sin tildes.
+2. Subir los flyers.
+3. Escribir el mismo nombre en los asesores y cursos de la ficha de la marca.
+4. Indicar a Claude la campaña de Meta que servirá de referencia, para crear su configuración.
+5. Marcar esa configuración como `ACTIVA` en `config/indice.md`.
+
+## Cómo se usa la estructura de campaña
+
+```
+CAMPAÑA    Stpol-Carlos-20261203-general-01        → marca, asesor, fecha, grupo y número
+└── CONJUNTO    ... - general                      → público, S/30 diarios y WhatsApp de Carlos
+    ├── AD01 - ID del flyer 1
+    ├── AD02 - ID del flyer 2
+    ├── AD03 - ID del flyer 3
+    └── AD04 - ID del flyer 4                      → mismo texto y botón, distinto flyer
+```
+
+- `AD01` significa Anuncio número 01.
+- El ID del flyer es el de su archivo en Drive. Sirve para comparar flyers y no repetirlos.
+- Una campaña por **asesor y grupo**, siempre creada **en pausa**.
+- Los S/30 son del conjunto y se comparten entre los 4 anuncios; Meta no los reparte por igual.
+
+## Para qué nos ayuda
+
+- **Crear más rápido:** una plantilla sirve para todos los asesores del grupo.
+- **Partir de algo que ya funciona:** la de Stpol sale de una campaña que iba a S/0.52 por conversación el 2026-12-03.
+- **Reducir errores de número:** el botón y el enlace usan el celular del mismo asesor.
+- **Ordenar:** los nombres muestran marca, asesor, fecha y grupo.
+- **Comparar:** resultados por asesor, grupo y flyer.
+- **Controlar el gasto:** nada se activa sin tu aprobación.
+- **Detectar problemas:** números que no son del asesor, precios que no coinciden, ofertas por aclarar.
+- **Prepararse para la nube:** las instrucciones están listas para subir a GitHub.
+
+## Lo que todavía no está probado (2026-12-03)
+
+- Crear una campaña con esta plantilla.
+- Que la nube lea las instrucciones desde GitHub.
+- Que una tarea se ejecute sola a una hora fija.
+
+## Siguiente paso
+
+Confirmar un asesor `ACTIVO` y una configuración `ACTIVA` para hacer la primera prueba en pausa.

@@ -21,7 +21,7 @@ No son destino del botón ni del enlace de WhatsApp.
 Cada asesor `ACTIVO` recibe una campaña por cada grupo suyo con configuración `ACTIVA`. Su celular es el destino del botón y del enlace `https://wa.me/CELULAR` del texto.
 
 - Estado: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
-- Grupos: uno o varios, separados por coma: `general`, `titulacion`, `certificacion`, `convalidacion` u otro.
+- Grupos: uno o varios, separados por coma, escritos igual que la subcarpeta de Drive.
 - Celular: con 51 y sin espacios.
 
 | Asesor | Celular | Grupos | Estado | Observación |
@@ -35,12 +35,13 @@ Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios v
 |---|---|---|
 | | | POR VERIFICAR |
 
-## 5. Carpetas de piezas en Drive
-Se usan solo los archivos directos de la carpeta, no los de sus subcarpetas.
+## 5. Carpeta de piezas en Drive
+Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo basta crear su subcarpeta; no hay que editar esta tabla. De cada grupo se usan solo los archivos directos.
 
-| Carpeta | ID | Grupo |
-|---|---|---|
-| | | |
+| Dato | Valor |
+|---|---|
+| Carpeta de la marca (ID) |  |
+| Grupos bloqueados | ninguno |
 
 ## 6. No decir
 -

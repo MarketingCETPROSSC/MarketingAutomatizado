@@ -4,6 +4,20 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-03 12:02 — Carpetas de Drive por marca y grupo
+
+**Modificado**
+- `marcas/` (3 fichas) y `plantillas/ficha-marca.md`: una sola carpeta de Drive por marca; cada subcarpeta es un grupo. Stpol suma el grupo `presencial`.
+- `.claude/skills/crear-campana/SKILL.md`: busca la subcarpeta del grupo y elige las piezas por fecha de subida, no de modificación.
+- `config/indice.md`, `CLAUDE.md`, `paraElUsuario.md`: grupos nuevos en cualquier marca y pasos para agregarlos.
+- `marcas/santa-fe.md` y `config/SantaFe-config-titulacion.md`: se quitó lo que salió del manual (resolución 02622-2026, lista "No decir", dudas de pensión y modalidad). El grupo `convalidacion` sigue bloqueado hasta confirmar la oferta de 4 meses.
+- `CLAUDE.md`: documentos de Drive que no se usan como fuente (manual de Santa Fe, prompts maestros, link de certificados).
+
+## 2026-12-03 11:15 — Guía para el usuario
+
+**Nuevo**
+- `paraElUsuario.md`: para qué sirve cada documento, qué se edita siempre, estructura de campaña y beneficios.
+
 ## 2026-12-03 11:04 — Se elimina la carpeta campanas
 
 **Eliminado**

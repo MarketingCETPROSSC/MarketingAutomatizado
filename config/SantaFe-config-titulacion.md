@@ -13,9 +13,9 @@
 | Dato | Valor |
 |---|---|
 | Qué se promociona | Titulación en 12 meses |
-| Precio | POR COMPLETAR. Los anuncios dicen "pensión mensual S/65"; el manual dice que S/65 es el certificado mensual y que no se pagan pensiones |
-| Beneficio que obtiene | Título de Auxiliar Técnico, al cumplir los requisitos |
-| Modalidad | POR COMPLETAR. Los anuncios dicen "virtual y presencial"; el manual, virtual |
+| Precio | Matrícula S/35 (antes S/80), pensión mensual S/65 (antes S/150), según piezas y anuncios |
+| Beneficio que obtiene | Título institucional, al cumplir los requisitos |
+| Modalidad | Virtual y presencial, según los anuncios |
 
 ## Campaña
 | Campo | Valor |

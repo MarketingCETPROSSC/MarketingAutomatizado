@@ -6,7 +6,7 @@
 | Código de marca (para nombres) | `SantaFe` |
 | Nombre que se usa en anuncios | CETPRO Los Ángeles de Santa Fe |
 | Lema | Formamos personas, construimos futuros |
-| Autorización que se puede mencionar | R.D.R. N.° 00843-2022 y R.D. N.° 02622-2026 (UGEL Huamanga) |
+| Autorización que se puede mencionar | R.D.R. N.° 00843-2022 (impresa en las piezas) |
 
 ## 2. Números de la marca (impresos en las piezas)
 No son destino del botón ni del enlace de WhatsApp.
@@ -20,7 +20,7 @@ No son destino del botón ni del enlace de WhatsApp.
 Cada asesor `ACTIVO` recibe una campaña por cada grupo suyo con configuración `ACTIVA`. Su celular es el destino del botón y del enlace `https://wa.me/CELULAR` del texto.
 
 - Estado: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
-- Grupos: uno o varios, separados por coma: `general`, `titulacion`, `certificacion`, `convalidacion` u otro.
+- Grupos: uno o varios, separados por coma, escritos igual que la subcarpeta de Drive.
 - Celular: con 51 y sin espacios.
 
 | Asesor | Celular | Grupos | Estado | Observación |
@@ -53,27 +53,20 @@ Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios v
 | Asistencia en Fisioterapia | certificacion | POR VERIFICAR |
 | Educación y Desarrollo Infantil | certificacion | POR VERIFICAR |
 
-## 5. Carpetas de piezas en Drive
-Se usan solo los archivos directos de la carpeta, no los de sus subcarpetas.
+## 5. Carpeta de piezas en Drive
+Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo basta crear su subcarpeta; no hay que editar esta tabla. De cada grupo se usan solo los archivos directos.
 
-| Carpeta | ID | Grupo |
-|---|---|---|
-| FLAYERES SANTA FE | `1H2PoBvvvT8wVxNneVCjh0CRxhvU8c6xY` | titulacion |
-| PROGRAMA DE FORMACION CONTINUA | `1AaKc9YDZvqiHKOWax6PFK238NJBXqEgm` | certificacion |
-| FLAYERES CONVALIDACION - TITULOS SANTA FE | `1DJTltBsyrSyi9y-hdvk0VNbgu5kgeHWy` | convalidacion (BLOQUEADA: ver pendientes) |
+| Dato | Valor |
+|---|---|
+| Carpeta de la marca (ID) | `1u7TY0HSpMzVu3DiUgTNQUTYdX5HvfjII` |
+| Grupos bloqueados | `convalidacion` (ver pendientes) |
 
 ## 6. No decir
-Según `MANUAL MAESTRO SANTA FE.pdf` (extractos):
-- Empleo garantizado.
-- Que todos los programas dan título.
-- Título sin cumplir requisitos.
-- Convalidación automática.
-- Fecha de titulación garantizada o titulación inmediata.
+- Sin restricciones propias registradas; aplican las de `reglas/revision-antes-de-publicar.md`.
 
 ## 7. Pendientes
 - [ ] Confirmar la oferta "titúlate por experiencia en 4 meses" con un responsable; hasta entonces no se usan sus piezas
-- [ ] Aclarar si los S/65 y S/55 son pensión (anuncios) o certificado mensual (manual)
-- [ ] Aclarar si es solo virtual (manual) o virtual y presencial (anuncios)
+- [ ] Confirmar si se puede usar el logo del Ministerio de Educación que aparece en varias piezas
 - [ ] Confirmar a qué marca pertenece el 51976344774
 - [ ] Celulares de Lidia y AngelaAcevedo
 - [ ] Campañas de referencia para `titulacion` y `certificacion`

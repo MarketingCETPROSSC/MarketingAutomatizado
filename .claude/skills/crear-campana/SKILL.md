@@ -7,7 +7,7 @@ description: Crea en pausa campañas de Meta Ads, una por asesor de venta y grup
 
 1. Leer `reglas/` y `config/indice.md`. Para cada marca y grupo pedido, tomar la única configuración `ACTIVA` y leer solo ese archivo. Si no hay ninguna, hay varias o tiene `POR COMPLETAR`, no crear ese grupo e informarlo.
 2. Leer `marcas/<marca>.md`. Se crea una campaña por cada asesor `ACTIVO` y cada grupo suyo con configuración `ACTIVA`, dentro de lo pedido. Un asesor que no esté `ACTIVO`, no tenga celular o no pertenezca al grupo no se usa.
-3. En las carpetas de Drive del mismo grupo, listar imágenes y videos directos ordenados por fecha de modificación. No usar carpetas `BLOQUEADA`.
+3. En la carpeta de Drive de la marca, abrir la subcarpeta llamada igual que el grupo. Si no existe o el grupo está bloqueado en la ficha, no crear ese grupo e informarlo. Listar todas sus imágenes y videos directos y ordenarlos por fecha de subida (`createdTime`), no de modificación: esta cambia al compartir un archivo.
 4. Leer el contenido de cada candidata y descartar duplicados. Tomar las 4 más recientes que pasen la revisión; si se descarta una, decirlo.
 5. Si faltan piezas, asesor, celular o página: no crear; informar lo que falta.
 6. Tomar título y texto de la configuración y reemplazar `{CELULAR}` por el celular del asesor. Comprobar que no quede `{CELULAR}`, un enlace `w.app` ni el número de otra persona.
