@@ -15,7 +15,7 @@ description: Crea en pausa campañas de Meta Ads, una por asesor de venta y grup
 8. Crear campaña, conjunto y 4 anuncios con `status: paused`. En `whatsapp_phone_number` va el celular del asesor, nunca el número de la marca.
 9. Si una acción pide `confirmation_token`, no confirmarla sin aprobación.
 10. Si un paso falla o no se sabe si se creó, no repetirlo a ciegas: consultar primero.
-11. Registrar cada campaña en `campanas/<nombre de campaña>.md` (identificadores, asesor, grupo, configuración, piezas) y en la hoja de control.
+11. Meta es el registro de lo creado. Informar los identificadores y agregar las campañas a la hoja de control; si no se puede actualizar, decirlo.
 12. Nunca activar. La activación se pide aparte.
 
 No duplicar la campaña de referencia: la copia conserva el WhatsApp de su asesor.
@@ -25,10 +25,11 @@ No duplicar la campaña de referencia: la copia conserva el WhatsApp de su aseso
 |---|---|---|
 | Campaña | `Marca-NombreAsesor-AAAAMMDD-grupo-NN` | `SantaFe-Rocio-20261203-titulacion-01` |
 | Conjunto | `<campaña> - <configuración>` | `SantaFe-Rocio-20261203-titulacion-01 - titulacion` |
-| Anuncios | `<campaña> - AD01` … `AD04` | |
-| Registro | `<campaña>.md` | |
+| Anuncios | `<campaña> - AD01 - <ID del archivo en Drive>` … `AD04` | `SantaFe-Rocio-20261203-titulacion-01 - AD01 - 1ZFb1wiDDFKdAByGQB0YS2VcbBcpJg7cg` |
 
-Fecha de Lima. `NN` es consecutivo por asesor, grupo y día; antes de asignarlo, revisar `campanas/` y Meta. Nombres de asesor sin espacios ni tildes. El `.md` va solo en el archivo, no en Meta.
+Fecha de Lima. `NN` es consecutivo por asesor, grupo y día; antes de asignarlo, consultar en Meta los nombres de anuncio (`ad_name`) con la opción `include_objects_without_insights: true`, que incluye los que están en pausa y sin gasto. En esa consulta el campo `campaign` puede venir vacío y el filtro puede no aplicarse: buscar en `ad_name`, que empieza con el nombre de la campaña. Nombres de asesor sin espacios ni tildes.
+
+El ID de Drive en el nombre del anuncio permite saber qué pieza usa y detectar repetidas.
 
 ## Cómo llega la pieza a Meta
 Cada pieza se sube una sola vez y se reutiliza en las campañas de todos los asesores del grupo.

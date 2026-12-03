@@ -9,4 +9,4 @@ Si algo falla, no crear ese anuncio y anotar el motivo.
 5. No quedan campos sin completar (`[COLOCAR FECHA]`) ni fechas de inicio vencidas.
 6. No muestra nombres, rostros o documentos de personas sin autorización confirmada.
 7. Descartar duplicados (mismo tamaño en bytes o mismo contenido).
-8. No existe ya una campaña activa o en pausa con la misma pieza y el mismo asesor.
+8. No existe ya una campaña activa o en pausa con la misma pieza y el mismo asesor. Se comprueba en Meta buscando el ID de Drive en los nombres de anuncio. Las campañas anteriores a este formato no lo tienen: en ellas no se puede comprobar así.

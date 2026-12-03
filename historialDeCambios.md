@@ -4,6 +4,15 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-03 11:04 — Se elimina la carpeta campanas
+
+**Eliminado**
+- `campanas/` con `2026-12-03-lote-01.md` (borrador; nada de él se había creado en Meta). Ya no hay un registro `.md` por campaña: el registro es Meta.
+
+**Modificado**
+- `.claude/skills/crear-campana/SKILL.md`: el nombre del anuncio termina con el ID del archivo en Drive; el número de campaña se asigna consultando Meta.
+- `reglas/revision-antes-de-publicar.md`: los duplicados se buscan por el ID de Drive en los nombres de anuncio.
+
 ## 2026-12-03 10:53 — Grupos y configuraciones extraídas de Meta
 
 **Nuevo**
