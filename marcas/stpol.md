@@ -9,49 +9,68 @@
 | Autorización que se puede mencionar | `POR CONFIRMAR`: las piezas de convalidación dicen "visado por la UGEL Huamanga" |
 
 ## 2. Números de la marca (impresos en las piezas)
-No son destino del botón de WhatsApp.
+No son destino del botón ni del enlace de WhatsApp.
 
 | Número | En qué piezas aparece |
 |---|---|
 | 51987289910 | Cursos |
 | 51976344774 | Convalidación de Auxiliar de Educación |
 
-## 3. Asesores de venta (destino del botón de WhatsApp)
-Cada asesor `ACTIVO` recibe su propia campaña. Estados: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
+## 3. Asesores de venta
+Cada asesor `ACTIVO` recibe una campaña por cada grupo suyo con configuración `ACTIVA`. Su celular es el destino del botón y del enlace `https://wa.me/CELULAR` del texto.
 
-| Asesor | Celular | Estado | Observación |
-|---|---|---|---|
-| Alex | | POR CONFIRMAR | Sus campañas usaron 51987289910, que es número de la marca |
-| Carlos | 51940975802 | POR CONFIRMAR | Tomado de nombres de campaña |
-| Renato | 51979132715 | POR CONFIRMAR | Tomado de nombres de campaña |
-| Milagros | 51959703336 | POR CONFIRMAR | Tomado de nombres de campaña |
-| Lidia | | POR CONFIRMAR | Sus campañas usaron números de marca |
+- Estado: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
+- Grupos: uno o varios, separados por coma: `general`, `titulacion`, `certificacion`, `convalidacion` u otro.
+- Celular: con 51 y sin espacios.
 
-## 4. Carpetas de piezas en Drive
-| Carpeta | ID | Contenido |
+| Asesor | Celular | Grupos | Estado | Observación |
+|---|---|---|---|---|
+| Alex | | general | POR CONFIRMAR | Sus campañas usan 51987289910, que es número de la marca |
+| Carlos | 51940975802 | general | POR CONFIRMAR | Tomado de campañas |
+| Renato | 51979132715 | general | POR CONFIRMAR | Tomado de campañas; `PAOLO-RENATO-STPOL-TODOS-2` usa el 51987289910 |
+| Milagros | 51959703336 | general | POR CONFIRMAR | Tomado de campañas |
+| Lidia | | titulacion | POR CONFIRMAR | Sus campañas usaron números de marca |
+
+## 4. Cursos
+Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.
+
+| Curso | Grupo | Estado |
 |---|---|---|
-| FLAYERES STPOL | `16xjS30ZHu7-Qz4j9S0LzSLWtxrUt3Ios` | Cursos |
-| FALYERES CONVALIDACION - AUXILAIR DE EDUCACION | `1UbPBz-iSz-XpbbPY-RXkQgaqbfTfOMUV` | Convalidación |
+| Auxiliar de Educación Inicial | general, convalidacion | POR VERIFICAR |
+| Auxiliar de Educación Primaria | general | POR VERIFICAR |
+| Auxiliar de Educación Secundaria | general, convalidacion | POR VERIFICAR |
+| Auxiliar de Enfermería | general | POR VERIFICAR |
+| Auxiliar de Farmacia | general | POR VERIFICAR |
+| Auxiliar de Geriatría | general | POR VERIFICAR |
+| Auxiliar de Fisioterapia | general | POR VERIFICAR |
+| Contabilidad | general | POR VERIFICAR |
+| Administración y Marketing | general | POR VERIFICAR |
+| Secretariado Ejecutivo | general | POR VERIFICAR |
+| Cajero Bancario Comercial | general | POR VERIFICAR |
+| Computación y Diseño Gráfico | general | POR VERIFICAR |
+| Diseño Gráfico Publicitario y Web | general | POR VERIFICAR |
+| Gestión Jurídica | general | POR VERIFICAR |
+| Gastronomía | general | POR VERIFICAR |
+| Repostería y Panadería | general | POR VERIFICAR |
+| Cosmetología | general | POR VERIFICAR |
 
-## 5. Oferta
-| Línea | Precio o promoción | Duración | Estado |
-|---|---|---|---|
-| Cursos, virtual y presencial | Matrícula S/30 (antes S/80), pensión mensual S/45 (antes S/120) | | POR VERIFICAR |
-| Convalidación: certificado de Auxiliar de Educación Inicial y Secundaria | | | POR VERIFICAR |
+## 5. Carpetas de piezas en Drive
+Se usan solo los archivos directos de la carpeta, no los de sus subcarpetas.
 
-## 6. Mensaje
-| Dato | Valor |
-|---|---|
-| Estructura o tono | Gancho, problema, dolor, consecuencia, oportunidad, llamado a la acción |
-| Llamada a la acción | Escríbenos "QUIERO MI VACANTE" por WhatsApp |
+| Carpeta | ID | Grupo |
+|---|---|---|
+| FLAYERES STPOL | `16xjS30ZHu7-Qz4j9S0LzSLWtxrUt3Ios` | general |
+| FALYERES CONVALIDACION - AUXILAIR DE EDUCACION | `1UbPBz-iSz-XpbbPY-RXkQgaqbfTfOMUV` | convalidacion |
 
-## 7. No decir
+## 6. No decir
 - Sin restricciones propias registradas; aplican las de `reglas/revision-antes-de-publicar.md`.
 
-## 8. Pendientes
+## 7. Pendientes
 - [ ] Nombre oficial
+- [ ] Documento que recibe el alumno en los cursos
 - [ ] Confirmar "visado por la UGEL Huamanga" y "válido para concursos y ascensos"
 - [ ] Autorización del nombre que se ve en un diploma de una pieza de convalidación
 - [ ] Celulares de Alex y Lidia
-- [ ] Dueño del número 51902463838 (campañas de convalidación; mencionan a Maira y a Alex)
+- [ ] Asesor de convalidación y dueño del número 51902463838 (sus campañas mencionan a Maira y a Alex)
+- [ ] Campañas de referencia para `convalidacion` y `titulacion`
 - [ ] Logo

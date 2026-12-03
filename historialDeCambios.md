@@ -4,6 +4,27 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-03 10:53 — Grupos y configuraciones extraídas de Meta
+
+**Nuevo**
+- `config/Stpol-config-general.md`: extraída de `PAOLO-CARLOS-STPOL-TODOS-1`.
+- `config/SantaFe-config-titulacion.md` y `config/Cintdel-config-general.md`: incompletas, falta campaña de referencia.
+- `plantillas/config-campana.md`: cómo extraer una configuración de una campaña de Meta.
+
+**Eliminado**
+- `config/Stpol-config-estandar.md`, `config/SantaFe-config-estandar.md`, `config/Cintdel-config-estandar.md`: reemplazados por los anteriores.
+- Secciones Oferta y Mensaje de las fichas de marca: la oferta (con precio y beneficio) y el mensaje van en cada configuración.
+
+**Modificado**
+- `config/indice.md`: columnas Grupo y Campaña de referencia; una `ACTIVA` por marca y grupo.
+- `config/Stpol-config-regional.md`: actualizada desde `PAOLO-CARLOS-STPOL-TODOS-2`, grupo `general`.
+- `marcas/` (3 fichas) y `plantillas/ficha-marca.md`: grupos por asesor, sección Cursos, carpetas por grupo.
+- Nombre de campaña: `Marca-NombreAsesor-AAAAMMDD-grupo-NN`; un registro `.md` por campaña en `campanas/`.
+- Enlace del texto: `https://wa.me/{CELULAR}` con el celular del asesor, en lugar de `w.app`.
+- `.claude/skills/` (2), `reglas/revision-antes-de-publicar.md`, `plantillas/textos-anuncio.md`, `CLAUDE.md`, `campanas/2026-12-03-lote-01.md`: adaptados.
+
+**Diferencias con la campaña de referencia:** 4 anuncios en lugar de 1, enlace `wa.me`, y las mejoras Advantage+ del anuncio no se pueden activar desde aquí.
+
 ## 2026-12-03 09:32 — Fichas de marca estandarizadas
 
 **Nuevo**

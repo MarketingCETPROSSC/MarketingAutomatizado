@@ -9,41 +9,43 @@
 | Autorización que se puede mencionar | POR COMPLETAR |
 
 ## 2. Números de la marca (impresos en las piezas)
-No son destino del botón de WhatsApp.
+No son destino del botón ni del enlace de WhatsApp.
 
 | Número | En qué piezas aparece |
 |---|---|
 | POR COMPLETAR | |
 
-## 3. Asesores de venta (destino del botón de WhatsApp)
-Cada asesor `ACTIVO` recibe su propia campaña. Estados: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
+## 3. Asesores de venta
+Cada asesor `ACTIVO` recibe una campaña por cada grupo suyo con configuración `ACTIVA`. Su celular es el destino del botón y del enlace `https://wa.me/CELULAR` del texto.
 
-| Asesor | Celular | Estado | Observación |
-|---|---|---|---|
-| | | POR CONFIRMAR | |
+- Estado: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
+- Grupos: uno o varios, separados por coma: `general`, `titulacion`, `certificacion`, `convalidacion` u otro.
+- Celular: con 51 y sin espacios.
 
-## 4. Carpetas de piezas en Drive
-| Carpeta | ID | Contenido |
+| Asesor | Celular | Grupos | Estado | Observación |
+|---|---|---|---|---|
+| | | | POR CONFIRMAR | |
+
+## 4. Cursos
+Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.
+
+| Curso | Grupo | Estado |
 |---|---|---|
-| FLAYERS PAOLO / CINTDEL | `13NajU98El2H9PNvkybY8xXguaQoxCwbQ` | Sin archivos visibles al 2026-12-03 |
+| POR COMPLETAR | | POR VERIFICAR |
 
-## 5. Oferta
-| Línea | Precio o promoción | Duración | Estado |
-|---|---|---|---|
-| POR COMPLETAR | | | POR VERIFICAR |
+## 5. Carpetas de piezas en Drive
+Se usan solo los archivos directos de la carpeta, no los de sus subcarpetas.
 
-## 6. Mensaje
-| Dato | Valor |
-|---|---|
-| Estructura o tono | Gancho, problema, dolor, consecuencia, oportunidad, llamado a la acción |
-| Llamada a la acción | POR COMPLETAR |
+| Carpeta | ID | Grupo |
+|---|---|---|
+| FLAYERS PAOLO / CINTDEL (sin archivos visibles al 2026-12-03) | `13NajU98El2H9PNvkybY8xXguaQoxCwbQ` | general |
 
-## 7. No decir
+## 6. No decir
 - Sin restricciones propias registradas; aplican las de `reglas/revision-antes-de-publicar.md`.
 
-## 8. Pendientes
+## 7. Pendientes
 - [ ] 4 flyers o videos
-- [ ] Identidad, números de la marca y oferta
-- [ ] Asesores y celulares
-- [ ] Página de Facebook (en `config/Cintdel-config-estandar.md`)
+- [ ] Identidad, números de la marca y cursos
+- [ ] Asesores, celulares y grupos
+- [ ] Campaña de referencia y página de Facebook (en `config/Cintdel-config-general.md`)
 - [ ] Logo

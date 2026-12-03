@@ -1,6 +1,6 @@
 # NombreMarca
 
-Estructura estándar de la ficha de una marca. Solo datos necesarios para publicar. Mantener las mismas secciones y en el mismo orden. Lo que falte se marca `POR COMPLETAR`.
+Estructura estándar de la ficha de una marca. Solo datos necesarios para publicar. Mantener las mismas secciones y en el mismo orden. Lo que falte se marca `POR COMPLETAR`. Precios, beneficios y textos van en la configuración de cada campaña, no aquí.
 
 ## 1. Identidad en anuncios
 | Dato | Valor |
@@ -11,37 +11,39 @@ Estructura estándar de la ficha de una marca. Solo datos necesarios para public
 | Autorización que se puede mencionar | |
 
 ## 2. Números de la marca (impresos en las piezas)
-No son destino del botón de WhatsApp.
+No son destino del botón ni del enlace de WhatsApp.
 
 | Número | En qué piezas aparece |
 |---|---|
 | | |
 
-## 3. Asesores de venta (destino del botón de WhatsApp)
-Cada asesor `ACTIVO` recibe su propia campaña. Estados: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
+## 3. Asesores de venta
+Cada asesor `ACTIVO` recibe una campaña por cada grupo suyo con configuración `ACTIVA`. Su celular es el destino del botón y del enlace `https://wa.me/CELULAR` del texto.
 
-| Asesor | Celular | Estado | Observación |
-|---|---|---|---|
-| | | POR CONFIRMAR | |
+- Estado: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
+- Grupos: uno o varios, separados por coma: `general`, `titulacion`, `certificacion`, `convalidacion` u otro.
+- Celular: con 51 y sin espacios.
 
-## 4. Carpetas de piezas en Drive
-| Carpeta | ID | Contenido |
+| Asesor | Celular | Grupos | Estado | Observación |
+|---|---|---|---|---|
+| | | | POR CONFIRMAR | |
+
+## 4. Cursos
+Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.
+
+| Curso | Grupo | Estado |
+|---|---|---|
+| | | POR VERIFICAR |
+
+## 5. Carpetas de piezas en Drive
+Se usan solo los archivos directos de la carpeta, no los de sus subcarpetas.
+
+| Carpeta | ID | Grupo |
 |---|---|---|
 | | | |
 
-## 5. Oferta
-| Línea | Precio o promoción | Duración | Estado |
-|---|---|---|---|
-| | | | `VIGENTE`, `POR VERIFICAR` o `BLOQUEADA` |
-
-## 6. Mensaje
-| Dato | Valor |
-|---|---|
-| Estructura o tono | |
-| Llamada a la acción | |
-
-## 7. No decir
+## 6. No decir
 -
 
-## 8. Pendientes
+## 7. Pendientes
 - [ ]

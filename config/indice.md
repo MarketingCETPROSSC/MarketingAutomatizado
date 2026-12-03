@@ -2,29 +2,35 @@
 
 ## Cómo usarlo
 - Escribe `ACTIVA` en la columna **Estado** de la configuración que se debe usar. Las demás quedan como `INACTIVA`.
-- Solo una `ACTIVA` por marca. Si una marca no tiene ninguna, o tiene más de una, no se crean campañas de esa marca.
+- Solo una `ACTIVA` por **marca y grupo**. Si un grupo no tiene ninguna, o tiene más de una, no se crean campañas de ese grupo.
+- Una configuración incompleta no se usa, aunque diga `ACTIVA`.
 - `ACTIVA` solo elige la configuración. No activa campañas en Meta ni autoriza gasto.
-- Solo se lee el archivo de la configuración marcada `ACTIVA`.
-- Cada archivo se llama `NombreMarca-config-nombreDeConfiguracion.md`. Al crear uno nuevo, agrégalo aquí.
+- Cada grupo activo crea una campaña por cada asesor `ACTIVO` de ese grupo.
+- Cada archivo se llama `NombreMarca-config-nombreDeConfiguracion.md` y sigue `plantillas/config-campana.md`. Al crear uno nuevo, agrégalo aquí.
+- Grupos: `general` (todo el catálogo), `titulacion`, `certificacion`, `convalidacion` u otro que agregues. `general` es un grupo propio; no significa "todos los grupos".
 
 ## Stpol
 Asesores: [marcas/stpol.md](../marcas/stpol.md)
 
-| Estado | Configuración | Archivo | Para qué |
-|---|---|---|---|
-| INACTIVA | estandar | [Stpol-config-estandar.md](Stpol-config-estandar.md) | Todo el Perú, 18 a 65 años |
-| INACTIVA | regional | [Stpol-config-regional.md](Stpol-config-regional.md) | Regiones seleccionadas, 22 a 65 años |
+| Estado | Grupo | Configuración | Archivo | Campaña de referencia | Para qué |
+|---|---|---|---|---|---|
+| INACTIVA | general | general | [Stpol-config-general.md](Stpol-config-general.md) | `PAOLO-CARLOS-STPOL-TODOS-1` | Cursos, todo el Perú, 18 a 65 años |
+| INACTIVA | general | regional | [Stpol-config-regional.md](Stpol-config-regional.md) | `PAOLO-CARLOS-STPOL-TODOS-2` | Cursos, regiones seleccionadas, 22 a 65 años |
+
+Grupos sin configuración: `convalidacion`, `titulacion`.
 
 ## SantaFe
 Asesores: [marcas/santa-fe.md](../marcas/santa-fe.md)
 
-| Estado | Configuración | Archivo | Para qué |
-|---|---|---|---|
-| INACTIVA | estandar | [SantaFe-config-estandar.md](SantaFe-config-estandar.md) | Todo el Perú, 18 a 65 años |
+| Estado | Grupo | Configuración | Archivo | Campaña de referencia | Para qué |
+|---|---|---|---|---|---|
+| INACTIVA | titulacion | titulacion | [SantaFe-config-titulacion.md](SantaFe-config-titulacion.md) | por elegir | Incompleta |
+
+Grupos sin configuración: `certificacion`, `convalidacion`.
 
 ## Cintdel
 Asesores: [marcas/cintdel.md](../marcas/cintdel.md)
 
-| Estado | Configuración | Archivo | Para qué |
-|---|---|---|---|
-| INACTIVA | estandar | [Cintdel-config-estandar.md](Cintdel-config-estandar.md) | Incompleta: falta la página de Facebook |
+| Estado | Grupo | Configuración | Archivo | Campaña de referencia | Para qué |
+|---|---|---|---|---|---|
+| INACTIVA | general | general | [Cintdel-config-general.md](Cintdel-config-general.md) | por elegir | Incompleta |

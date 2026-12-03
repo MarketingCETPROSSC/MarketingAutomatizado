@@ -7,7 +7,7 @@ description: Genera el reporte de costo por conversación de las campañas de Me
 
 1. Consultar en Windsor.ai (conector `facebook`, cuenta `593147022047303`): campaign, campaign_status, adsset_optimization_goal, spend, impressions, link_clicks, actions_onsite_conversion_messaging_conversation_started_7d.
 2. Indicar el periodo exacto y advertir que el día en curso está incompleto.
-3. Calcular costo por conversación = gasto / conversaciones. Separar por marca, asesor y tipo de optimización. En campañas llamadas `Marca-NombreAsesor-AAAAMMDD`, tomar marca y asesor del nombre; las que no sigan ese formato van como "sin clasificar".
+3. Calcular costo por conversación = gasto / conversaciones. Separar por marca, grupo, asesor y tipo de optimización. En campañas llamadas `Marca-NombreAsesor-AAAAMMDD-grupo-NN`, tomar esos datos del nombre; las que no sigan ese formato van como "sin clasificar". Comparar a los asesores de un mismo grupo y señalar repartos muy desiguales.
 4. Marcar `REVISAR` según `reglas/aprobacion-y-gasto.md`.
 5. Conversaciones no son matrículas: no afirmar rentabilidad sin datos de ventas.
 6. Guardar el reporte como archivo nuevo en Drive. No modificar campañas.
