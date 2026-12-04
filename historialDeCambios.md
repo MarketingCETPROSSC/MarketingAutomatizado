@@ -4,7 +4,28 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
-## 2026-12-04 17:35 — Pausa automática por costo
+## 2026-12-04 13:03 — Registro de pausas en Drive
+
+**Nuevo**
+- Carpeta de Drive MARKETING DIGITAL / `Registro de tareas` (`1Cm74CK1aZlv07zDut376zH8iF9CJn3Ri`).
+
+**Modificado**
+- Skill `revisar-costos`: paso 6, crea un documento `Pausas AAAA-MM-DD HH:MM` en esa carpeta solo cuando pausó algo.
+- `reglas/aprobacion-y-gasto.md`: permite crear ese documento sin pedir permiso; solo crear.
+- `CLAUDE.md`: ID de la carpeta en "Dónde está cada cosa".
+- `paraElUsuario.md` y skill `cambios-proyecto`: mencionan la carpeta y el conector de Drive.
+- Rutina `revisar-costos-cada-2-horas`: agrega el conector Google Drive y permite solo crear un documento en esa carpeta.
+
+## 2026-12-04 12:58 — Tarea programada creada y horas corregidas
+
+**Nuevo**
+- Rutina en la nube `revisar-costos-cada-2-horas` (`trig_01EeFtfw6W5RtFMz182WMb78`): ejecuta la skill `revisar-costos` con lo que está en `main` y el conector Windsor.ai, cada 2 horas desde las 13:57 de Lima. Solo puede leer datos y pausar.
+
+**Modificado**
+- Este historial: las entradas de hoy desde la de 10:27 estaban en hora UTC (Git Bash no aplica la zona de Lima); se pasaron a hora de Lima restando 5 horas.
+- Skill `cambios-proyecto`: indica cómo obtener la hora de Lima en este equipo.
+
+## 2026-12-04 12:35 — Pausa automática por costo
 
 **Nuevo**
 - `.claude/skills/revisar-costos/SKILL.md`: trae los datos del día de Meta, reconoce marca y tipo por el nombre y el objetivo, y pausa campaña, conjunto o anuncio (de arriba hacia abajo) cuando supera el límite. Nunca activa.
@@ -14,9 +35,8 @@ Hora de Lima.
 - Skill `reporte-diario`: marca `PAUSAR` o `REVISAR` con los mismos límites.
 - Skill `cambios-proyecto` y `paraElUsuario.md`: incluyen la pausa automática y la tarea programada.
 
-Pendiente: crear la rutina en la nube cada 2 horas. Falta conectar GitHub a la cuenta de Claude para que la nube lea el repositorio.
 
-## 2026-12-04 17:03 — Skill de cambios de proyecto
+## 2026-12-04 12:03 — Skill de cambios de proyecto
 
 **Nuevo**
 - `.claude/skills/cambios-proyecto/SKILL.md`: paso obligatorio antes de cambiar el repositorio. Lee todo el proyecto, explica sus capas y qué conceptos aparecen en varios archivos, y pide analizar, proponer, aplicar, verificar y registrar.
@@ -25,7 +45,7 @@ Pendiente: crear la rutina en la nube cada 2 horas. Falta conectar GitHub a la c
 - `CLAUDE.md`: indica usar `cambios-proyecto` antes de cualquier cambio.
 - `paraElUsuario.md`: la skill aparece en el árbol.
 
-## 2026-12-04 16:56 — Formulario compartido
+## 2026-12-04 11:56 — Formulario compartido
 
 **Modificado**
 - Fichas de Stpol, SantaFe y Cintdel: el formulario `956981943758563`, el mismo de las 7 campañas de formulario activas, queda `ACTIVO` para los grupos de formulario de las tres marcas.
@@ -33,7 +53,7 @@ Pendiente: crear la rutina en la nube cada 2 horas. Falta conectar GitHub a la c
 - Skill `crear-campana`: no crear si hay más de un formulario `ACTIVO` en el grupo; si Meta rechaza el ID, informar sin probar otro.
 - `config/estandar-formulario.md`: indica que hoy se usa el formulario compartido.
 
-## 2026-12-04 16:37 — Estándar de asesor y de formulario
+## 2026-12-04 11:37 — Estándar de asesor y de formulario
 
 **Nuevo**
 - `config/estandar-asesor.md` y `config/estandar-formulario.md`: lo que se repetía en las 8 configuraciones (objetivo, presupuesto, puja, botón, página, segmentación base).
@@ -48,7 +68,7 @@ Pendiente: crear la rutina en la nube cada 2 horas. Falta conectar GitHub a la c
 - Fichas: autorizaciones tomadas de flyers y anuncios publicados; ID de formulario por confirmar (`956981943758563`).
 - `CLAUDE.md`, `config/indice.md`, `plantillas/config-campana.md` y `paraElUsuario.md`: explican el estándar.
 
-## 2026-12-04 15:27 — Cursos tomados de los flyers del 3 de diciembre
+## 2026-12-04 10:27 — Cursos tomados de los flyers del 3 de diciembre
 
 **Modificado**
 - `marcas/cintdel.md`: 8 cursos, nombre, lema y autorización por confirmar, tomados del flyer de sus dos campañas.

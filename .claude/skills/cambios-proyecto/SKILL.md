@@ -33,7 +33,7 @@ Cada cosa tiene un único lugar donde se define. Los demás archivos la usan o l
 | Ficha | `marcas/*.md` | Identidad, autorizaciones, números, asesores, formularios, cursos, carpeta, pendientes |
 | Moldes | `plantillas/` | Estructura de fichas, configuraciones y textos |
 | Procesos | `.claude/skills/` | Pasos para crear campañas, revisar costos y hacer reportes |
-| Tarea programada | Rutina en la nube (fuera del repositorio) | Ejecuta `revisar-costos` cada 2 horas con lo que está en GitHub |
+| Tarea programada | Rutina en la nube (fuera del repositorio) | Ejecuta `revisar-costos` cada 2 horas con lo que está en GitHub; usa los conectores Windsor.ai y Google Drive |
 | Guía | `paraElUsuario.md` | Explicación para personas; no define reglas |
 | Registro | `historialDeCambios.md` | Cambios de construcción, el más reciente arriba, hora de Lima |
 
@@ -83,6 +83,6 @@ Conceptos que se repiten en varios archivos y deben cambiar juntos:
 - Si cambió algo que la persona usuaria edita o ve, actualizar `paraElUsuario.md`.
 
 ## 7. Registrar e informar
-- Agregar arriba en `historialDeCambios.md` una entrada con fecha y hora de Lima, y secciones **Nuevo**, **Modificado** o **Eliminado** según corresponda.
+- Agregar arriba en `historialDeCambios.md` una entrada con fecha y hora de Lima, y secciones **Nuevo**, **Modificado** o **Eliminado** según corresponda. En este equipo, Git Bash ignora `TZ=America/Lima` y devuelve UTC: obtener la hora en PowerShell con `[TimeZoneInfo]::ConvertTimeBySystemTimeZoneId([DateTime]::UtcNow, 'SA Pacific Standard Time')`.
 - Informar en pocas líneas qué cambió, por qué y qué queda pendiente o por decidir.
 - No hacer commit ni push: los hace la persona usuaria. Recordarle que la tarea programada de la nube solo usa lo que ya está en GitHub.
