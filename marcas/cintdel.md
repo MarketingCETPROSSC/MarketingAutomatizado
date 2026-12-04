@@ -26,14 +26,24 @@ Cada asesor `ACTIVO` recibe una campaña por cada grupo suyo con configuración 
 |---|---|---|---|---|
 | | | | POR CONFIRMAR | |
 
-## 4. Cursos
+## 4. Formularios
+Segunda forma de contacto, para configuraciones de formulario. Cada grupo con campaña de formulario necesita un formulario `ACTIVO`. El enlace no cambia y de él sale el ID.
+
+- Estado: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
+- Grupos: uno o varios, separados por coma, escritos igual que la subcarpeta de Drive.
+
+| Formulario | Enlace | ID | Grupos | Estado |
+|---|---|---|---|---|
+| | | | general | POR CONFIRMAR |
+
+## 5. Cursos
 Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.
 
 | Curso | Grupo | Estado |
 |---|---|---|
 | POR COMPLETAR | | POR VERIFICAR |
 
-## 5. Carpeta de piezas en Drive
+## 6. Carpeta de piezas en Drive
 Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo basta crear su subcarpeta; no hay que editar esta tabla. De cada grupo se usan solo los archivos directos.
 
 | Dato | Valor |
@@ -41,13 +51,13 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 | Carpeta de la marca (ID) | `1Z4oGjt06NzLOCgGav0Jm2SKGGVIZfcDT` |
 | Grupos bloqueados | ninguno |
 
-## 6. No decir
+## 7. No decir
 - Sin restricciones propias registradas; aplican las de `reglas/revision-antes-de-publicar.md`.
 
-## 7. Pendientes
+## 8. Pendientes
 - [ ] 4 flyers o videos
 - [ ] Identidad, números de la marca y cursos
 - [ ] Asesores, celulares y grupos
-- [ ] ID del formulario y confirmar la página de Facebook (en `config/Cintdel-config-general.md`)
+- [ ] Enlace del formulario y confirmar la página de Facebook (en `config/Cintdel-config-general-formulario.md`)
 - [ ] Confirmar si el 51941092442, que aparece en su anuncio, es de la marca o de un asesor
 - [ ] Logo

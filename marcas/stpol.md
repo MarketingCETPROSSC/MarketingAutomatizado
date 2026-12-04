@@ -31,7 +31,18 @@ Cada asesor `ACTIVO` recibe una campaña por cada grupo suyo con configuración 
 | Milagros | 51959703336 | general | POR CONFIRMAR | Tomado de campañas |
 | Lidia | | titulacion | POR CONFIRMAR | Sus campañas usaron números de marca |
 
-## 4. Cursos
+## 4. Formularios
+Segunda forma de contacto, para configuraciones de formulario. Cada grupo con campaña de formulario necesita un formulario `ACTIVO`. El enlace no cambia y de él sale el ID.
+
+- Estado: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
+- Grupos: uno o varios, separados por coma, escritos igual que la subcarpeta de Drive.
+
+| Formulario | Enlace | ID | Grupos | Estado |
+|---|---|---|---|---|
+| | | | convalidacion | POR CONFIRMAR |
+| | | | presencial | POR CONFIRMAR |
+
+## 5. Cursos
 Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.
 
 | Curso | Grupo | Estado |
@@ -54,7 +65,7 @@ Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios v
 | Repostería y Panadería | general, presencial | POR VERIFICAR |
 | Cosmetología | general, presencial | POR VERIFICAR |
 
-## 5. Carpeta de piezas en Drive
+## 6. Carpeta de piezas en Drive
 Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo basta crear su subcarpeta; no hay que editar esta tabla. De cada grupo se usan solo los archivos directos.
 
 | Dato | Valor |
@@ -62,10 +73,10 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 | Carpeta de la marca (ID) | `193D2b84X_yDWS8PsiUdF94Wbk8ThaXgX` |
 | Grupos bloqueados | ninguno |
 
-## 6. No decir
+## 7. No decir
 - Sin restricciones propias registradas; aplican las de `reglas/revision-antes-de-publicar.md`.
 
-## 7. Pendientes
+## 8. Pendientes
 - [ ] Nombre oficial
 - [ ] Documento que recibe el alumno en los cursos
 - [ ] Confirmar "visado por la UGEL Huamanga" y "válido para concursos y ascensos"
@@ -74,6 +85,6 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 - [ ] Asesor de convalidación y dueño del número 51902463838 (sus campañas mencionan a Maira y a Alex)
 - [ ] Asesores del grupo `presencial`
 - [ ] Campaña de referencia para `general`
-- [ ] ID de los formularios de `presencial` y `convalidacion`
+- [ ] Enlaces de los formularios de `presencial` y `convalidacion`
 - [ ] Confirmar si existe el grupo `titulacion` (Lidia); no tiene subcarpeta en Drive
 - [ ] Logo

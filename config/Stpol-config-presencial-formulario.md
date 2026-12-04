@@ -1,6 +1,4 @@
-# Stpol — configuración presencial
-
-**INCOMPLETA:** falta el ID del formulario. No crear campañas con este archivo hasta completarlo.
+# Stpol — configuración presencial (formulario)
 
 ## Origen
 | Dato | Valor |
@@ -21,7 +19,6 @@ Este archivo es una copia fija: si la campaña de referencia cambia en Meta, est
 | Duración y modalidad | 4 meses, 100% presencial, sede Ayacucho |
 
 ## Revisar antes de usar
-- El cierre dice "SPOL" en lugar de "STPOL".
 - El original lleva el número de la marca 987 289 910 y un enlace `w.app`: se reemplazaron por los del asesor.
 
 ## Campaña
@@ -61,7 +58,7 @@ Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_
 |---|---|
 | Tipo | Formulario dentro de Meta |
 | call_to_action | `SIGN_UP`, con `lead_gen_form_id` |
-| lead_gen_form_id | POR COMPLETAR (no se puede leer desde aquí) |
+| lead_gen_form_id | El del formulario `ACTIVO` del grupo en la ficha de la marca |
 | link | `http://fb.me/` |
 | status | `paused` |
 
@@ -92,7 +89,7 @@ Región: Ayacucho. Advantage+ puede ampliar también la ubicación (`geo: 1`): p
 
 📍 Sede Ayacucho.
 
-🚀 𝗦𝗣𝗢𝗟, 𝗧𝗨 𝗣𝗥𝗜𝗠𝗘𝗥 𝗣𝗔𝗦𝗢 𝗔 𝗟𝗔 𝗦𝗨𝗣𝗘𝗥𝗔𝗖𝗜Ó𝗡.
+🚀 𝗦𝗧𝗣𝗢𝗟, 𝗧𝗨 𝗣𝗥𝗜𝗠𝗘𝗥 𝗣𝗔𝗦𝗢 𝗔 𝗟𝗔 𝗦𝗨𝗣𝗘𝗥𝗔𝗖𝗜Ó𝗡.
 
 📲 INFORMES Y MATRÍCULAS:
 WhatsApp: {CELULAR_LEGIBLE}

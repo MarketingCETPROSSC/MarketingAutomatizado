@@ -1,4 +1,4 @@
-# SantaFe — configuración certificacion
+# SantaFe — configuración certificacion (asesor)
 
 ## Origen
 | Dato | Valor |
@@ -14,15 +14,13 @@ Este archivo es una copia fija: si la campaña de referencia cambia en Meta, est
 | Dato | Valor |
 |---|---|
 | Qué se promociona | Certificación (formación continua) |
-| Precio | Matrícula S/35 (antes S/80), pensión mensual S/55 (antes S/130; en otras campañas, S/150) |
-| Beneficio que obtiene | Certificado "con respaldo del Ministerio de Educación" (texto del anuncio; POR CONFIRMAR) |
+| Precio | Matrícula S/35 (antes S/80), pensión mensual S/55 (antes S/130) |
+| Beneficio que obtiene | Certificado "con respaldo del Ministerio de Educación" (texto del anuncio) |
 | Duración y modalidad | Virtual y presencial. La duración no figura |
 
 ## Revisar antes de usar
-- El texto pide "completa el formulario", pero el botón abre WhatsApp.
-- El enlace final del original está vacío: se puso el del asesor.
-- Confirmar "respaldo del Ministerio de Educación".
-- Precio anterior: S/130 aquí y S/150 en otras campañas.
+- Se cambió "completa el formulario" por "escríbenos por WhatsApp", porque el botón abre WhatsApp. El enlace final del original estaba vacío: se puso el del asesor.
+- "Respaldo del Ministerio de Educación": se valida con la autorización de la ficha de la marca.
 
 ## Campaña
 | Campo | Valor |
@@ -99,7 +97,7 @@ Ciudades: Ayacucho y Chiclayo. Regiones: Áncash, Apurímac, Arequipa, Cajamarca
 ✅ Aprende desde cero.
 ✅ Amplía tus oportunidades laborales.
 
-📝 ¡𝗖𝗢𝗠𝗣𝗟𝗘𝗧𝗔 𝗘𝗟 𝗙𝗢𝗥𝗠𝗨𝗟𝗔𝗥𝗜𝗢 y aprovecha esta gran oportunidad!
+📲 ¡𝗘𝗦𝗖𝗥Í𝗕𝗘𝗡𝗢𝗦 𝗣𝗢𝗥 𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣 y aprovecha esta gran oportunidad!
 
 🚀 𝗦𝗔𝗡𝗧𝗔 𝗙𝗘, 𝗙𝗢𝗥𝗠𝗔𝗠𝗢𝗦 𝗣𝗘𝗥𝗦𝗢𝗡𝗔𝗦, 𝗖𝗢𝗡𝗦𝗧𝗥𝗨𝗜𝗠𝗢𝗦 𝗙𝗨𝗧𝗨𝗥𝗢𝗦.
 

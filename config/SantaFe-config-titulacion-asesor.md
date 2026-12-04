@@ -1,4 +1,4 @@
-# SantaFe — configuración titulacion
+# SantaFe — configuración titulacion (asesor)
 
 ## Origen
 | Dato | Valor |

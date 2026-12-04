@@ -1,6 +1,4 @@
-# Stpol — configuración convalidacion
-
-**INCOMPLETA:** falta el ID del formulario. No crear campañas con este archivo hasta completarlo.
+# Stpol — configuración convalidacion (formulario)
 
 ## Origen
 | Dato | Valor |
@@ -17,12 +15,11 @@ Este archivo es una copia fija: si la campaña de referencia cambia en Meta, est
 |---|---|
 | Qué se promociona | Convalidación de experiencia laboral para auxiliares de educación |
 | Precio | No figura en el anuncio |
-| Beneficio que obtiene | Certificado "visado por la UGEL Huamanga", para ascensos laborales (texto del anuncio; POR CONFIRMAR) |
+| Beneficio que obtiene | Certificado "visado por la UGEL Huamanga", para ascensos laborales (texto del anuncio) |
 | Duración y modalidad | No figura en el anuncio |
 
 ## Revisar antes de usar
-- El cierre dice "SPOL" en lugar de "STPOL".
-- Confirmar "visado por la UGEL Huamanga" y "certificado para ascensos laborales".
+- "Visado por la UGEL Huamanga" y "certificado para ascensos laborales": se validan con la autorización de la ficha de la marca.
 - El original lleva el número 902 463 838 y un enlace `w.app`: se reemplazaron por los del asesor.
 
 ## Campaña
@@ -62,7 +59,7 @@ Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_
 |---|---|
 | Tipo | Formulario dentro de Meta |
 | call_to_action | `SIGN_UP`, con `lead_gen_form_id` |
-| lead_gen_form_id | POR COMPLETAR (no se puede leer desde aquí) |
+| lead_gen_form_id | El del formulario `ACTIVO` del grupo en la ficha de la marca |
 | link | `http://fb.me/` |
 | status | `paused` |
 
@@ -86,7 +83,7 @@ Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_
 ✅ Amplía tus oportunidades laborales.
 ✅ Convalida tus años de experiencia.
 
-🚀 𝗦𝗣𝗢𝗟, 𝗧𝗨 𝗣𝗥𝗜𝗠𝗘𝗥 𝗣𝗔𝗦𝗢 𝗔 𝗟𝗔 𝗦𝗨𝗣𝗘𝗥𝗔𝗖𝗜Ó𝗡.
+🚀 𝗦𝗧𝗣𝗢𝗟, 𝗧𝗨 𝗣𝗥𝗜𝗠𝗘𝗥 𝗣𝗔𝗦𝗢 𝗔 𝗟𝗔 𝗦𝗨𝗣𝗘𝗥𝗔𝗖𝗜Ó𝗡.
 
 📲 INFORMES E INSCRIPCIONES:
 WhatsApp: {CELULAR_LEGIBLE}

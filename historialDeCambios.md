@@ -4,6 +4,27 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-03 12:58 — Tipo en el nombre de las configuraciones
+
+**Modificado**
+- Nombre de las configuraciones: `NombreMarca-config-grupo-tipo.md`, con tipo `asesor` (WhatsApp del asesor) o `formulario` (formulario de Meta).
+- Renombradas: `Stpol-config-convalidacion-formulario.md`, `Stpol-config-presencial-formulario.md`, `Cintdel-config-general-formulario.md`, `SantaFe-config-titulacion-asesor.md`, `SantaFe-config-certificacion-asesor.md`.
+- `config/indice.md`: columna Tipo y regla de nombres.
+- `plantillas/config-campana.md`, `.claude/skills/crear-campana/SKILL.md`, `marcas/cintdel.md`, `paraElUsuario.md`: nuevos nombres.
+
+## 2026-12-03 12:45 — Correcciones, reglas nuevas y formularios por marca
+
+**Nuevo**
+- Sección **Formularios** en las fichas de marca y en `plantillas/ficha-marca.md` (enlace, ID, grupos, estado). Las secciones siguientes se renumeraron.
+- `reglas/revision-antes-de-publicar.md`: texto y botón piden la misma acción; nombre de marca bien escrito; frases de urgencia permitidas; menciones a entidades solo si figuran en la ficha; solo se valida el precio actual.
+- `reglas/aprobacion-y-gasto.md`: sección para las reglas de cierre o desactivación, por definir.
+
+**Modificado**
+- `config/Stpol-config-convalidacion.md` y `config/Stpol-config-presencial.md`: "SPOL" corregido a "STPOL".
+- `config/SantaFe-config-certificacion.md`: "completa el formulario" cambiado a "escríbenos por WhatsApp".
+- Configuraciones de formulario: toman el formulario de la ficha de la marca; ya no les falta el ID.
+- `config/indice.md`, `.claude/skills/crear-campana/SKILL.md`, `plantillas/config-campana.md`, `CLAUDE.md`, `paraElUsuario.md`: adaptados.
+
 ## 2026-12-03 12:24 — Configuraciones desde cinco campañas de referencia
 
 **Nuevo**

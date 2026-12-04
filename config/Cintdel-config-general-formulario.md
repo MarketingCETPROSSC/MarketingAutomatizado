@@ -1,6 +1,4 @@
-# Cintdel — configuración general
-
-**INCOMPLETA:** falta el ID del formulario. No crear campañas con este archivo hasta completarlo.
+# Cintdel — configuración general (formulario)
 
 ## Origen
 | Dato | Valor |
@@ -17,12 +15,11 @@ Este archivo es una copia fija: si la campaña de referencia cambia en Meta, est
 |---|---|
 | Qué se promociona | Cursos con certificación en corto tiempo |
 | Precio | Promoción: inscripción S/20 (pago único), primer certificado S/30, primera pensión S/30. Regular: matrícula S/50, pensión S/120 |
-| Beneficio que obtiene | Certificado. El anuncio dice "Convenio con UGEL Huamanga" (POR CONFIRMAR) |
+| Beneficio que obtiene | Certificado. El anuncio dice "Convenio con UGEL Huamanga" |
 | Duración y modalidad | Virtual. La duración no figura |
 
 ## Revisar antes de usar
-- Confirmar "Convenio con UGEL Huamanga".
-- Dice "promoción de hoy", pero la campaña no tiene fecha de fin.
+- "Convenio con UGEL Huamanga": se valida con la autorización de la ficha de la marca.
 - Anuncia solo la primera pensión y el primer certificado: confirmar cuánto se paga después.
 - El original lleva el número 941 092 442: se reemplazó por el del asesor.
 
@@ -63,7 +60,7 @@ Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_
 |---|---|
 | Tipo | Formulario dentro de Meta |
 | call_to_action | `SIGN_UP`, con `lead_gen_form_id` |
-| lead_gen_form_id | POR COMPLETAR (no se puede leer desde aquí) |
+| lead_gen_form_id | El del formulario `ACTIVO` del grupo en la ficha de la marca |
 | link | `http://fb.me/` |
 | status | `paused` |
 

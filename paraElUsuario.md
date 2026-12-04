@@ -16,11 +16,12 @@ MarketingAutomatizado/
 │   └── revision-antes-de-publicar.md ⚪  → controles de cada flyer
 ├── config/
 │   ├── indice.md ✏️                     → eliges la configuración ACTIVA
-│   ├── Stpol-config-convalidacion.md 🔸   → formulario; falta su ID
-│   ├── Stpol-config-presencial.md 🔸      → formulario, Ayacucho; falta su ID
-│   ├── SantaFe-config-titulacion.md 🔸    → WhatsApp
-│   ├── SantaFe-config-certificacion.md 🔸 → WhatsApp
-│   └── Cintdel-config-general.md 🔸       → formulario; falta su ID
+│   │   (nombre: Marca-config-grupo-tipo; tipo asesor = WhatsApp, formulario = formulario de Meta)
+│   ├── Stpol-config-convalidacion-formulario.md 🔸
+│   ├── Stpol-config-presencial-formulario.md 🔸   → Ayacucho
+│   ├── SantaFe-config-titulacion-asesor.md 🔸
+│   ├── SantaFe-config-certificacion-asesor.md 🔸
+│   └── Cintdel-config-general-formulario.md 🔸
 ├── marcas/
 │   ├── stpol.md ✏️                      → asesores, cursos y carpetas de flyers
 │   ├── santa-fe.md ✏️                   → lo mismo para SantaFe
@@ -36,7 +37,7 @@ MarketingAutomatizado/
 
 ## Lo que siempre editarás
 
-- **[marcas/stpol.md](marcas/stpol.md), [marcas/santa-fe.md](marcas/santa-fe.md) y [marcas/cintdel.md](marcas/cintdel.md):** asesor, celular, grupos y estado `ACTIVO`.
+- **[marcas/stpol.md](marcas/stpol.md), [marcas/santa-fe.md](marcas/santa-fe.md) y [marcas/cintdel.md](marcas/cintdel.md):** asesor, celular, grupos y estado `ACTIVO`; y los formularios con su enlace y grupo.
 - **[config/indice.md](config/indice.md):** qué configuración está `ACTIVA`. Solo una por marca y grupo.
 - **Drive:** subir los flyers nuevos a la carpeta de su grupo. Solo piezas aprobadas y vigentes.
 

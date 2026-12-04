@@ -14,5 +14,8 @@
 - Borrar o archivar.
 - Cambiar permisos de archivos o carpetas.
 
+## Cierre o desactivación de campañas
+POR DEFINIR: las reglas las dará la persona usuaria. Mientras tanto, solo se proponen pausas en el reporte y nada se pausa sin aprobación.
+
 ## Alerta de costo
 Revisar toda campaña que haya gastado desde S/15 y tenga un costo mayor a S/2.50 por conversación, o ninguna conversación. Son límites iniciales, ajustables.
