@@ -12,7 +12,7 @@ MarketingAutomatizado/
 ├── paraElUsuario.md ⚪                   → esta guía
 ├── historialDeCambios.md ⚪              → cambios de construcción; luego se elimina
 ├── reglas/
-│   ├── aprobacion-y-gasto.md 🔸         → qué apruebas tú y alertas de costo
+│   ├── aprobacion-y-gasto.md 🔸         → qué apruebas tú y límites de costo por marca para pausar
 │   └── revision-antes-de-publicar.md ⚪  → controles de cada flyer
 ├── config/
 │   ├── indice.md ✏️                     → eliges la configuración ACTIVA
@@ -36,7 +36,9 @@ MarketingAutomatizado/
 │   ├── ficha-marca.md ⚪                → molde para una marca nueva
 │   └── textos-anuncio.md ⚪             → guía para escribir anuncios
 └── .claude/skills/
+    ├── cambios-proyecto ⚪              → pasos para cambiar el repositorio sin romper su lógica
     ├── crear-campana ⚪                 → pasos para crear campañas en pausa
+    ├── revisar-costos ⚪                → cada 2 horas pausa lo que supera el costo por resultado
     └── reporte-diario ⚪                → pasos para el reporte de costos
 ```
 

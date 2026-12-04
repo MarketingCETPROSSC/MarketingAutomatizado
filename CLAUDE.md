@@ -10,6 +10,8 @@ Instrucciones de trabajo para crear campañas de Meta Ads de tres marcas: STPOL,
 4. `marcas/<marca>.md` (asesores, grupos, cursos y carpetas)
 5. La skill de la tarea en `.claude/skills/`
 
+Antes de cambiar cualquier archivo de este repositorio, usar la skill `cambios-proyecto`.
+
 El **grupo** (`general`, `titulacion`, `certificacion`, `convalidacion`, `presencial` u otro) une asesores, cursos, carpeta de piezas y configuración. Su nombre es el de la subcarpeta de Drive y cualquier marca puede tener grupos nuevos. Con configuración `asesor` se crea una campaña por asesor y grupo, con el nombre `Marca-NombreAsesor-AAAAMMDD-grupo-NN`. Con configuración `formulario` se crea una sola campaña por formulario, `Marca-Formulario-AAAAMMDD-grupo-NN`, y su texto lleva el número de la marca.
 
 El número impreso en las piezas es de la marca. El botón y el enlace `https://wa.me/CELULAR` del texto usan el celular del asesor. Las configuraciones de formulario usan el formulario `ACTIVO` del grupo, registrado en la ficha de la marca.

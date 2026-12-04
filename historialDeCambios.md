@@ -4,6 +4,27 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-04 17:35 — Pausa automática por costo
+
+**Nuevo**
+- `.claude/skills/revisar-costos/SKILL.md`: trae los datos del día de Meta, reconoce marca y tipo por el nombre y el objetivo, y pausa campaña, conjunto o anuncio (de arriba hacia abajo) cuando supera el límite. Nunca activa.
+
+**Modificado**
+- `reglas/aprobacion-y-gasto.md`: sección "Pausa automática por costo" con alcance (todas las campañas activas), límites por marca y tipo (WhatsApp: SantaFe 1.10, Stpol 0.70, Cintdel 0.60; formulario: SantaFe 1.80, Stpol 1.10, Cintdel 0.90) y gasto mínimo del día (S/20 WhatsApp, S/30 formulario). Reemplaza la alerta de S/2.50 y S/15. Reactivar sigue requiriendo aprobación.
+- Skill `reporte-diario`: marca `PAUSAR` o `REVISAR` con los mismos límites.
+- Skill `cambios-proyecto` y `paraElUsuario.md`: incluyen la pausa automática y la tarea programada.
+
+Pendiente: crear la rutina en la nube cada 2 horas. Falta conectar GitHub a la cuenta de Claude para que la nube lea el repositorio.
+
+## 2026-12-04 17:03 — Skill de cambios de proyecto
+
+**Nuevo**
+- `.claude/skills/cambios-proyecto/SKILL.md`: paso obligatorio antes de cambiar el repositorio. Lee todo el proyecto, explica sus capas y qué conceptos aparecen en varios archivos, y pide analizar, proponer, aplicar, verificar y registrar.
+
+**Modificado**
+- `CLAUDE.md`: indica usar `cambios-proyecto` antes de cualquier cambio.
+- `paraElUsuario.md`: la skill aparece en el árbol.
+
 ## 2026-12-04 16:56 — Formulario compartido
 
 **Modificado**
