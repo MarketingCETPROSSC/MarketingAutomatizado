@@ -6,7 +6,8 @@
 | Marca y grupo | `Stpol` / `convalidacion` |
 | Campaña de referencia | `YANI-FORMULARIO-STPOL-CONVALIDACIONES-EDUCACION` (`120255539183890523`) |
 | Extraída de Meta | 2026-12-03 12:21 (Lima) |
-| Resultado al extraer | sin datos de entrega todavía |
+| Resultado del 2026-12-03 | 4 formularios, S/24.71, **S/6.18** por formulario |
+| Por qué se eligió | Es la única campaña activa del grupo. Se conserva, pero es poco eficiente: conviene probar otro texto o formato |
 
 Este archivo es una copia fija: si la campaña de referencia cambia en Meta, este archivo no cambia solo.
 

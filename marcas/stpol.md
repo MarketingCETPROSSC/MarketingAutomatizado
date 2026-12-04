@@ -13,7 +13,7 @@ No son destino del botón ni del enlace de WhatsApp.
 
 | Número | En qué piezas aparece |
 |---|---|
-| 51987289910 | Cursos y promoción presencial |
+| 51987289910 | Cursos y promoción presencial. Es también el celular de Alex: las llamadas a ese número le llegan a él |
 | 51976344774 | Convalidación de Auxiliar de Educación |
 
 ## 3. Asesores de venta
@@ -21,15 +21,15 @@ Cada asesor `ACTIVO` recibe una campaña por cada grupo suyo con configuración 
 
 - Estado: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
 - Grupos: uno o varios, separados por coma, escritos igual que la subcarpeta de Drive.
+- Asesor: nombre corto que va en el nombre de la campaña, sin espacios ni tildes.
 - Celular: con 51 y sin espacios.
 
-| Asesor | Celular | Grupos | Estado | Observación |
-|---|---|---|---|---|
-| Alex | | general | POR CONFIRMAR | Sus campañas usan 51987289910, que es número de la marca |
-| Carlos | 51940975802 | general | POR CONFIRMAR | Tomado de campañas |
-| Renato | 51979132715 | general | POR CONFIRMAR | Tomado de campañas; `PAOLO-RENATO-STPOL-TODOS-2` usa el 51987289910 |
-| Milagros | 51959703336 | general | POR CONFIRMAR | Tomado de campañas |
-| Lidia | | titulacion | POR CONFIRMAR | Sus campañas usaron números de marca |
+| Asesor | Nombre completo | Celular | Grupos | Estado | Observación |
+|---|---|---|---|---|---|
+| Alex | Alex Javier León Torres | 51987289910 | general | ACTIVO | Su celular es también el número impreso en los flyers de cursos y presencial |
+| Renato | Renato Rosendo Manrique Yangua | 51979132715 | general | ACTIVO | `PAOLO-RENATO-STPOL-TODOS-2` usa el celular de Alex |
+| Milagros | Milagros del Carmen Mendoza Gonzales | 51959703336 | general | ACTIVO | |
+| Carlos | | 51940975802 | general | INACTIVO | No está en la lista del 2026-12-04, pero tiene 2 campañas activas en Meta |
 
 ## 4. Formularios
 Segunda forma de contacto, para configuraciones de formulario. Cada grupo con campaña de formulario necesita un formulario `ACTIVO`. El enlace no cambia y de él sale el ID.
@@ -81,10 +81,7 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 - [ ] Documento que recibe el alumno en los cursos
 - [ ] Confirmar "visado por la UGEL Huamanga" y "válido para concursos y ascensos"
 - [ ] Autorización del nombre que se ve en un diploma de una pieza de convalidación
-- [ ] Celulares de Alex y Lidia
-- [ ] Asesor de convalidación y dueño del número 51902463838 (sus campañas mencionan a Maira y a Alex)
-- [ ] Asesores del grupo `presencial`
-- [ ] Campaña de referencia para `general`
+- [ ] Confirmar si Carlos sigue como asesor (tiene 2 campañas activas)
+- [ ] Confirmar si Mayra (SantaFe) atiende también convalidación de Stpol: su celular aparece en esa campaña
 - [ ] Enlaces de los formularios de `presencial` y `convalidacion`
-- [ ] Confirmar si existe el grupo `titulacion` (Lidia); no tiene subcarpeta en Drive
 - [ ] Logo

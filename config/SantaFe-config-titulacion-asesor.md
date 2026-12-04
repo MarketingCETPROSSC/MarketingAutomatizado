@@ -4,9 +4,10 @@
 | Dato | Valor |
 |---|---|
 | Marca y grupo | `SantaFe` / `titulacion` |
-| Campaña de referencia | `PAOLO-INES-SANTA-FE-TODOS-1` (`120255538596610523`) |
-| Extraída de Meta | 2026-12-03 12:21 (Lima) |
-| Resultado al extraer | 2 conversaciones, S/1.66, S/0.83 por conversación (iniciada el 2026-12-03 10:49; muy pocos datos) |
+| Campaña de referencia | `PAOLO-ANGEL-SANTA-FE-TODOS-2` (`120255538393910523`) |
+| Extraída de Meta | 2026-12-04 09:24 (Lima) |
+| Resultado del 2026-12-03 | 15 conversaciones, S/17.26, **S/1.15** por conversación |
+| Por qué se eligió | La más barata del grupo. Reemplaza a `PAOLO-INES-SANTA-FE-TODOS-1`, que ese día costó S/2.58 |
 
 Este archivo es una copia fija: si la campaña de referencia cambia en Meta, este archivo no cambia solo.
 
@@ -19,7 +20,7 @@ Este archivo es una copia fija: si la campaña de referencia cambia en Meta, est
 | Duración y modalidad | 12 meses, virtual y presencial |
 
 ## Revisar antes de usar
-- `~~S/80~~` y `~~S/150~~` se ven probablemente con las rayitas en Facebook.
+- `~~S/80~~` y `~~S/150~~` probablemente se ven con las rayitas en Facebook.
 - El original lleva un enlace `w.app`: se reemplazó por el del asesor.
 
 ## Campaña
@@ -47,12 +48,26 @@ Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_
 
 ```json
 {
-  "age_min": 18,
+  "age_min": 22,
   "age_max": 65,
-  "geo_locations": {"countries": ["PE"], "location_types": ["frequently_in", "home", "recent"]},
-  "targeting_automation": {"advantage_audience": 1, "individual_setting": {"age": 1, "gender": 1}}
+  "geo_locations": {
+    "cities": [
+      {"key": "1684492", "radius": 80, "distance_unit": "kilometer"},
+      {"key": "1687693", "radius": 78, "distance_unit": "kilometer"}
+    ],
+    "regions": [
+      {"key": "2758"}, {"key": "2759"}, {"key": "2760"}, {"key": "2762"},
+      {"key": "2763"}, {"key": "2764"}, {"key": "2765"}, {"key": "2766"},
+      {"key": "2767"}, {"key": "2768"}, {"key": "2769"}, {"key": "2771"},
+      {"key": "2774"}, {"key": "2775"}, {"key": "2777"}, {"key": "2780"}
+    ],
+    "location_types": ["frequently_in", "home", "recent"]
+  },
+  "targeting_automation": {"advantage_audience": 1, "individual_setting": {"geo": 1}}
 }
 ```
+
+Ciudades: Ayacucho y Chiclayo. Regiones: Áncash, Apurímac, Arequipa, Cajamarca, Callao, Cusco, Huancavelica, Huánuco, Ica, Junín, La Libertad, Lima, Moquegua, Pasco, Puno y Tumbes.
 
 ## Anuncios
 4 anuncios, uno por pieza. La campaña de referencia tiene 1.
@@ -68,7 +83,7 @@ Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_
 
 ### Título
 ```
-🎓 ¡𝗧𝗜𝗧Ú𝗟𝗔𝗧𝗘 𝗘𝗡 𝗦𝗢𝗟𝗢 𝟭𝟮 𝗠𝗘𝗦𝗘𝗦!
+¡𝗧𝗜𝗧Ú𝗟𝗔𝗧𝗘 𝗘𝗡 𝗦𝗢𝗟𝗢 𝟭𝟮 𝗠𝗘𝗦𝗘𝗦!
 ```
 
 ### Texto

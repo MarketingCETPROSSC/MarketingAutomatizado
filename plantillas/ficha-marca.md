@@ -22,11 +22,12 @@ Cada asesor `ACTIVO` recibe una campaña por cada grupo suyo con configuración 
 
 - Estado: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
 - Grupos: uno o varios, separados por coma, escritos igual que la subcarpeta de Drive.
+- Asesor: nombre corto que va en el nombre de la campaña, sin espacios ni tildes.
 - Celular: con 51 y sin espacios.
 
-| Asesor | Celular | Grupos | Estado | Observación |
-|---|---|---|---|---|
-| | | | POR CONFIRMAR | |
+| Asesor | Nombre completo | Celular | Grupos | Estado | Observación |
+|---|---|---|---|---|---|
+| | | | | POR CONFIRMAR | |
 
 ## 4. Formularios
 Segunda forma de contacto, para configuraciones de formulario. Cada grupo con campaña de formulario necesita un formulario `ACTIVO`. El enlace no cambia y de él sale el ID.

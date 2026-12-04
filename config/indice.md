@@ -11,29 +11,29 @@
 - Tipo `asesor`: la persona escribe al WhatsApp del asesor. Tipo `formulario`: la persona completa un formulario de Meta. Si hay más de una variante del mismo tipo, se agrega al final, por ejemplo `Stpol-config-general-asesor-regional.md`.
 - Cualquier marca puede tener grupos nuevos. El nombre del grupo es el mismo en Drive, en los asesores y en este índice. `general` (todo el catálogo) es un grupo propio; no significa "todos los grupos".
 
+Referencias elegidas con los resultados del 2026-12-03.
+
 ## Stpol
 Asesores: [marcas/stpol.md](../marcas/stpol.md)
 
 | Estado | Grupo | Tipo | Archivo | Campaña de referencia | Para qué |
 |---|---|---|---|---|---|
-| INACTIVA | convalidacion | formulario | [Stpol-config-convalidacion-formulario.md](Stpol-config-convalidacion-formulario.md) | `YANI-FORMULARIO-STPOL-CONVALIDACIONES-EDUCACION` | Todo el Perú |
-| INACTIVA | presencial | formulario | [Stpol-config-presencial-formulario.md](Stpol-config-presencial-formulario.md) | `YANI-FORMULARIO-STPOL-PRESENCIAL-AYACUCHO` | Ayacucho |
-
-Grupos sin configuración: `general`.
+| INACTIVA | general | asesor | [Stpol-config-general-asesor.md](Stpol-config-general-asesor.md) | `PAOLO-MILAGROS-STPOL-TODOS-02` | Todo el Perú, 18 a 65 años. S/0.53 por conversación |
+| INACTIVA | convalidacion | formulario | [Stpol-config-convalidacion-formulario.md](Stpol-config-convalidacion-formulario.md) | `YANI-FORMULARIO-STPOL-CONVALIDACIONES-EDUCACION` | Todo el Perú. S/6.18 por formulario (poco eficiente) |
+| INACTIVA | presencial | formulario | [Stpol-config-presencial-formulario.md](Stpol-config-presencial-formulario.md) | `YANI-FORMULARIO-STPOL-PRESENCIAL-AYACUCHO` | Ayacucho. S/2.83 por formulario |
 
 ## SantaFe
 Asesores: [marcas/santa-fe.md](../marcas/santa-fe.md)
 
 | Estado | Grupo | Tipo | Archivo | Campaña de referencia | Para qué |
 |---|---|---|---|---|---|
-| INACTIVA | titulacion | asesor | [SantaFe-config-titulacion-asesor.md](SantaFe-config-titulacion-asesor.md) | `PAOLO-INES-SANTA-FE-TODOS-1` | Todo el Perú, 18 a 65 años |
-| INACTIVA | certificacion | asesor | [SantaFe-config-certificacion-asesor.md](SantaFe-config-certificacion-asesor.md) | `PAOLO-INES-SANTA-FE-TODOS-3-CERTIFICATE` | Regiones seleccionadas, 22 a 65 años |
-
-Grupos sin configuración: `convalidacion`.
+| INACTIVA | titulacion | asesor | [SantaFe-config-titulacion-asesor.md](SantaFe-config-titulacion-asesor.md) | `PAOLO-ANGEL-SANTA-FE-TODOS-2` | Regiones seleccionadas, 22 a 65 años. S/1.15 por conversación |
+| INACTIVA | certificacion | asesor | [SantaFe-config-certificacion-asesor.md](SantaFe-config-certificacion-asesor.md) | `PAOLO-ANGEL-SANTA-FE-TODOS-3-CERTIFICATE` | Todo el Perú, 18 a 65 años. S/2.46 por conversación |
+| INACTIVA | convalidacion | formulario | [SantaFe-config-convalidacion-formulario.md](SantaFe-config-convalidacion-formulario.md) | `YANI-FORMULARIO-SANTA FE-CONVALIDACIONES - TITULACIONES` | Todo el Perú. S/2.85 por formulario. Grupo bloqueado en la ficha |
 
 ## Cintdel
 Asesores: [marcas/cintdel.md](../marcas/cintdel.md)
 
 | Estado | Grupo | Tipo | Archivo | Campaña de referencia | Para qué |
 |---|---|---|---|---|---|
-| INACTIVA | general | formulario | [Cintdel-config-general-formulario.md](Cintdel-config-general-formulario.md) | `YANI-FORMULARIO-CINTDEL` | Todo el Perú |
+| INACTIVA | general | formulario | [Cintdel-config-general-formulario.md](Cintdel-config-general-formulario.md) | `YANI-FORMULARIO-CINTDEL` | Todo el Perú. S/2.82 por formulario |

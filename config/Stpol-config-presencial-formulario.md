@@ -6,7 +6,8 @@
 | Marca y grupo | `Stpol` / `presencial` |
 | Campaña de referencia | `YANI-FORMULARIO-STPOL-PRESENCIAL-AYACUCHO` (`120255537628440523`) |
 | Extraída de Meta | 2026-12-03 12:21 (Lima) |
-| Resultado al extraer | 3 formularios, S/5.41, S/1.80 por formulario (iniciada el 2026-12-03 10:54) |
+| Resultado del 2026-12-03 | 11 formularios, S/31.10, **S/2.83** por formulario |
+| Por qué se eligió | Es la única campaña del grupo. Se conserva |
 
 Este archivo es una copia fija: si la campaña de referencia cambia en Meta, este archivo no cambia solo.
 

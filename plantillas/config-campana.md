@@ -12,7 +12,7 @@ Cada configuración sale de una campaña de Meta que la persona usuaria elige po
 El saludo automático de WhatsApp no se puede leer desde aquí.
 
 ## Secciones
-1. **Origen:** marca y grupo, campaña de referencia con ID, fecha de extracción, resultado al extraer.
+1. **Origen:** marca y grupo, campaña de referencia con ID, fecha de extracción, resultado de un día completo y por qué se eligió.
 2. **Oferta:** qué se promociona, precio, beneficio que obtiene, modalidad o duración. Luego **Revisar antes de usar**, con los errores o dudas encontrados.
 3. **Campaña:** objetivo, categorías, presupuesto, `status: paused`.
 4. **Conjunto de anuncios:** presupuesto, optimización, puja, destino, página, segmentación, `status: paused`.

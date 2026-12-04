@@ -20,11 +20,12 @@ Cada asesor `ACTIVO` recibe una campaña por cada grupo suyo con configuración 
 
 - Estado: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
 - Grupos: uno o varios, separados por coma, escritos igual que la subcarpeta de Drive.
+- Asesor: nombre corto que va en el nombre de la campaña, sin espacios ni tildes.
 - Celular: con 51 y sin espacios.
 
-| Asesor | Celular | Grupos | Estado | Observación |
-|---|---|---|---|---|
-| | | | POR CONFIRMAR | |
+| Asesor | Nombre completo | Celular | Grupos | Estado | Observación |
+|---|---|---|---|---|---|
+| Susana | Susana | 51941092442 | general | ACTIVO | En Meta su campaña se llama `YANI-SUSAN-CINTDEL-TODOS`. Falta su nombre completo |
 
 ## 4. Formularios
 Segunda forma de contacto, para configuraciones de formulario. Cada grupo con campaña de formulario necesita un formulario `ACTIVO`. El enlace no cambia y de él sale el ID.
@@ -57,7 +58,6 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 ## 8. Pendientes
 - [ ] 4 flyers o videos
 - [ ] Identidad, números de la marca y cursos
-- [ ] Asesores, celulares y grupos
+- [ ] Nombre completo de Susana
 - [ ] Enlace del formulario y confirmar la página de Facebook (en `config/Cintdel-config-general-formulario.md`)
-- [ ] Confirmar si el 51941092442, que aparece en su anuncio, es de la marca o de un asesor
 - [ ] Logo

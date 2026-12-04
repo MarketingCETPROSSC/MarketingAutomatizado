@@ -4,9 +4,10 @@
 | Dato | Valor |
 |---|---|
 | Marca y grupo | `SantaFe` / `certificacion` |
-| Campaña de referencia | `PAOLO-INES-SANTA-FE-TODOS-3-CERTIFICATE` (`120255538768600523`) |
-| Extraída de Meta | 2026-12-03 12:21 (Lima) |
-| Resultado al extraer | 0 conversaciones, S/1.74 (iniciada el 2026-12-03 11:00; muy pocos datos) |
+| Campaña de referencia | `PAOLO-ANGEL-SANTA-FE-TODOS-3-CERTIFICATE` (`120255538492440523`) |
+| Extraída de Meta | 2026-12-04 09:24 (Lima) |
+| Resultado del 2026-12-03 | 9 conversaciones, S/22.11, **S/2.46** por conversación |
+| Por qué se eligió | La más barata del grupo. Reemplaza a `PAOLO-INES-SANTA-FE-TODOS-3-CERTIFICATE`, que ese día costó S/8.70 |
 
 Este archivo es una copia fija: si la campaña de referencia cambia en Meta, este archivo no cambia solo.
 
@@ -19,8 +20,10 @@ Este archivo es una copia fija: si la campaña de referencia cambia en Meta, est
 | Duración y modalidad | Virtual y presencial. La duración no figura |
 
 ## Revisar antes de usar
-- Se cambió "completa el formulario" por "escríbenos por WhatsApp", porque el botón abre WhatsApp. El enlace final del original estaba vacío: se puso el del asesor.
+- Optimiza para **compras por mensaje** (`MESSAGING_PURCHASE_CONVERSION`), no para conversaciones. Ese día también fue lo mejor del grupo, pero conviene confirmar que se quiere así.
+- Se cambió "completa el formulario" por "escríbenos por WhatsApp", porque el botón abre WhatsApp (regla 9).
 - "Respaldo del Ministerio de Educación": se valida con la autorización de la ficha de la marca.
+- El original lleva un enlace `w.app`: se reemplazó por el del asesor.
 
 ## Campaña
 | Campo | Valor |
@@ -34,7 +37,7 @@ Este archivo es una copia fija: si la campaña de referencia cambia en Meta, est
 | Campo | Valor |
 |---|---|
 | daily_budget | `3000` (S/30 al día por campaña) |
-| optimization_goal | `CONVERSATIONS` |
+| optimization_goal | `MESSAGING_PURCHASE_CONVERSION` |
 | billing_event | `IMPRESSIONS` |
 | Puja | `LOWEST_COST_WITHOUT_CAP` |
 | destination_type | `WHATSAPP` |
@@ -47,22 +50,10 @@ Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_
 
 ```json
 {
-  "age_min": 22,
+  "age_min": 18,
   "age_max": 65,
-  "geo_locations": {
-    "cities": [
-      {"key": "1684492", "radius": 80, "distance_unit": "kilometer"},
-      {"key": "1687693", "radius": 78, "distance_unit": "kilometer"}
-    ],
-    "regions": [
-      {"key": "2758"}, {"key": "2759"}, {"key": "2760"}, {"key": "2762"},
-      {"key": "2763"}, {"key": "2764"}, {"key": "2765"}, {"key": "2766"},
-      {"key": "2767"}, {"key": "2768"}, {"key": "2769"}, {"key": "2771"},
-      {"key": "2774"}, {"key": "2775"}, {"key": "2777"}, {"key": "2780"}
-    ],
-    "location_types": ["frequently_in", "home", "recent"]
-  },
-  "targeting_automation": {"advantage_audience": 1, "individual_setting": {"geo": 1}}
+  "geo_locations": {"countries": ["PE"], "location_types": ["home", "recent"]},
+  "targeting_automation": {"advantage_audience": 1, "individual_setting": {"age": 1, "gender": 1}}
 }
 ```
 
@@ -78,11 +69,9 @@ Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_
 
 `{CELULAR}` es el celular del asesor con 51 y sin espacios.
 
-Ciudades: Ayacucho y Chiclayo. Regiones: Áncash, Apurímac, Arequipa, Cajamarca, Callao, Cusco, Huancavelica, Huánuco, Ica, Junín, La Libertad, Lima, Moquegua, Pasco, Puno y Tumbes.
-
 ### Título
 ```
-¡𝗖𝗘𝗥𝗧𝗜𝗙Í𝗖𝗔𝗧𝗘 𝗖𝗢𝗡 𝗥𝗘𝗦𝗣𝗔𝗟𝗗𝗢 𝗗𝗘𝗟 𝗠𝗜𝗡𝗜𝗦𝗧𝗘𝗥𝗜𝗢 𝗗𝗘 𝗘𝗗𝗨𝗖𝗔𝗖𝗜Ó𝗡!
+🎓 ¡𝗖𝗘𝗥𝗧𝗜𝗙Í𝗖𝗔𝗧𝗘 𝗖𝗢𝗡 𝗥𝗘𝗦𝗣𝗔𝗟𝗗𝗢 𝗗𝗘𝗟 𝗠𝗜𝗡𝗜𝗦𝗧𝗘𝗥𝗜𝗢 𝗗𝗘 𝗘𝗗𝗨𝗖𝗔𝗖𝗜Ó𝗡!
 ```
 
 ### Texto

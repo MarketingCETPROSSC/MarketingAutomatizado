@@ -13,7 +13,7 @@ No son destino del botón ni del enlace de WhatsApp.
 
 | Número | En qué piezas aparece |
 |---|---|
-| 51941493113 | Titulación 12 meses |
+| 51941493113 | Titulación 12 meses. Es también el celular de Lidia: las llamadas a ese número le llegan a ella |
 | 51976344774 | Titulación por experiencia (también aparece en piezas de Stpol) |
 
 ## 3. Asesores de venta
@@ -21,14 +21,17 @@ Cada asesor `ACTIVO` recibe una campaña por cada grupo suyo con configuración 
 
 - Estado: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
 - Grupos: uno o varios, separados por coma, escritos igual que la subcarpeta de Drive.
+- Asesor: nombre corto que va en el nombre de la campaña, sin espacios ni tildes.
 - Celular: con 51 y sin espacios.
 
-| Asesor | Celular | Grupos | Estado | Observación |
-|---|---|---|---|---|
-| Rocio | 51917362638 | titulacion, certificacion | POR CONFIRMAR | Tomado de campañas |
-| Yenifer | 51935763234 | titulacion, certificacion | POR CONFIRMAR | Tomado de campañas |
-| Lidia | | titulacion, certificacion | POR CONFIRMAR | Sus campañas actuales usan 51941493113, que es número de la marca |
-| AngelaAcevedo | | titulacion, certificacion | POR CONFIRMAR | Firma como asesora en textos de Drive |
+| Asesor | Nombre completo | Celular | Grupos | Estado | Observación |
+|---|---|---|---|---|---|
+| Lidia | Lidia Salazar Huamán | 51941493113 | titulacion, certificacion | ACTIVO | Su celular es también el número impreso en los flyers de titulación |
+| Yenifer | Yenifer Bedriñana Torres | 51935763234 | titulacion, certificacion | ACTIVO | |
+| Rocio | Rocío Maribel Lizarbe Cárdenas | 51917362638 | titulacion, certificacion | ACTIVO | |
+| Angel | Ángel Gabriel Ramos | 51995378747 | titulacion, certificacion | ACTIVO | |
+| Ines | Inés Merlyn Anchayhua Mallqui | 51989765223 | titulacion, certificacion | ACTIVO | |
+| Mayra | Mayra Danitza Castillo Santa Cruz | 51902463838 | convalidacion | ACTIVO | Sin campaña propia de WhatsApp; su celular aparece en las campañas de formulario de convalidación de SantaFe y de Stpol |
 
 ## 4. Formularios
 Segunda forma de contacto, para configuraciones de formulario. Cada grupo con campaña de formulario necesita un formulario `ACTIVO`. El enlace no cambia y de él sale el ID.
@@ -78,7 +81,5 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 - [ ] Confirmar la oferta "titúlate por experiencia en 4 meses" con un responsable; hasta entonces no se usan sus piezas
 - [ ] Confirmar si se puede usar el logo del Ministerio de Educación que aparece en varias piezas
 - [ ] Confirmar a qué marca pertenece el 51976344774
-- [ ] Celulares de Lidia y AngelaAcevedo
-- [ ] Campaña de referencia para `convalidacion`
 - [ ] Confirmar la página de Facebook (en la configuración)
 - [ ] Logo

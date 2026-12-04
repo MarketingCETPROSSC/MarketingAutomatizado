@@ -4,6 +4,29 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-04 09:45 — Asesores confirmados
+
+**Modificado**
+- `marcas/stpol.md`: Alex, Renato y Milagros `ACTIVO`; Carlos `INACTIVO` (no está en la lista); Lidia sale de Stpol.
+- `marcas/santa-fe.md`: Lidia, Yenifer, Rocío, Ángel, Inés y Mayra `ACTIVO`; sale AngelaAcevedo.
+- `marcas/cintdel.md`: Susana `ACTIVO`.
+- Fichas y `plantillas/ficha-marca.md`: columna Nombre completo en asesores.
+- Grupos de cada asesor tomados de sus campañas en Meta.
+
+## 2026-12-04 09:26 — Referencias elegidas con los resultados del 3 de diciembre
+
+**Nuevo**
+- `config/Stpol-config-general-asesor.md`: de `PAOLO-MILAGROS-STPOL-TODOS-02` (S/0.53 por conversación). El grupo `general` no tenía configuración.
+- `config/SantaFe-config-convalidacion-formulario.md`: de `YANI-FORMULARIO-SANTA FE-CONVALIDACIONES - TITULACIONES`, única del grupo. El grupo sigue bloqueado.
+
+**Reemplazado**
+- `config/SantaFe-config-titulacion-asesor.md`: ahora de `PAOLO-ANGEL-SANTA-FE-TODOS-2` (S/1.15), en lugar de `PAOLO-INES-SANTA-FE-TODOS-1` (S/2.58).
+- `config/SantaFe-config-certificacion-asesor.md`: ahora de `PAOLO-ANGEL-SANTA-FE-TODOS-3-CERTIFICATE` (S/2.46), en lugar de `PAOLO-INES-SANTA-FE-TODOS-3-CERTIFICATE` (S/8.70).
+
+**Modificado**
+- Configuraciones conservadas (Stpol presencial y convalidación, Cintdel general): resultado del 3 de diciembre y motivo.
+- `config/indice.md`, `marcas/stpol.md`, `marcas/santa-fe.md`, `paraElUsuario.md`, `plantillas/config-campana.md`.
+
 ## 2026-12-03 12:58 — Tipo en el nombre de las configuraciones
 
 **Modificado**

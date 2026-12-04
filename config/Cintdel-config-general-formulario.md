@@ -6,7 +6,8 @@
 | Marca y grupo | `Cintdel` / `general` |
 | Campaña de referencia | `YANI-FORMULARIO-CINTDEL` (`120255538907570523`) |
 | Extraída de Meta | 2026-12-03 12:21 (Lima) |
-| Resultado al extraer | 0 formularios, S/3.40 (iniciada el 2026-12-03 11:35) |
+| Resultado del 2026-12-03 | 10 formularios, S/28.17, **S/2.82** por formulario |
+| Por qué se eligió | Más barata que la otra campaña del grupo, `YANI-SUSAN-CINTDEL-TODOS` (WhatsApp, S/3.89 por conversación). Se conserva |
 
 Este archivo es una copia fija: si la campaña de referencia cambia en Meta, este archivo no cambia solo.
 

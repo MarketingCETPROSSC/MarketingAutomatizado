@@ -17,10 +17,12 @@ MarketingAutomatizado/
 ├── config/
 │   ├── indice.md ✏️                     → eliges la configuración ACTIVA
 │   │   (nombre: Marca-config-grupo-tipo; tipo asesor = WhatsApp, formulario = formulario de Meta)
+│   ├── Stpol-config-general-asesor.md 🔸
 │   ├── Stpol-config-convalidacion-formulario.md 🔸
 │   ├── Stpol-config-presencial-formulario.md 🔸   → Ayacucho
 │   ├── SantaFe-config-titulacion-asesor.md 🔸
 │   ├── SantaFe-config-certificacion-asesor.md 🔸
+│   ├── SantaFe-config-convalidacion-formulario.md 🔸 → grupo bloqueado
 │   └── Cintdel-config-general-formulario.md 🔸
 ├── marcas/
 │   ├── stpol.md ✏️                      → asesores, cursos y carpetas de flyers
