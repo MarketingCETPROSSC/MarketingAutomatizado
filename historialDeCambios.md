@@ -4,6 +4,12 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-04 13:09 — Stpol general activa
+
+**Modificado**
+- `config/indice.md`: `Stpol-config-general-asesor.md` pasa a `ACTIVA` para crear las primeras campañas (Carlos y Renato).
+- `config/Stpol-config-general-asesor.md`: el precio anterior va sin rayitas ("Antes S/80, ahora S/30"), porque en Facebook `~~` se ve tal cual.
+
 ## 2026-12-04 13:03 — Registro de pausas en Drive
 
 **Nuevo**

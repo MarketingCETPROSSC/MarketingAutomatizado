@@ -24,7 +24,7 @@ Referencial: va en el texto, pero no es motivo para bloquear, pausar ni cancelar
 | Duración y modalidad | Virtual y presencial |
 
 ## Revisar antes de usar
-- `~~S/80~~` y `~~S/120~~` probablemente se ven con las rayitas en Facebook.
+- El original escribía `~~S/80~~` y `~~S/120~~`, que en Facebook se ven con las rayitas: se quitaron (aprobado el 2026-12-04).
 - El título original parecía un saludo de chat; se cambió por el que usan las demás campañas del grupo (aprobado el 2026-12-04).
 - El original lleva un enlace `w.app`: se reemplazó por el del asesor.
 
@@ -51,8 +51,8 @@ Segmentación (reemplaza la del estándar; agrega `frequently_in`):
 
 🔥 ¡Aprovecha nuestra PROMOCIÓN ESPECIAL!
 
-🔴 Matrícula: Antes ~~S/80~~, ahora S/30.
-🔴 Pensión mensual: Antes ~~S/120~~, ahora S/45.
+🔴 Matrícula: Antes S/80, ahora S/30.
+🔴 Pensión mensual: Antes S/120, ahora S/45.
 
 ✅ Aprende desde cero.
 ✅ Modalidad virtual y presencial.
