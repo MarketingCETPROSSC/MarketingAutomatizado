@@ -4,6 +4,14 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-04 16:56 — Formulario compartido
+
+**Modificado**
+- Fichas de Stpol, SantaFe y Cintdel: el formulario `956981943758563`, el mismo de las 7 campañas de formulario activas, queda `ACTIVO` para los grupos de formulario de las tres marcas.
+- `plantillas/ficha-marca.md`: cómo cambiar el formulario de un grupo (fila nueva `ACTIVO` y quitar el grupo de la anterior).
+- Skill `crear-campana`: no crear si hay más de un formulario `ACTIVO` en el grupo; si Meta rechaza el ID, informar sin probar otro.
+- `config/estandar-formulario.md`: indica que hoy se usa el formulario compartido.
+
 ## 2026-12-04 16:37 — Estándar de asesor y de formulario
 
 **Nuevo**

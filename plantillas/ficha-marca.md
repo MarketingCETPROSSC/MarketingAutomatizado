@@ -34,6 +34,7 @@ Segunda forma de contacto, para configuraciones de formulario. Cada grupo con ca
 
 - Estado: `ACTIVO`, `INACTIVO`, `POR CONFIRMAR` (solo `ACTIVO` se usa).
 - Grupos: uno o varios, separados por coma, escritos igual que la subcarpeta de Drive.
+- Un mismo formulario puede servir a varias marcas. Para cambiarlo en un grupo: agregar una fila con el nuevo como `ACTIVO` y quitar ese grupo de la fila anterior. Solo un formulario `ACTIVO` por grupo.
 
 | Formulario | Enlace | ID | Grupos | Estado |
 |---|---|---|---|---|

@@ -36,9 +36,9 @@ Segunda forma de contacto, para configuraciones de formulario. Cada grupo con ca
 
 | Formulario | Enlace | ID | Grupos | Estado |
 |---|---|---|---|---|
-| | | `956981943758563` (por confirmar) | general | POR CONFIRMAR |
+| Compartido (las tres marcas) | no registrado | `956981943758563` | general | ACTIVO |
 
-El ID por confirmar es el valor que Meta reporta en el botón (`call_to_action_asset`) de las 7 campañas de formulario del 2026-12-03, de las tres marcas: o es un solo formulario compartido o es otro identificador. Confirmarlo en Meta antes de marcarlo `ACTIVO`.
+Por ahora las tres marcas usan el mismo formulario, igual que las 7 campañas de formulario activas en Meta (decisión del 2026-12-04). Para cambiarlo en un grupo: agregar una fila con el formulario nuevo como `ACTIVO` y quitar ese grupo de la fila anterior. Solo un formulario `ACTIVO` por grupo.
 
 ## 5. Cursos
 Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.
@@ -70,5 +70,4 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 ## 8. Pendientes
 - [ ] Subir flyers a Drive `Cintdel/general` (está vacía; basta uno)
 - [ ] Nombre completo de Susana
-- [ ] Confirmar el ID y el enlace del formulario (sección 4)
 - [ ] Logo

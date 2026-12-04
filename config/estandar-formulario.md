@@ -43,7 +43,7 @@ Un anuncio por pieza, hasta 4 (ver la skill `crear-campana`). Todos con el mismo
 |---|---|
 | Tipo | Formulario dentro de Meta |
 | call_to_action | `SIGN_UP`, con `lead_gen_form_id` |
-| lead_gen_form_id | El del formulario `ACTIVO` del grupo en la ficha de la marca. Sin uno, no se crea la campaña |
+| lead_gen_form_id | El del formulario `ACTIVO` del grupo en la ficha de la marca (hoy, el compartido por las tres marcas). Sin uno, no se crea la campaña |
 | link | `http://fb.me/` |
 | status | `paused` |
 
