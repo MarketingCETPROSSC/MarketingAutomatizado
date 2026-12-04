@@ -1,5 +1,7 @@
 # SantaFe — configuración titulacion (asesor)
 
+Usa [estandar-asesor.md](estandar-asesor.md). Aquí va solo lo propio de este grupo.
+
 ## Origen
 | Dato | Valor |
 |---|---|
@@ -12,6 +14,8 @@
 Este archivo es una copia fija: si la campaña de referencia cambia en Meta, este archivo no cambia solo.
 
 ## Oferta
+Referencial: va en el texto, pero no es motivo para bloquear, pausar ni cancelar.
+
 | Dato | Valor |
 |---|---|
 | Qué se promociona | Titulación en 12 meses |
@@ -23,28 +27,8 @@ Este archivo es una copia fija: si la campaña de referencia cambia en Meta, est
 - `~~S/80~~` y `~~S/150~~` probablemente se ven con las rayitas en Facebook.
 - El original lleva un enlace `w.app`: se reemplazó por el del asesor.
 
-## Campaña
-| Campo | Valor |
-|---|---|
-| objective | `OUTCOME_ENGAGEMENT` |
-| special_ad_categories | `[]` |
-| Presupuesto de campaña | ninguno (`is_adset_budget_sharing_enabled: false`) |
-| status | `paused` |
-
-## Conjunto de anuncios
-| Campo | Valor |
-|---|---|
-| daily_budget | `3000` (S/30 al día por campaña) |
-| optimization_goal | `CONVERSATIONS` |
-| billing_event | `IMPRESSIONS` |
-| Puja | `LOWEST_COST_WITHOUT_CAP` |
-| destination_type | `WHATSAPP` |
-| page_id | `498748840211226` |
-| whatsapp_phone_number | celular del asesor |
-| Fecha de fin | sin fecha: gasta hasta que se pause |
-| status | `paused` |
-
-Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_audience`):
+## Excepciones al estándar
+Segmentación (reemplaza la del estándar; por regiones, de 22 a 65 años):
 
 ```json
 {
@@ -69,24 +53,12 @@ Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_
 
 Ciudades: Ayacucho y Chiclayo. Regiones: Áncash, Apurímac, Arequipa, Cajamarca, Callao, Cusco, Huancavelica, Huánuco, Ica, Junín, La Libertad, Lima, Moquegua, Pasco, Puno y Tumbes.
 
-## Anuncios
-4 anuncios, uno por pieza. La campaña de referencia tiene 1.
-
-| Campo | Valor |
-|---|---|
-| Tipo | Conversación de WhatsApp |
-| call_to_action | `WHATSAPP_MESSAGE`, `app_destination: WHATSAPP` |
-| link | `https://api.whatsapp.com/send` |
-| status | `paused` |
-
-`{CELULAR}` es el celular del asesor con 51 y sin espacios.
-
-### Título
+## Título
 ```
 ¡𝗧𝗜𝗧Ú𝗟𝗔𝗧𝗘 𝗘𝗡 𝗦𝗢𝗟𝗢 𝟭𝟮 𝗠𝗘𝗦𝗘𝗦!
 ```
 
-### Texto
+## Texto
 ```
 🎓 ¡𝗧𝗜𝗧Ú𝗟𝗔𝗧𝗘 𝗘𝗡 𝗦𝗢𝗟𝗢 𝟭𝟮 𝗠𝗘𝗦𝗘𝗦!
 

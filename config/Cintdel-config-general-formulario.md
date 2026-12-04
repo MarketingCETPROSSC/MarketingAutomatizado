@@ -1,5 +1,7 @@
 # Cintdel — configuración general (formulario)
 
+Usa [estandar-formulario.md](estandar-formulario.md). Aquí va solo lo propio de este grupo.
+
 ## Origen
 | Dato | Valor |
 |---|---|
@@ -12,67 +14,28 @@
 Este archivo es una copia fija: si la campaña de referencia cambia en Meta, este archivo no cambia solo.
 
 ## Oferta
+Referencial: va en el texto, pero no es motivo para bloquear, pausar ni cancelar.
+
 | Dato | Valor |
 |---|---|
 | Qué se promociona | Cursos con certificación en corto tiempo |
 | Precio | Promoción: inscripción S/20 (pago único), primer certificado S/30, primera pensión S/30. Regular: matrícula S/50, pensión S/120 |
-| Beneficio que obtiene | Certificado. El anuncio dice "Convenio con UGEL Huamanga" |
+| Beneficio que obtiene | Certificado. Flyer y anuncio dicen "Convenio con UGEL Huamanga" |
 | Duración y modalidad | Virtual. La duración no figura |
 
 ## Revisar antes de usar
-- "Convenio con UGEL Huamanga": se valida con la autorización de la ficha de la marca.
 - Anuncia solo la primera pensión y el primer certificado: confirmar cuánto se paga después.
-- El original lleva el número 941 092 442: se reemplazó por el del asesor.
+- El texto lleva el número de la marca para este grupo (941 092 442).
 
-## Campaña
-| Campo | Valor |
-|---|---|
-| objective | `OUTCOME_LEADS` |
-| special_ad_categories | `[]` |
-| Presupuesto de campaña | `daily_budget: 5000` (S/50 al día por campaña), `bid_strategy: LOWEST_COST_WITHOUT_CAP` |
-| status | `paused` |
+## Excepciones al estándar
+Ninguna.
 
-## Conjunto de anuncios
-| Campo | Valor |
-|---|---|
-| Presupuesto del conjunto | ninguno (va en la campaña) |
-| optimization_goal | `LEAD_GENERATION` |
-| billing_event | `IMPRESSIONS` |
-| destination_type | `ON_AD` |
-| page_id | `498748840211226` |
-| Fecha de fin | sin fecha: gasta hasta que se pause |
-| status | `paused` |
-
-Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_audience`):
-
-```json
-{
-  "age_min": 18,
-  "age_max": 65,
-  "geo_locations": {"countries": ["PE"], "location_types": ["home", "recent"]},
-  "targeting_automation": {"advantage_audience": 1, "individual_setting": {"age": 1, "gender": 1}}
-}
-```
-
-## Anuncios
-4 anuncios, uno por pieza. La campaña de referencia tiene 1.
-
-| Campo | Valor |
-|---|---|
-| Tipo | Formulario dentro de Meta |
-| call_to_action | `SIGN_UP`, con `lead_gen_form_id` |
-| lead_gen_form_id | El del formulario `ACTIVO` del grupo en la ficha de la marca |
-| link | `http://fb.me/` |
-| status | `paused` |
-
-`{CELULAR}` es el celular del asesor con 51 y sin espacios. `{CELULAR_LEGIBLE}` es el mismo, sin 51 y en grupos de tres.
-
-### Título
+## Título
 ```
 🎓 ¡CERTIFÍCATE EN CORTO TIEMPO!
 ```
 
-### Texto
+## Texto
 ```
 🎓 ¡𝗖𝗘𝗥𝗧𝗜𝗙Í𝗖𝗔𝗧𝗘 𝗘𝗡 𝗖𝗢𝗥𝗧𝗢 𝗧𝗜𝗘𝗠𝗣𝗢!
 
@@ -98,8 +61,8 @@ Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_
 🚀 ¡Amplía tus oportunidades profesionales con CINTDEL!
 
 📲 INFORMES E INSCRIPCIONES:
-WhatsApp: {CELULAR_LEGIBLE}
-👉 https://wa.me/{CELULAR}
+WhatsApp: 941 092 442
+👉 https://wa.me/51941092442
 
 📝 ¡Completa el formulario y aprovecha esta gran oportunidad!
 ```

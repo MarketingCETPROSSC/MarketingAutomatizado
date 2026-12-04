@@ -12,10 +12,11 @@ Cada configuración sale de una campaña de Meta que la persona usuaria elige po
 El saludo automático de WhatsApp no se puede leer desde aquí.
 
 ## Secciones
+Lo que se repite no se copia: está en `config/estandar-asesor.md` o `config/estandar-formulario.md`, según el tipo. La configuración empieza indicando cuál usa.
+
 1. **Origen:** marca y grupo, campaña de referencia con ID, fecha de extracción, resultado de un día completo y por qué se eligió.
-2. **Oferta:** qué se promociona, precio, beneficio que obtiene, modalidad o duración. Luego **Revisar antes de usar**, con los errores o dudas encontrados.
-3. **Campaña:** objetivo, categorías, presupuesto, `status: paused`.
-4. **Conjunto de anuncios:** presupuesto, optimización, puja, destino, página, segmentación, `status: paused`.
-5. **Anuncios:** cantidad, botón, título y texto con `https://wa.me/{CELULAR}`.
+2. **Oferta:** qué se promociona, precio, beneficio que obtiene, modalidad o duración. Es referencial. Luego **Revisar antes de usar**, con los errores o dudas encontrados.
+3. **Excepciones al estándar:** solo los valores de la campaña de referencia que no coinciden con el estándar (objetivo, presupuesto, optimización, puja, segmentación…). Si cambia la segmentación, se escribe completa. Si no hay diferencias: "Ninguna".
+4. **Título y Texto:** en asesor, con `https://wa.me/{CELULAR}`; en formulario, con el número de la marca y la frase final para completar el formulario.
 
 Lo que falte se marca `POR COMPLETAR`. Una configuración con `POR COMPLETAR` no se usa.

@@ -4,6 +4,38 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-04 16:37 — Estándar de asesor y de formulario
+
+**Nuevo**
+- `config/estandar-asesor.md` y `config/estandar-formulario.md`: lo que se repetía en las 8 configuraciones (objetivo, presupuesto, puja, botón, página, segmentación base).
+
+**Modificado**
+- Las 8 configuraciones: solo origen, oferta, revisar, excepciones al estándar, título y texto (312 líneas menos). Excepciones: segmentación en Stpol `general`, Stpol `presencial` y SantaFe `titulacion`; compras por mensaje en SantaFe `certificacion` y Cintdel asesor; presupuesto en el conjunto en SantaFe `convalidacion`.
+- Textos de formulario de Stpol `convalidacion`, Stpol `presencial` y SantaFe `convalidacion`: terminan con "¡Completa el formulario…!" (regla 9).
+- Stpol `general`: título "¡Estudia con solo S/45 al mes!".
+- Cintdel asesor: "primera pensión S/30", como el flyer; título "¡Certifícate en corto tiempo!".
+- SantaFe `convalidacion` desbloqueado. `reglas/aprobacion-y-gasto.md`: las ofertas son referenciales y no bloquean, pausan ni cancelan.
+- Regla 8 y skill `crear-campana`: los flyers pueden repetirse; con menos de 4 se usan los que haya; lee el estándar y aplica las excepciones.
+- Fichas: autorizaciones tomadas de flyers y anuncios publicados; ID de formulario por confirmar (`956981943758563`).
+- `CLAUDE.md`, `config/indice.md`, `plantillas/config-campana.md` y `paraElUsuario.md`: explican el estándar.
+
+## 2026-12-04 15:27 — Cursos tomados de los flyers del 3 de diciembre
+
+**Modificado**
+- `marcas/cintdel.md`: 8 cursos, nombre, lema y autorización por confirmar, tomados del flyer de sus dos campañas.
+- `marcas/stpol.md`: cursos confirmados con 9 flyers; variantes del nombre ("Instituto Superior Empresarial") y del convenio con UGEL Huamanga anotadas como `POR CONFIRMAR`. Sale el pendiente de Mayra: es de SantaFe.
+- `marcas/santa-fe.md`: los 7 programas de titulación también son de `convalidacion`; motivo del bloqueo de `convalidacion` explicado en pendientes.
+- Pendiente en Stpol y SantaFe: los flyers de convalidación imprimen el celular de Mayra, no el número de la marca.
+
+## 2026-12-04 10:13 — Números de marca, campañas de formulario y Cintdel asesor
+
+**Nuevo**
+- `config/Cintdel-config-general-asesor.md`: de `YANI-SUSAN-CINTDEL-TODOS`, para que Susana tenga campaña propia.
+
+**Modificado**
+- Fichas: números de marca confirmados (Stpol 987 289 910, SantaFe 941 493 113, Cintdel 941 092 442; certificaciones, convalidaciones y UGEL 976 344 774). Carlos vuelve a `ACTIVO`.
+- Campañas de formulario: una sola por formulario, `Marca-Formulario-AAAAMMDD-grupo-NN`, con el número de la marca en el texto. Actualizados las 4 configuraciones de formulario, la skill `crear-campana`, `CLAUDE.md`, `config/indice.md` y `paraElUsuario.md`.
+
 ## 2026-12-04 09:45 — Asesores confirmados
 
 **Modificado**

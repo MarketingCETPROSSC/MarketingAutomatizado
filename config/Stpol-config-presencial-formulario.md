@@ -1,5 +1,7 @@
 # Stpol — configuración presencial (formulario)
 
+Usa [estandar-formulario.md](estandar-formulario.md). Aquí va solo lo propio de este grupo.
+
 ## Origen
 | Dato | Valor |
 |---|---|
@@ -12,6 +14,8 @@
 Este archivo es una copia fija: si la campaña de referencia cambia en Meta, este archivo no cambia solo.
 
 ## Oferta
+Referencial: va en el texto, pero no es motivo para bloquear, pausar ni cancelar.
+
 | Dato | Valor |
 |---|---|
 | Qué se promociona | Cursos presenciales en Ayacucho |
@@ -20,28 +24,12 @@ Este archivo es una copia fija: si la campaña de referencia cambia en Meta, est
 | Duración y modalidad | 4 meses, 100% presencial, sede Ayacucho |
 
 ## Revisar antes de usar
-- El original lleva el número de la marca 987 289 910 y un enlace `w.app`: se reemplazaron por los del asesor.
+- El texto lleva el número de la marca para este grupo (987 289 910).
+- Advantage+ puede ampliar también la ubicación (`geo: 1`): para una oferta presencial conviene decidir si se permite.
+- Se agregó al final "¡Completa el formulario…!", porque el botón abre el formulario (regla 9).
 
-## Campaña
-| Campo | Valor |
-|---|---|
-| objective | `OUTCOME_LEADS` |
-| special_ad_categories | `[]` |
-| Presupuesto de campaña | `daily_budget: 5000` (S/50 al día por campaña), `bid_strategy: LOWEST_COST_WITHOUT_CAP` |
-| status | `paused` |
-
-## Conjunto de anuncios
-| Campo | Valor |
-|---|---|
-| Presupuesto del conjunto | ninguno (va en la campaña) |
-| optimization_goal | `LEAD_GENERATION` |
-| billing_event | `IMPRESSIONS` |
-| destination_type | `ON_AD` |
-| page_id | `498748840211226` |
-| Fecha de fin | sin fecha: gasta hasta que se pause |
-| status | `paused` |
-
-Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_audience`):
+## Excepciones al estándar
+Segmentación (reemplaza la del estándar; solo la región Ayacucho):
 
 ```json
 {
@@ -52,27 +40,12 @@ Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_
 }
 ```
 
-## Anuncios
-4 anuncios, uno por pieza. La campaña de referencia tiene 1.
-
-| Campo | Valor |
-|---|---|
-| Tipo | Formulario dentro de Meta |
-| call_to_action | `SIGN_UP`, con `lead_gen_form_id` |
-| lead_gen_form_id | El del formulario `ACTIVO` del grupo en la ficha de la marca |
-| link | `http://fb.me/` |
-| status | `paused` |
-
-`{CELULAR}` es el celular del asesor con 51 y sin espacios. `{CELULAR_LEGIBLE}` es el mismo, sin 51 y en grupos de tres.
-
-Región: Ayacucho. Advantage+ puede ampliar también la ubicación (`geo: 1`): para una oferta presencial conviene decidir si se permite.
-
-### Título
+## Título
 ```
 🎓 ¡𝗔𝗬𝗔𝗖𝗨𝗖𝗛𝗢, 𝗘𝗦𝗧𝗨𝗗𝗜𝗔 𝗣𝗢𝗥 𝗦𝗢𝗟𝗢 𝗦/𝟴𝟬!
 ```
 
-### Texto
+## Texto
 ```
 🎓 ¡𝗔𝗬𝗔𝗖𝗨𝗖𝗛𝗢, 𝗘𝗦𝗧𝗨𝗗𝗜𝗔 𝗣𝗢𝗥 𝗦𝗢𝗟𝗢 𝗦/𝟴𝟬!
 
@@ -93,6 +66,8 @@ Región: Ayacucho. Advantage+ puede ampliar también la ubicación (`geo: 1`): p
 🚀 𝗦𝗧𝗣𝗢𝗟, 𝗧𝗨 𝗣𝗥𝗜𝗠𝗘𝗥 𝗣𝗔𝗦𝗢 𝗔 𝗟𝗔 𝗦𝗨𝗣𝗘𝗥𝗔𝗖𝗜Ó𝗡.
 
 📲 INFORMES Y MATRÍCULAS:
-WhatsApp: {CELULAR_LEGIBLE}
-👉 https://wa.me/{CELULAR}
+WhatsApp: 987 289 910
+👉 https://wa.me/51987289910
+
+📝 ¡Completa el formulario y aprovecha esta gran oportunidad!
 ```

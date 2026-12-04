@@ -9,7 +9,7 @@ Si algo falla, no crear ese anuncio y anotar el motivo.
 5. No quedan campos sin completar (`[COLOCAR FECHA]`) ni fechas de inicio vencidas.
 6. No muestra nombres, rostros o documentos de personas sin autorización confirmada.
 7. Descartar duplicados (mismo tamaño en bytes o mismo contenido).
-8. No existe ya una campaña activa o en pausa con la misma pieza y el mismo asesor. Se comprueba en Meta buscando el ID de Drive en los nombres de anuncio. Las campañas anteriores a este formato no lo tienen: en ellas no se puede comprobar así.
+8. Una pieza puede repetirse en otras campañas, asesores y días. Solo dentro de una misma campaña no se usa dos veces.
 9. El texto pide la misma acción que el botón: en WhatsApp, escribir; en formulario, completar el formulario. Si no coinciden, se ajusta el texto.
 10. El nombre de la marca está bien escrito (por ejemplo, STPOL, no SPOL).
 11. Frases de urgencia como "promoción de hoy" están permitidas como recurso comercial si la promoción existe.

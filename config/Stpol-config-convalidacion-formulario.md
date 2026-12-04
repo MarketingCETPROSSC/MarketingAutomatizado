@@ -1,5 +1,7 @@
 # Stpol — configuración convalidacion (formulario)
 
+Usa [estandar-formulario.md](estandar-formulario.md). Aquí va solo lo propio de este grupo.
+
 ## Origen
 | Dato | Valor |
 |---|---|
@@ -12,6 +14,8 @@
 Este archivo es una copia fija: si la campaña de referencia cambia en Meta, este archivo no cambia solo.
 
 ## Oferta
+Referencial: va en el texto, pero no es motivo para bloquear, pausar ni cancelar.
+
 | Dato | Valor |
 |---|---|
 | Qué se promociona | Convalidación de experiencia laboral para auxiliares de educación |
@@ -20,58 +24,18 @@ Este archivo es una copia fija: si la campaña de referencia cambia en Meta, est
 | Duración y modalidad | No figura en el anuncio |
 
 ## Revisar antes de usar
-- "Visado por la UGEL Huamanga" y "certificado para ascensos laborales": se validan con la autorización de la ficha de la marca.
-- El original lleva el número 902 463 838 y un enlace `w.app`: se reemplazaron por los del asesor.
+- El original y el flyer muestran 902 463 838 (celular de Mayra). El texto lleva el número de la marca para este grupo (976 344 774).
+- Se agregó al final "¡Completa el formulario…!", porque el botón abre el formulario (regla 9).
 
-## Campaña
-| Campo | Valor |
-|---|---|
-| objective | `OUTCOME_LEADS` |
-| special_ad_categories | `[]` |
-| Presupuesto de campaña | `daily_budget: 5000` (S/50 al día por campaña), `bid_strategy: LOWEST_COST_WITHOUT_CAP` |
-| status | `paused` |
+## Excepciones al estándar
+Ninguna.
 
-## Conjunto de anuncios
-| Campo | Valor |
-|---|---|
-| Presupuesto del conjunto | ninguno (va en la campaña) |
-| optimization_goal | `LEAD_GENERATION` |
-| billing_event | `IMPRESSIONS` |
-| destination_type | `ON_AD` |
-| page_id | `498748840211226` |
-| Fecha de fin | sin fecha: gasta hasta que se pause |
-| status | `paused` |
-
-Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_audience`):
-
-```json
-{
-  "age_min": 18,
-  "age_max": 65,
-  "geo_locations": {"countries": ["PE"], "location_types": ["home", "recent"]},
-  "targeting_automation": {"advantage_audience": 1, "individual_setting": {"age": 1, "gender": 1}}
-}
-```
-
-## Anuncios
-4 anuncios, uno por pieza. La campaña de referencia tiene 1.
-
-| Campo | Valor |
-|---|---|
-| Tipo | Formulario dentro de Meta |
-| call_to_action | `SIGN_UP`, con `lead_gen_form_id` |
-| lead_gen_form_id | El del formulario `ACTIVO` del grupo en la ficha de la marca |
-| link | `http://fb.me/` |
-| status | `paused` |
-
-`{CELULAR}` es el celular del asesor con 51 y sin espacios. `{CELULAR_LEGIBLE}` es el mismo, sin 51 y en grupos de tres.
-
-### Título
+## Título
 ```
 🎓 ¡𝗖𝗢𝗡𝗩𝗔𝗟𝗜𝗗𝗔 𝗧𝗨 𝗘𝗫𝗣𝗘𝗥𝗜𝗘𝗡𝗖𝗜𝗔 𝗟𝗔𝗕𝗢𝗥𝗔𝗟!
 ```
 
-### Texto
+## Texto
 ```
 🎓 ¡𝗖𝗢𝗡𝗩𝗔𝗟𝗜𝗗𝗔 𝗧𝗨 𝗘𝗫𝗣𝗘𝗥𝗜𝗘𝗡𝗖𝗜𝗔 𝗟𝗔𝗕𝗢𝗥𝗔𝗟!
 
@@ -87,6 +51,8 @@ Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_
 🚀 𝗦𝗧𝗣𝗢𝗟, 𝗧𝗨 𝗣𝗥𝗜𝗠𝗘𝗥 𝗣𝗔𝗦𝗢 𝗔 𝗟𝗔 𝗦𝗨𝗣𝗘𝗥𝗔𝗖𝗜Ó𝗡.
 
 📲 INFORMES E INSCRIPCIONES:
-WhatsApp: {CELULAR_LEGIBLE}
-👉 https://wa.me/{CELULAR}
+WhatsApp: 976 344 774
+👉 https://wa.me/51976344774
+
+📝 ¡Completa el formulario y aprovecha esta gran oportunidad!
 ```

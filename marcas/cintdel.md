@@ -3,17 +3,18 @@
 ## 1. Identidad en anuncios
 | Dato | Valor |
 |---|---|
-| Código de marca (para nombres) | `Cintdel` (`POR CONFIRMAR`: en tu carpeta local aparece "Cindelt") |
-| Nombre que se usa en anuncios | POR COMPLETAR |
-| Lema | POR COMPLETAR |
-| Autorización que se puede mencionar | POR COMPLETAR |
+| Código de marca (para nombres) | `Cintdel` (así se escribe en el logo del flyer) |
+| Nombre que se usa en anuncios | Cintdel |
+| Lema | Capacitación, formación y certificación educativa (texto del logo) |
+| Autorización que se puede mencionar | "Convenio con UGEL Huamanga"; "Recibe certificaciones con valor oficial"; "UGEL y respaldo del Ministerio de Educación"; logo del Ministerio de Educación en la pieza. Tomado del flyer y los anuncios publicados al 2026-12-03 |
 
 ## 2. Números de la marca (impresos en las piezas)
-No son destino del botón ni del enlace de WhatsApp.
+Se imprimen en las piezas y van en el texto de las campañas de formulario. En las campañas de asesor, el botón usa el celular del asesor; si coincide con el de la marca, es correcto.
 
 | Número | En qué piezas aparece |
 |---|---|
-| POR COMPLETAR | |
+| 51941092442 | Cintdel. Es también el celular de Susana |
+| 51976344774 | Certificaciones, convalidaciones y UGEL (número compartido por las marcas) |
 
 ## 3. Asesores de venta
 Cada asesor `ACTIVO` recibe una campaña por cada grupo suyo con configuración `ACTIVA`. Su celular es el destino del botón y del enlace `https://wa.me/CELULAR` del texto.
@@ -35,14 +36,25 @@ Segunda forma de contacto, para configuraciones de formulario. Cada grupo con ca
 
 | Formulario | Enlace | ID | Grupos | Estado |
 |---|---|---|---|---|
-| | | | general | POR CONFIRMAR |
+| | | `956981943758563` (por confirmar) | general | POR CONFIRMAR |
+
+El ID por confirmar es el valor que Meta reporta en el botón (`call_to_action_asset`) de las 7 campañas de formulario del 2026-12-03, de las tres marcas: o es un solo formulario compartido o es otro identificador. Confirmarlo en Meta antes de marcarlo `ACTIVO`.
 
 ## 5. Cursos
 Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.
 
 | Curso | Grupo | Estado |
 |---|---|---|
-| POR COMPLETAR | | POR VERIFICAR |
+| Auxiliar de Educación Inicial | general | POR VERIFICAR |
+| Computación | general | POR VERIFICAR |
+| Estimulación Temprana | general | POR VERIFICAR |
+| Diseño Gráfico | general | POR VERIFICAR |
+| Inglés Americano | general | POR VERIFICAR |
+| Quechua | general | POR VERIFICAR |
+| Edición de Video y Web | general | POR VERIFICAR |
+| Excel (Básico e Intermedio) | general | POR VERIFICAR |
+
+Fuente: flyer de las campañas del 2026-12-03 (`YANI-FORMULARIO-CINTDEL` y `YANI-SUSAN-CINTDEL-TODOS`).
 
 ## 6. Carpeta de piezas en Drive
 Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo basta crear su subcarpeta; no hay que editar esta tabla. De cada grupo se usan solo los archivos directos.
@@ -56,8 +68,7 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 - Sin restricciones propias registradas; aplican las de `reglas/revision-antes-de-publicar.md`.
 
 ## 8. Pendientes
-- [ ] 4 flyers o videos
-- [ ] Identidad, números de la marca y cursos
+- [ ] Subir flyers a Drive `Cintdel/general` (está vacía; basta uno)
 - [ ] Nombre completo de Susana
-- [ ] Enlace del formulario y confirmar la página de Facebook (en `config/Cintdel-config-general-formulario.md`)
+- [ ] Confirmar el ID y el enlace del formulario (sección 4)
 - [ ] Logo

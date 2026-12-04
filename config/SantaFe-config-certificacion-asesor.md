@@ -1,5 +1,7 @@
 # SantaFe — configuración certificacion (asesor)
 
+Usa [estandar-asesor.md](estandar-asesor.md). Aquí va solo lo propio de este grupo.
+
 ## Origen
 | Dato | Valor |
 |---|---|
@@ -12,69 +14,30 @@
 Este archivo es una copia fija: si la campaña de referencia cambia en Meta, este archivo no cambia solo.
 
 ## Oferta
+Referencial: va en el texto, pero no es motivo para bloquear, pausar ni cancelar.
+
 | Dato | Valor |
 |---|---|
 | Qué se promociona | Certificación (formación continua) |
-| Precio | Matrícula S/35 (antes S/80), pensión mensual S/55 (antes S/130) |
-| Beneficio que obtiene | Certificado "con respaldo del Ministerio de Educación" (texto del anuncio) |
+| Precio | Matrícula S/35 (antes S/80), pensión mensual S/55 (antes S/130; los flyers dicen S/150) |
+| Beneficio que obtiene | Certificado "con respaldo del Ministerio de Educación" (texto del anuncio y flyers) |
 | Duración y modalidad | Virtual y presencial. La duración no figura |
 
 ## Revisar antes de usar
-- Optimiza para **compras por mensaje** (`MESSAGING_PURCHASE_CONVERSION`), no para conversaciones. Ese día también fue lo mejor del grupo, pero conviene confirmar que se quiere así.
 - Se cambió "completa el formulario" por "escríbenos por WhatsApp", porque el botón abre WhatsApp (regla 9).
-- "Respaldo del Ministerio de Educación": se valida con la autorización de la ficha de la marca.
 - El original lleva un enlace `w.app`: se reemplazó por el del asesor.
 
-## Campaña
+## Excepciones al estándar
 | Campo | Valor |
 |---|---|
-| objective | `OUTCOME_ENGAGEMENT` |
-| special_ad_categories | `[]` |
-| Presupuesto de campaña | ninguno (`is_adset_budget_sharing_enabled: false`) |
-| status | `paused` |
+| optimization_goal | `MESSAGING_PURCHASE_CONVERSION` (compras por mensaje), como la campaña de referencia. El 2026-12-03 fue lo mejor del grupo; se puede cambiar a `CONVERSATIONS` |
 
-## Conjunto de anuncios
-| Campo | Valor |
-|---|---|
-| daily_budget | `3000` (S/30 al día por campaña) |
-| optimization_goal | `MESSAGING_PURCHASE_CONVERSION` |
-| billing_event | `IMPRESSIONS` |
-| Puja | `LOWEST_COST_WITHOUT_CAP` |
-| destination_type | `WHATSAPP` |
-| page_id | `498748840211226` |
-| whatsapp_phone_number | celular del asesor |
-| Fecha de fin | sin fecha: gasta hasta que se pause |
-| status | `paused` |
-
-Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_audience`):
-
-```json
-{
-  "age_min": 18,
-  "age_max": 65,
-  "geo_locations": {"countries": ["PE"], "location_types": ["home", "recent"]},
-  "targeting_automation": {"advantage_audience": 1, "individual_setting": {"age": 1, "gender": 1}}
-}
-```
-
-## Anuncios
-4 anuncios, uno por pieza. La campaña de referencia tiene 1.
-
-| Campo | Valor |
-|---|---|
-| Tipo | Conversación de WhatsApp |
-| call_to_action | `WHATSAPP_MESSAGE`, `app_destination: WHATSAPP` |
-| link | `https://api.whatsapp.com/send` |
-| status | `paused` |
-
-`{CELULAR}` es el celular del asesor con 51 y sin espacios.
-
-### Título
+## Título
 ```
 🎓 ¡𝗖𝗘𝗥𝗧𝗜𝗙Í𝗖𝗔𝗧𝗘 𝗖𝗢𝗡 𝗥𝗘𝗦𝗣𝗔𝗟𝗗𝗢 𝗗𝗘𝗟 𝗠𝗜𝗡𝗜𝗦𝗧𝗘𝗥𝗜𝗢 𝗗𝗘 𝗘𝗗𝗨𝗖𝗔𝗖𝗜Ó𝗡!
 ```
 
-### Texto
+## Texto
 ```
 🎓 ¡𝗖𝗘𝗥𝗧𝗜𝗙Í𝗖𝗔𝗧𝗘 𝗖𝗢𝗡 𝗥𝗘𝗦𝗣𝗔𝗟𝗗𝗢 𝗗𝗘𝗟 𝗠𝗜𝗡𝗜𝗦𝗧𝗘𝗥𝗜𝗢 𝗗𝗘 𝗘𝗗𝗨𝗖𝗔𝗖𝗜Ó𝗡!
 

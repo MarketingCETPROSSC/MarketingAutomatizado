@@ -11,7 +11,7 @@ Estructura estándar de la ficha de una marca. Solo datos necesarios para public
 | Autorización que se puede mencionar | |
 
 ## 2. Números de la marca (impresos en las piezas)
-No son destino del botón ni del enlace de WhatsApp.
+Se imprimen en las piezas y van en el texto de las campañas de formulario. En las campañas de asesor, el botón usa el celular del asesor; si coincide con el de la marca, es correcto.
 
 | Número | En qué piezas aparece |
 |---|---|

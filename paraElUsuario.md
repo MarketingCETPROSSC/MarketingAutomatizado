@@ -17,12 +17,15 @@ MarketingAutomatizado/
 ├── config/
 │   ├── indice.md ✏️                     → eliges la configuración ACTIVA
 │   │   (nombre: Marca-config-grupo-tipo; tipo asesor = WhatsApp, formulario = formulario de Meta)
+│   ├── estandar-asesor.md ⚪            → lo que se repite en todas las de WhatsApp
+│   ├── estandar-formulario.md ⚪        → lo que se repite en todas las de formulario
 │   ├── Stpol-config-general-asesor.md 🔸
 │   ├── Stpol-config-convalidacion-formulario.md 🔸
 │   ├── Stpol-config-presencial-formulario.md 🔸   → Ayacucho
 │   ├── SantaFe-config-titulacion-asesor.md 🔸
 │   ├── SantaFe-config-certificacion-asesor.md 🔸
-│   ├── SantaFe-config-convalidacion-formulario.md 🔸 → grupo bloqueado
+│   ├── SantaFe-config-convalidacion-formulario.md 🔸
+│   ├── Cintdel-config-general-asesor.md 🔸
 │   └── Cintdel-config-general-formulario.md 🔸
 ├── marcas/
 │   ├── stpol.md ✏️                      → asesores, cursos y carpetas de flyers
@@ -52,7 +55,9 @@ MARKETING DIGITAL/
 └── Cintdel/   → general
 ```
 
-Se usan los 4 flyers o videos subidos más recientemente a cada grupo.
+Se usan los 4 flyers o videos subidos más recientemente a cada grupo; si hay menos, los que haya. Los mismos flyers se repiten en las campañas de todos los asesores y en otros días.
+
+Cada configuración solo guarda su oferta, título, texto y lo que la diferencia del estándar (por ejemplo, otra segmentación). Lo común (objetivo, presupuesto, botón, página) está en `estandar-asesor.md` o `estandar-formulario.md`: si cambias algo ahí, cambia para todas las marcas.
 
 ## Cómo agregar un grupo nuevo a cualquier marca
 
@@ -70,13 +75,23 @@ CAMPAÑA    Stpol-Carlos-20261203-general-01        → marca, asesor, fecha, gr
     ├── AD01 - ID del flyer 1
     ├── AD02 - ID del flyer 2
     ├── AD03 - ID del flyer 3
-    └── AD04 - ID del flyer 4                      → mismo texto y botón, distinto flyer
+    └── AD04 - ID del flyer 4                      → mismo texto y botón, distinto flyer (hasta 4)
 ```
 
 - `AD01` significa Anuncio número 01.
 - El ID del flyer es el de su archivo en Drive. Sirve para comparar flyers y no repetirlos.
 - Una campaña por **asesor y grupo**, siempre creada **en pausa**.
-- Los S/30 son del conjunto y se comparten entre los 4 anuncios; Meta no los reparte por igual.
+- Los S/30 son del conjunto y se comparten entre sus anuncios; Meta no los reparte por igual.
+
+En las configuraciones de **formulario** no hay asesores: se crea una sola campaña por formulario.
+
+```
+CAMPAÑA    Stpol-Formulario-20261204-convalidacion-01   → marca, "Formulario", fecha, grupo y número
+└── CONJUNTO    ... - convalidacion-formulario          → público
+    ├── AD01 … AD04 - ID del flyer                      → botón que abre el formulario del grupo
+```
+
+El texto lleva el número de la marca: 976 344 774 en certificaciones, convalidaciones y UGEL; 987 289 910 en Stpol; 941 493 113 en SantaFe; 941 092 442 en Cintdel.
 
 ## Para qué nos ayuda
 

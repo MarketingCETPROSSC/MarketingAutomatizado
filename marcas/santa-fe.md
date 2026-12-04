@@ -6,15 +6,15 @@
 | Código de marca (para nombres) | `SantaFe` |
 | Nombre que se usa en anuncios | CETPRO Los Ángeles de Santa Fe |
 | Lema | Formamos personas, construimos futuros |
-| Autorización que se puede mencionar | R.D.R. N.° 00843-2022 (impresa en las piezas) |
+| Autorización que se puede mencionar | "CETPRO: R.D.R. N.° 00843-2022"; "Con el respaldo del Ministerio de Educación" y "Certificado de Formación Continua" (`certificacion`); "CETPRO autorizado por el Ministerio de Educación"; "Título institucional", sujeto al cumplimiento de los requisitos (`titulacion`, `convalidacion`); logo del Ministerio de Educación en las piezas. Tomado de flyers y anuncios publicados al 2026-12-03 |
 
 ## 2. Números de la marca (impresos en las piezas)
-No son destino del botón ni del enlace de WhatsApp.
+Se imprimen en las piezas y van en el texto de las campañas de formulario. En las campañas de asesor, el botón usa el celular del asesor; si coincide con el de la marca, es correcto.
 
 | Número | En qué piezas aparece |
 |---|---|
-| 51941493113 | Titulación 12 meses. Es también el celular de Lidia: las llamadas a ese número le llegan a ella |
-| 51976344774 | Titulación por experiencia (también aparece en piezas de Stpol) |
+| 51941493113 | SantaFe. Es también el celular de Lidia |
+| 51976344774 | Certificaciones, convalidaciones y UGEL (número compartido por las marcas) |
 
 ## 3. Asesores de venta
 Cada asesor `ACTIVO` recibe una campaña por cada grupo suyo con configuración `ACTIVA`. Su celular es el destino del botón y del enlace `https://wa.me/CELULAR` del texto.
@@ -31,7 +31,7 @@ Cada asesor `ACTIVO` recibe una campaña por cada grupo suyo con configuración 
 | Rocio | Rocío Maribel Lizarbe Cárdenas | 51917362638 | titulacion, certificacion | ACTIVO | |
 | Angel | Ángel Gabriel Ramos | 51995378747 | titulacion, certificacion | ACTIVO | |
 | Ines | Inés Merlyn Anchayhua Mallqui | 51989765223 | titulacion, certificacion | ACTIVO | |
-| Mayra | Mayra Danitza Castillo Santa Cruz | 51902463838 | convalidacion | ACTIVO | Sin campaña propia de WhatsApp; su celular aparece en las campañas de formulario de convalidación de SantaFe y de Stpol |
+| Mayra | Mayra Danitza Castillo Santa Cruz | 51902463838 | convalidacion | ACTIVO | Es de SantaFe. Sin campaña de WhatsApp activa: el grupo `convalidacion` solo tiene configuración de formulario. Su celular está impreso en el flyer de convalidación del 2026-12-03 |
 
 ## 4. Formularios
 Segunda forma de contacto, para configuraciones de formulario. Cada grupo con campaña de formulario necesita un formulario `ACTIVO`. El enlace no cambia y de él sale el ID.
@@ -41,20 +41,22 @@ Segunda forma de contacto, para configuraciones de formulario. Cada grupo con ca
 
 | Formulario | Enlace | ID | Grupos | Estado |
 |---|---|---|---|---|
-| | | | | POR CONFIRMAR |
+| | | `956981943758563` (por confirmar) | convalidacion | POR CONFIRMAR |
+
+El ID por confirmar es el valor que Meta reporta en el botón (`call_to_action_asset`) de las 7 campañas de formulario del 2026-12-03, de las tres marcas: o es un solo formulario compartido o es otro identificador. Confirmarlo en Meta antes de marcarlo `ACTIVO`.
 
 ## 5. Cursos
 Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.
 
 | Curso | Grupo | Estado |
 |---|---|---|
-| Asistencia en Contabilidad | titulacion | POR VERIFICAR |
-| Apoyo Administrativo | titulacion | POR VERIFICAR |
-| Asistencia en Cocina | titulacion | POR VERIFICAR |
-| Panadería y Pastelería | titulacion | POR VERIFICAR |
-| Soporte Técnico y Centros de Cómputo | titulacion | POR VERIFICAR |
-| Peluquería y Barbería | titulacion | POR VERIFICAR |
-| Asistencia al Niño y al Adulto Mayor | titulacion | POR VERIFICAR |
+| Asistencia en Contabilidad | titulacion, convalidacion | POR VERIFICAR |
+| Apoyo Administrativo | titulacion, convalidacion | POR VERIFICAR |
+| Asistencia en Cocina | titulacion, convalidacion | POR VERIFICAR |
+| Panadería y Pastelería | titulacion, convalidacion | POR VERIFICAR |
+| Soporte Técnico y Centros de Cómputo | titulacion, convalidacion | POR VERIFICAR |
+| Peluquería y Barbería | titulacion, convalidacion | POR VERIFICAR |
+| Asistencia al Niño y al Adulto Mayor | titulacion, convalidacion | POR VERIFICAR |
 | Banca y Negocios | certificacion | POR VERIFICAR |
 | Gestión Contable Empresarial | certificacion | POR VERIFICAR |
 | Administración y Gestión Empresarial | certificacion | POR VERIFICAR |
@@ -66,20 +68,21 @@ Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios v
 | Asistencia en Fisioterapia | certificacion | POR VERIFICAR |
 | Educación y Desarrollo Infantil | certificacion | POR VERIFICAR |
 
+Fuente: flyers de las campañas del 2026-12-03. `titulacion`: 4 flyers "Titúlate en solo 12 meses" (S/35 y S/65). `certificacion`: 4 flyers "Certifícate con el respaldo del Ministerio de Educación" (S/35 y S/55). `convalidacion`: flyer "Titúlate por experiencia laboral en solo 4 meses", con los 7 programas de titulación.
+
 ## 6. Carpeta de piezas en Drive
 Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo basta crear su subcarpeta; no hay que editar esta tabla. De cada grupo se usan solo los archivos directos.
 
 | Dato | Valor |
 |---|---|
 | Carpeta de la marca (ID) | `1u7TY0HSpMzVu3DiUgTNQUTYdX5HvfjII` |
-| Grupos bloqueados | `convalidacion` (ver pendientes) |
+| Grupos bloqueados | ninguno |
 
 ## 7. No decir
 - Sin restricciones propias registradas; aplican las de `reglas/revision-antes-de-publicar.md`.
 
 ## 8. Pendientes
-- [ ] Confirmar la oferta "titúlate por experiencia en 4 meses" con un responsable; hasta entonces no se usan sus piezas
-- [ ] Confirmar si se puede usar el logo del Ministerio de Educación que aparece en varias piezas
-- [ ] Confirmar a qué marca pertenece el 51976344774
+- [ ] El flyer de `convalidacion` del 2026-12-03 imprime 902 463 838 (celular de Mayra), no el número de la marca 976 344 774
+- [ ] Confirmar el ID y el enlace del formulario de `convalidacion` (sección 4)
 - [ ] Confirmar la página de Facebook (en la configuración)
 - [ ] Logo
