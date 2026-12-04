@@ -24,7 +24,7 @@ Referencial: va en el texto, pero no es motivo para bloquear, pausar ni cancelar
 | Duración y modalidad | 12 meses, virtual y presencial |
 
 ## Revisar antes de usar
-- `~~S/80~~` y `~~S/150~~` probablemente se ven con las rayitas en Facebook.
+- El original escribía `~~S/80~~` y `~~S/150~~`, que en Facebook se ven con las rayitas: se quitaron, igual que en Stpol general (2026-12-04).
 - El original lleva un enlace `w.app`: se reemplazó por el del asesor.
 
 ## Excepciones al estándar
@@ -64,8 +64,8 @@ Ciudades: Ayacucho y Chiclayo. Regiones: Áncash, Apurímac, Arequipa, Cajamarca
 
 🔥 ¡Aprovecha nuestra PROMOCIÓN ESPECIAL!
 
-🔴 Matrícula: Antes ~~S/80~~, 𝐚𝐡𝐨𝐫𝐚 𝐒/𝟑𝟓.
-🔴 Pensión mensual: Antes ~~S/150~~, 𝐚𝐡𝐨𝐫𝐚 𝐒/𝟔𝟓.
+🔴 Matrícula: Antes S/80, 𝐚𝐡𝐨𝐫𝐚 𝐒/𝟑𝟓.
+🔴 Pensión mensual: Antes S/150, 𝐚𝐡𝐨𝐫𝐚 𝐒/𝟔𝟓.
 
 ✅ Enseñanza desde cero.
 ✅ Modalidad virtual y presencial.

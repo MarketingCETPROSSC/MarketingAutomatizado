@@ -4,6 +4,13 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-04 13:21 — Nueva asesora de SantaFe y grupos activos
+
+**Modificado**
+- `marcas/santa-fe.md`: asesora `AnaMaria` (Ana María Mejía Núñez, 51938218486), grupos `titulacion` y `certificacion` como Rocío. Pendiente: su WhatsApp no está vinculado a la página de Facebook.
+- `config/indice.md`: `SantaFe-config-titulacion-asesor.md` y `SantaFe-config-certificacion-asesor.md` pasan a `ACTIVA`.
+- `config/SantaFe-config-titulacion-asesor.md`: precio anterior sin rayitas, como en Stpol general.
+
 ## 2026-12-04 13:09 — Stpol general activa
 
 **Modificado**

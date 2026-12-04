@@ -28,8 +28,8 @@ Asesores: [marcas/santa-fe.md](../marcas/santa-fe.md)
 
 | Estado | Grupo | Tipo | Archivo | Campaña de referencia | Para qué |
 |---|---|---|---|---|---|
-| INACTIVA | titulacion | asesor | [SantaFe-config-titulacion-asesor.md](SantaFe-config-titulacion-asesor.md) | `PAOLO-ANGEL-SANTA-FE-TODOS-2` | Regiones seleccionadas, 22 a 65 años. S/1.15 por conversación |
-| INACTIVA | certificacion | asesor | [SantaFe-config-certificacion-asesor.md](SantaFe-config-certificacion-asesor.md) | `PAOLO-ANGEL-SANTA-FE-TODOS-3-CERTIFICATE` | Todo el Perú, 18 a 65 años. S/2.46 por conversación |
+| ACTIVA | titulacion | asesor | [SantaFe-config-titulacion-asesor.md](SantaFe-config-titulacion-asesor.md) | `PAOLO-ANGEL-SANTA-FE-TODOS-2` | Regiones seleccionadas, 22 a 65 años. S/1.15 por conversación |
+| ACTIVA | certificacion | asesor | [SantaFe-config-certificacion-asesor.md](SantaFe-config-certificacion-asesor.md) | `PAOLO-ANGEL-SANTA-FE-TODOS-3-CERTIFICATE` | Todo el Perú, 18 a 65 años. S/2.46 por conversación |
 | INACTIVA | convalidacion | formulario | [SantaFe-config-convalidacion-formulario.md](SantaFe-config-convalidacion-formulario.md) | `YANI-FORMULARIO-SANTA FE-CONVALIDACIONES - TITULACIONES` | Todo el Perú. S/2.85 por formulario |
 
 ## Cintdel
