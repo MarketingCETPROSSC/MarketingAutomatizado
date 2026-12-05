@@ -37,5 +37,5 @@ Asesores: [marcas/cintdel.md](../marcas/cintdel.md)
 
 | Estado | Grupo | Tipo | Archivo | Campaña de referencia | Para qué |
 |---|---|---|---|---|---|
-| INACTIVA | general | asesor | [Cintdel-config-general-asesor.md](Cintdel-config-general-asesor.md) | `YANI-SUSAN-CINTDEL-TODOS` | Todo el Perú. S/3.90 por conversación |
+| ACTIVA | general | asesor | [Cintdel-config-general-asesor.md](Cintdel-config-general-asesor.md) | `YANI-SUSAN-CINTDEL-TODOS` | Todo el Perú. S/3.90 por conversación |
 | INACTIVA | general | formulario | [Cintdel-config-general-formulario.md](Cintdel-config-general-formulario.md) | `YANI-FORMULARIO-CINTDEL` | Todo el Perú. S/2.82 por formulario |
