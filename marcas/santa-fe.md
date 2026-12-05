@@ -31,7 +31,7 @@ Cada asesor `ACTIVO` recibe una campaña por cada grupo suyo con configuración 
 | Rocio | Rocío Maribel Lizarbe Cárdenas | 51917362638 | titulacion, certificacion | ACTIVO | |
 | Angel | Ángel Gabriel Ramos | 51995378747 | titulacion, certificacion | ACTIVO | |
 | Ines | Inés Merlyn Anchayhua Mallqui | 51989765223 | titulacion, certificacion | ACTIVO | |
-| AnaMaria | Ana María Mejía Núñez | 51938218486 | titulacion, certificacion | ACTIVO | Agregada el 2026-12-04, con los grupos de Rocío. Su WhatsApp aún no está vinculado a la página de Facebook: Meta rechaza crear sus conjuntos hasta que se vincule |
+| AnaMaria | Ana María Mejía Núñez | 51938218486 | titulacion, certificacion | ACTIVO | Agregada el 2026-12-04, con los grupos de Rocío. WhatsApp vinculado a la página el 2026-12-05 |
 | Mayra | Mayra Danitza Castillo Santa Cruz | 51902463838 | convalidacion | ACTIVO | Es de SantaFe. Sin campaña de WhatsApp activa: el grupo `convalidacion` solo tiene configuración de formulario. Su celular está impreso en el flyer de convalidación del 2026-12-03 |
 
 ## 4. Formularios
@@ -84,6 +84,5 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 
 ## 8. Pendientes
 - [ ] El flyer de `convalidacion` del 2026-12-03 imprime 902 463 838 (celular de Mayra), no el número de la marca 976 344 774
-- [ ] Vincular el WhatsApp de Ana María (938 218 486) a la página de Facebook y completar sus campañas `SantaFe-AnaMaria-20261204-titulacion-01` y `SantaFe-AnaMaria-20261204-certificacion-01`, que se crearon vacías y en pausa
 - [ ] Confirmar la página de Facebook (en la configuración)
 - [ ] Logo

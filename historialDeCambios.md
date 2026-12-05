@@ -4,6 +4,11 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-05 09:33 — WhatsApp de Ana María vinculado
+
+**Modificado**
+- `marcas/santa-fe.md`: el WhatsApp de Ana María ya está vinculado a la página; sale el pendiente. Sus dos campañas quedaron completas en Meta.
+
 ## 2026-12-04 13:21 — Nueva asesora de SantaFe y grupos activos
 
 **Modificado**
