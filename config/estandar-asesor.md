@@ -18,7 +18,7 @@ Una campaña por asesor `ACTIVO` y grupo.
 | Campo | Valor |
 |---|---|
 | daily_budget | `3000` (S/30 al día por campaña) |
-| optimization_goal | `CONVERSATIONS` |
+| optimization_goal | `CONVERSATIONS` (conversaciones: mensajes iniciados). Siempre este en campañas de asesor; no usar `MESSAGING_PURCHASE_CONVERSION` (compras por mensaje), por decisión del 2026-12-05 |
 | billing_event | `IMPRESSIONS` |
 | Puja | `LOWEST_COST_WITHOUT_CAP` |
 | destination_type | `WHATSAPP` |

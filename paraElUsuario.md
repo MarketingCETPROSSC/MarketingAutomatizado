@@ -55,7 +55,7 @@ MARKETING DIGITAL/
 ├── Stpol/     → general, presencial, convalidacion
 ├── SantaFe/   → titulacion, certificacion, convalidacion
 ├── Cintdel/   → general
-└── Registro de tareas/ → un documento "Pausas AAAA-MM-DD HH:MM" cada vez que la revisión automática pausa algo
+└── Registro de tareas/ → un documento "Revisión AAAA-MM-DD HH:MM - N pausadas" por cada revisión automática (cada 2 horas)
 ```
 
 Se usan los 4 flyers o videos subidos más recientemente a cada grupo; si hay menos, los que haya. Los mismos flyers se repiten en las campañas de todos los asesores y en otros días.

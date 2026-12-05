@@ -28,9 +28,7 @@ Referencial: va en el texto, pero no es motivo para bloquear, pausar ni cancelar
 - El original lleva el número 941 092 442 y un enlace `walink.co`: se reemplazaron por los del asesor.
 
 ## Excepciones al estándar
-| Campo | Valor |
-|---|---|
-| optimization_goal | `MESSAGING_PURCHASE_CONVERSION` (compras por mensaje), como la campaña de referencia. Se puede cambiar a `CONVERSATIONS` |
+Ninguna. La campaña de referencia optimizaba para compras por mensaje; desde el 2026-12-05 se usa conversaciones (mensajes iniciados), como en el estándar.
 
 ## Título
 ```

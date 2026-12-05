@@ -4,7 +4,7 @@
 - Leer Drive y los datos de Meta.
 - Calcular reportes y señalar campañas caras.
 - Pausar campañas, conjuntos y anuncios que cumplan la **Pausa automática por costo** (más abajo). Solo pausar: nunca activar ni borrar.
-- Cuando la revisión automática pausó algo, crear un documento nuevo con lo pausado en la carpeta `Registro de tareas` de Drive (ID en `CLAUDE.md`). Solo crear: no editar, mover, compartir ni borrar archivos.
+- En cada revisión automática, crear un documento nuevo con el resultado (lo pausado, o que no se pausó nada) en la carpeta `Registro de tareas` de Drive (ID en `CLAUDE.md`). Solo crear: no editar, mover, compartir ni borrar archivos.
 
 ## Solo con una instrucción que lo pida
 - Crear campañas, conjuntos y anuncios y **activarlos** (decisión del 2026-12-05). El pedido de crear ya aprueba la activación: se crean en pausa y, cuando todo quedó creado sin errores, se activan en el mismo pedido. Si algo falla, todo queda en pausa y se informa. Solo en una conversación con la persona usuaria; la tarea programada nunca crea ni activa.

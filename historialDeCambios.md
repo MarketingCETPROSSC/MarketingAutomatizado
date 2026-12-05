@@ -4,6 +4,20 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-05 10:07 — Asesores siempre en conversaciones
+
+**Modificado**
+- `config/estandar-asesor.md`: las campañas de asesor optimizan siempre para conversaciones (mensajes iniciados), nunca para compras por mensaje.
+- `config/SantaFe-config-certificacion-asesor.md` y `config/Cintdel-config-general-asesor.md`: sin la excepción de compras por mensaje.
+- En Meta: el conjunto de `SantaFe-AnaMaria-20261204-certificacion-01` pasó de compras por mensaje a conversaciones.
+
+## 2026-12-05 09:47 — Registro en Drive en cada revisión
+
+**Modificado**
+- Skill `revisar-costos`: crea un documento `Revisión AAAA-MM-DD HH:MM - N pausadas` en cada revisión, aunque no pause nada o fallen los datos, para comprobar que la tarea corre.
+- `reglas/aprobacion-y-gasto.md`, `CLAUDE.md` y `paraElUsuario.md`: lo explican.
+- Rutina `revisar-costos-cada-2-horas`: permite un documento por revisión.
+
 ## 2026-12-05 09:39 — Crear campañas incluye activarlas
 
 **Modificado**

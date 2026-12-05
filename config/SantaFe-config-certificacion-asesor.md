@@ -28,9 +28,7 @@ Referencial: va en el texto, pero no es motivo para bloquear, pausar ni cancelar
 - El original lleva un enlace `w.app`: se reemplazó por el del asesor.
 
 ## Excepciones al estándar
-| Campo | Valor |
-|---|---|
-| optimization_goal | `MESSAGING_PURCHASE_CONVERSION` (compras por mensaje), como la campaña de referencia. El 2026-12-03 fue lo mejor del grupo; se puede cambiar a `CONVERSATIONS` |
+Ninguna. La campaña de referencia optimizaba para compras por mensaje; desde el 2026-12-05 se usa conversaciones (mensajes iniciados), como en el estándar.
 
 ## Título
 ```

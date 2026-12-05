@@ -1,6 +1,6 @@
 ---
 name: revisar-costos
-description: Revisa en Meta Ads el costo por resultado del día de todas las campañas activas, pausa la campaña, conjunto o anuncio que supere los límites por marca de `reglas/aprobacion-y-gasto.md` y, si pausó algo, deja un documento en Drive. La ejecuta la tarea programada cada 2 horas; usar también cuando se pida revisar costos y pausar lo caro.
+description: Revisa en Meta Ads el costo por resultado del día de todas las campañas activas, pausa la campaña, conjunto o anuncio que supere los límites por marca de `reglas/aprobacion-y-gasto.md` y deja un documento en Drive en cada revisión. La ejecuta la tarea programada cada 2 horas; usar también cuando se pida revisar costos y pausar lo caro.
 ---
 
 # Revisar costos y pausar
@@ -45,11 +45,13 @@ Terminar con un resumen breve:
 Si no se pausó nada, decirlo en una línea. No modificar el repositorio.
 
 ## 6. Dejar registro en Drive
-Solo si se pausó al menos un elemento:
+En **cada** revisión, aunque no se haya pausado nada o los datos hayan fallado, para que conste que se hizo:
 - Crear un documento nuevo con `create_file` de Google Drive en la carpeta `Registro de tareas` (el ID está en `CLAUDE.md`, "Dónde está cada cosa"), con `contentMimeType: text/plain`.
-- Título: `Pausas AAAA-MM-DD HH:MM`, con la hora de Lima de la revisión.
-- Contenido simple, una línea por elemento pausado: nivel, nombre, marca, tipo, gasto, resultados, costo por resultado y límite. Al final, una línea: "Reactivar requiere aprobación."
+- Título: `Revisión AAAA-MM-DD HH:MM - N pausadas`, con la hora de Lima y la cantidad de elementos pausados en esta revisión (0 si ninguno).
+- Contenido simple:
+  - Primera línea: fecha y hora de Lima, cantidad de filas recibidas de Windsor y antigüedad de los datos si Windsor la informa.
+  - Una línea por elemento pausado: nivel, nombre, marca, tipo, gasto, resultados, costo por resultado y límite. Si no hubo pausas: "No se pausó nada."
+  - Si los datos fallaron: el error, y "No se pausó nada."
+  - Al final: "Reactivar requiere aprobación."
 - No incluir lo que quedó en `REVISAR` ni datos de personas.
 - No editar, mover, compartir ni borrar archivos de Drive. Si el documento no se puede crear, decirlo en el resumen; la pausa ya hecha no se deshace.
-
-Si no se pausó nada, no crear ningún documento.
