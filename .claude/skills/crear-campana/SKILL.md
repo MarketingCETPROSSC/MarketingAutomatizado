@@ -1,9 +1,9 @@
 ---
 name: crear-campana
-description: Crea en pausa campañas de Meta Ads, una por asesor de venta y grupo, para Stpol, SantaFe o Cintdel con las piezas más recientes de Drive y la configuración marcada ACTIVA. Usar cuando se pida crear o preparar campañas.
+description: Crea y activa campañas de Meta Ads, una por asesor de venta y grupo, para Stpol, SantaFe o Cintdel con las piezas más recientes de Drive y la configuración marcada ACTIVA. Usar cuando se pida crear o preparar campañas.
 ---
 
-# Crear campaña en pausa
+# Crear y activar campañas
 
 1. Leer `reglas/` y `config/indice.md`. Para cada marca y grupo pedido, tomar la única configuración `ACTIVA`, leer ese archivo y su estándar (`config/estandar-asesor.md` o `config/estandar-formulario.md`, según el tipo). Los valores salen del estándar, salvo los de "Excepciones al estándar" de la configuración, que lo reemplazan. Si no hay configuración `ACTIVA`, hay varias o tiene `POR COMPLETAR`, no crear ese grupo e informarlo.
 2. Leer `marcas/<marca>.md`. Si la configuración es `asesor`, se crea una campaña por cada asesor `ACTIVO` del grupo, dentro de lo pedido. Si es `formulario`, se crea una sola campaña por formulario, sin asesores. Un asesor que no esté `ACTIVO`, no tenga celular o no pertenezca al grupo no se usa.
@@ -13,10 +13,10 @@ description: Crea en pausa campañas de Meta Ads, una por asesor de venta y grup
 6. Tomar título y texto de la configuración y reemplazar `{CELULAR}` (con 51, sin espacios) y `{CELULAR_LEGIBLE}` (sin 51, en grupos de tres) por el celular del asesor. Mostrar los puntos de "Revisar antes de usar" y no seguir sin una decisión sobre cada uno. Comprobar que no quede `{CELULAR`, un enlace `w.app` ni el número de otra persona.
 7. Mostrar el resumen (campañas por asesor y grupo, celulares, piezas, texto final, segmentación, presupuesto diario por campaña y total) y esperar aprobación, salvo que el pedido ya apruebe ese lote.
 8. Crear campaña, conjunto y un anuncio por pieza (hasta 4) con `status: paused`. El tipo está al final del nombre del archivo. Si es `asesor`, en `whatsapp_phone_number` va el celular del asesor, nunca el número de la marca. Si es `formulario`, el conjunto no lleva WhatsApp y cada anuncio usa el ID del formulario `ACTIVO` del grupo en la ficha de la marca (si no hay uno o hay más de uno, no crear ese grupo e informarlo; si Meta rechaza el ID, no reintentar con otro: informarlo); los formularios no llegan solos al asesor, así que avisar quién los atenderá.
-9. Si una acción pide `confirmation_token`, no confirmarla sin aprobación.
+9. Si una acción pide `confirmation_token`, no confirmarla sin aprobación, salvo la activación del paso 12.
 10. Si un paso falla o no se sabe si se creó, no repetirlo a ciegas: consultar primero.
 11. Meta es el registro de lo creado. Informar los identificadores y agregar las campañas a la hoja de control; si no se puede actualizar, decirlo.
-12. Nunca activar. La activación se pide aparte.
+12. Activar al final, sin pedir otra aprobación: el pedido de crear ya la incluye (`reglas/aprobacion-y-gasto.md`). Solo si la campaña, el conjunto y todos sus anuncios se crearon sin errores: `enable_campaign`, `enable_adset` y `enable_ad` de cada uno. Cada vista previa con `confirmation_token` se confirma solo si nombra exactamente lo recién creado y el cambio de pausa a activo; si muestra otra cosa, no confirmar e informar. Si algo falló, no activar nada de esa campaña. Los anuncios quedan en revisión de Meta y empiezan a gastar cuando Meta los aprueba.
 
 No duplicar la campaña de referencia: la copia conserva el WhatsApp de su asesor.
 

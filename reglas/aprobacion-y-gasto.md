@@ -7,11 +7,11 @@
 - Cuando la revisión automática pausó algo, crear un documento nuevo con lo pausado en la carpeta `Registro de tareas` de Drive (ID en `CLAUDE.md`). Solo crear: no editar, mover, compartir ni borrar archivos.
 
 ## Solo con una instrucción que lo pida
-- Crear campañas, conjuntos y anuncios, siempre en pausa.
+- Crear campañas, conjuntos y anuncios y **activarlos** (decisión del 2026-12-05). El pedido de crear ya aprueba la activación: se crean en pausa y, cuando todo quedó creado sin errores, se activan en el mismo pedido. Si algo falla, todo queda en pausa y se informa. Solo en una conversación con la persona usuaria; la tarea programada nunca crea ni activa.
 - Crear documentos de resultados en Drive.
 
 ## Siempre con aprobación expresa de la persona usuaria
-- Activar o reactivar cualquier campaña, conjunto o anuncio, incluidos los que pausó la revisión automática.
+- Activar o reactivar cualquier campaña, conjunto o anuncio que no se acabe de crear por pedido de la persona usuaria, incluidos los que pausó la revisión automática.
 - Pausar por un motivo distinto de la pausa automática por costo.
 - Crear o cambiar presupuestos, fechas, segmentación o pujas de algo existente.
 - Borrar o archivar.

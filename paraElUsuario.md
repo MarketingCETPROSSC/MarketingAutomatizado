@@ -37,7 +37,7 @@ MarketingAutomatizado/
 │   └── textos-anuncio.md ⚪             → guía para escribir anuncios
 └── .claude/skills/
     ├── cambios-proyecto ⚪              → pasos para cambiar el repositorio sin romper su lógica
-    ├── crear-campana ⚪                 → pasos para crear campañas en pausa
+    ├── crear-campana ⚪                 → pasos para crear y activar campañas
     ├── revisar-costos ⚪                → cada 2 horas pausa lo que supera el costo por resultado
     └── reporte-diario ⚪                → pasos para el reporte de costos
 ```
@@ -83,7 +83,7 @@ CAMPAÑA    Stpol-Carlos-20261203-general-01        → marca, asesor, fecha, gr
 
 - `AD01` significa Anuncio número 01.
 - El ID del flyer es el de su archivo en Drive. Sirve para comparar flyers y no repetirlos.
-- Una campaña por **asesor y grupo**, siempre creada **en pausa**.
+- Una campaña por **asesor y grupo**. Se crea en pausa y, si todo salió bien, se **activa** al terminar: pedir que se cree ya autoriza activarla.
 - Los S/30 son del conjunto y se comparten entre sus anuncios; Meta no los reparte por igual.
 
 En las configuraciones de **formulario** no hay asesores: se crea una sola campaña por formulario.
@@ -115,4 +115,4 @@ El texto lleva el número de la marca: 976 344 774 en certificaciones, convalida
 
 ## Siguiente paso
 
-Confirmar un asesor `ACTIVO` y una configuración `ACTIVA` para hacer la primera prueba en pausa.
+Pedir las campañas por asesor y grupo: se crean y se activan en el mismo pedido.

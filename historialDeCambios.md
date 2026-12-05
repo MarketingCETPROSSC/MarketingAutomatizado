@@ -4,6 +4,13 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-05 09:39 — Crear campañas incluye activarlas
+
+**Modificado**
+- `reglas/aprobacion-y-gasto.md`: pedir crear campañas autoriza activarlas al terminar, si todo se creó sin errores. Reactivar lo pausado sigue requiriendo aprobación. La tarea programada nunca crea ni activa.
+- Skill `crear-campana`: paso 12 activa campaña, conjunto y anuncios al final; el paso 9 lo exceptúa.
+- `paraElUsuario.md`: explica el cambio.
+
 ## 2026-12-05 09:33 — WhatsApp de Ana María vinculado
 
 **Modificado**
