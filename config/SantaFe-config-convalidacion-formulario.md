@@ -32,7 +32,7 @@ El presupuesto va en el conjunto (S/40), no en la campaña.
 
 | Nivel | Campo | Valor |
 |---|---|---|
-| Campaña | Presupuesto de campaña | ninguno (`is_adset_budget_sharing_enabled: false`) |
+| Campaña | Presupuesto de campaña | ninguno: va en el conjunto |
 | Conjunto | daily_budget | `4000` (S/40 al día por campaña) |
 | Conjunto | Puja | `LOWEST_COST_WITHOUT_CAP` |
 

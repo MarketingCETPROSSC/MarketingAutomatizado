@@ -9,9 +9,12 @@ Los límites, el gasto mínimo y el alcance están solo en `reglas/aprobacion-y-
 
 ## 1. Traer los datos del día
 - Fecha de hoy en hora de Lima.
-- Windsor.ai, conector `facebook`, cuenta `593147022047303`, solo la fecha de hoy.
-- Campos: `campaign_id`, `campaign`, `campaign_effective_status`, `adset_id`, `adset_name`, `adset_effective_status`, `ad_id`, `ad_name`, `effective_status`, `campaign_objective`, `adsset_optimization_goal`, `spend`, `actions_onsite_conversion_messaging_conversation_started_7d` y `actions_onsite_conversion_lead_grouped`.
-- Si la consulta falla, queda pendiente o no trae filas de hoy: no pausar nada e informarlo.
+- Conector `Meta Ads`, herramienta `ads_get_ad_entities`, solo la cuenta `593147022047303` (`CLAUDE.md`), con `date_preset: today` y `scheduled_task_run: true` cuando corre la tarea programada.
+- Tres consultas, una por nivel (`level`: `campaign`, `adset`, `ad`), filtrando `effective_status` `IN` `["ACTIVE"]`. Campos: `id`, `name`, `effective_status`, `amount_spent`, `results`, `cost_per_result`; además `objective` en campañas, `campaign_id` y `optimization_goal` en conjuntos, y `adset_id` en anuncios.
+- Si la respuesta trae `pagination.next_cursor`, pedir la página siguiente con los mismos parámetros hasta terminar.
+- Identificar cada elemento por su `id`, nunca por su nombre: hay campañas del equipo con nombres repetidos.
+- `results` con valor "Not available" cuenta como 0 resultados.
+- Si una consulta falla o la cuenta no se puede consultar: no pausar nada e informarlo.
 
 ## 2. Clasificar
 - Usar solo lo que esté `ACTIVE` en su propio nivel: campaña, conjunto o anuncio.
@@ -20,20 +23,20 @@ Los límites, el gasto mínimo y el alcance están solo en `reglas/aprobacion-y-
   - "SANTA FE", "SANTA-FE" o "SANTAFE" → SantaFe.
   - "CINTDEL" → Cintdel.
   - Si no hay ninguna o hay más de una, no pausar e informar.
-- **Tipo:** es formulario si `adsset_optimization_goal` es `LEAD_GENERATION` o el objetivo es `OUTCOME_LEADS`; su resultado es `actions_onsite_conversion_lead_grouped`. Es WhatsApp si el objetivo es `OUTCOME_ENGAGEMENT`; su resultado es `actions_onsite_conversion_messaging_conversation_started_7d`, también cuando optimiza para compras por mensaje. Cualquier otro tipo no se evalúa.
+- **Tipo:** sale del indicador de `results`. Es WhatsApp si es `actions:onsite_conversion.messaging_conversation_started_7d` (conversaciones iniciadas). Es formulario si es `actions:leadgen.other` o el objetivo es `OUTCOME_LEADS`. Cualquier otro indicador (compras por mensaje, interacciones, `mixed`) no se evalúa y se informa.
 
 ## 3. Decidir
 Para cada campaña activa:
-1. **Campaña:** sumar su gasto y sus resultados. Si cumple la regla de pausa (gasto mínimo y costo mayor al límite, o 0 resultados), pausarla y no revisar sus conjuntos ni anuncios.
-2. **Conjunto:** si la campaña no cumple, revisar cada conjunto activo con sus propias sumas. Si cumple, pausarlo y no revisar sus anuncios.
+1. **Campaña:** usar su gasto y sus resultados del día. Si cumple la regla de pausa (gasto mínimo y costo mayor al límite, o 0 resultados), pausarla y no revisar sus conjuntos ni anuncios.
+2. **Conjunto:** si la campaña no cumple, revisar cada conjunto activo de esa campaña con sus propios datos. Si cumple, pausarlo y no revisar sus anuncios.
 3. **Anuncio:** si su conjunto no cumple, revisar cada anuncio activo. Si cumple, pausarlo.
 
 Costo por resultado = gasto / resultados, redondeado a 2 decimales.
 
 ## 4. Pausar
-- Usar `execute_action` de Windsor con `pause_campaign` (`campaign_id`), `pause_adset` (`adset_id`) o `pause_ad` (`ad_id`).
-- Una acción por elemento. Si una falla, no repetirla a ciegas: comprobar su estado e informarlo.
-- Nunca usar `enable_*`, `archive_*`, `delete_*` ni acciones de presupuesto.
+- Usar `ads_update_entity` con la cuenta `593147022047303`, el `entity_id`, `entity_type` (`campaign`, `ad_set` o `ad`) y `fields` exactamente `{"status":"PAUSED"}`, sin otro campo. Así la pausa es inmediata (`is_draft: false`).
+- Una acción por elemento. Comprobar con `ads_get_ad_entities` (`object_ids`) que quedó en pausa. Si falla, no repetirla a ciegas: comprobar su estado e informarlo.
+- Nunca usar `ads_activate_entity` (puede deshacer la pausa), ni cambiar otros campos, presupuestos, archivar o borrar.
 
 ## 5. Informar
 Terminar con un resumen breve:
@@ -49,7 +52,7 @@ En **cada** revisión, aunque no se haya pausado nada o los datos hayan fallado,
 - Crear un documento nuevo con `create_file` de Google Drive en la carpeta `Registro de tareas` (el ID está en `CLAUDE.md`, "Dónde está cada cosa"), con `contentMimeType: text/plain`.
 - Título: `Revisión AAAA-MM-DD HH:MM - N pausadas`, con la hora de Lima y la cantidad de elementos pausados en esta revisión (0 si ninguno).
 - Contenido simple:
-  - Primera línea: fecha y hora de Lima, cantidad de filas recibidas de Windsor y antigüedad de los datos si Windsor la informa.
+  - Primera línea: fecha y hora de Lima y cantidad de campañas activas recibidas de Meta.
   - Una línea por elemento pausado: nivel, nombre, marca, tipo, gasto, resultados, costo por resultado y límite. Si no hubo pausas: "No se pausó nada."
   - Si los datos fallaron: el error, y "No se pausó nada."
   - Al final: "Reactivar requiere aprobación."

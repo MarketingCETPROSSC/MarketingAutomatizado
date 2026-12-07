@@ -1,5 +1,7 @@
 # Aprobación y gasto
 
+Todo se hace solo en la cuenta publicitaria indicada en `CLAUDE.md` ("Dónde está cada cosa"). Ninguna acción de esta página aplica a otras cuentas.
+
 ## Sin pedir permiso
 - Leer Drive y los datos de Meta.
 - Calcular reportes y señalar campañas caras.
@@ -7,7 +9,7 @@
 - En cada revisión automática, crear un documento nuevo con el resultado (lo pausado, o que no se pausó nada) en la carpeta `Registro de tareas` de Drive (ID en `CLAUDE.md`). Solo crear: no editar, mover, compartir ni borrar archivos.
 
 ## Solo con una instrucción que lo pida
-- Crear campañas, conjuntos y anuncios y **activarlos** (decisión del 2026-12-05). El pedido de crear ya aprueba la activación: se crean en pausa y, cuando todo quedó creado sin errores, se activan en el mismo pedido. Si algo falla, todo queda en pausa y se informa. Solo en una conversación con la persona usuaria; la tarea programada nunca crea ni activa.
+- Crear campañas, conjuntos y anuncios y **activarlos** (decisión del 2026-12-05). El pedido de crear ya aprueba la activación: se preparan como borrador y, cuando todo quedó sin errores, se publican activos en el mismo pedido. Si algo falla, todo queda en pausa y se informa. Solo en una conversación con la persona usuaria; la tarea programada nunca crea ni activa.
 - Crear documentos de resultados en Drive.
 
 ## Siempre con aprobación expresa de la persona usuaria

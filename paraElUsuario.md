@@ -62,6 +62,13 @@ Se usan los 4 flyers o videos subidos más recientemente a cada grupo; si hay me
 
 Cada configuración solo guarda su oferta, título, texto y lo que la diferencia del estándar (por ejemplo, otra segmentación). Lo común (objetivo, presupuesto, botón, página) está en `estandar-asesor.md` o `estandar-formulario.md`: si cambias algo ahí, cambia para todas las marcas.
 
+## Conexión con Meta
+
+- Se usa el conector oficial de Meta (`Meta Ads`), agregado en Claude como conector personalizado con `https://mcp.facebook.com/ads`. Windsor.ai ya no se usa.
+- Solo se trabaja con la cuenta publicitaria `593147022047303`. El conector ve otras cuentas, pero no se tocan hasta que lo pidas.
+- La autorización de Facebook vence más o menos cada 60 días. Si los documentos de `Registro de tareas` muestran errores de datos, vuelve a conectarlo en **Plugins → Meta Ads → Conectar**.
+- Al crear, las campañas quedan primero como borrador en el Administrador de anuncios y se publican activas al terminar.
+
 ## Cómo agregar un grupo nuevo a cualquier marca
 
 1. Crear en Drive la subcarpeta dentro de la marca, en minúsculas y sin tildes.

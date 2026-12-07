@@ -4,7 +4,7 @@ Cada configuración sale de una campaña de Meta que la persona usuaria elige po
 
 ## Cómo extraerla (solo lectura en Meta)
 1. Pedir la campaña de referencia, la marca y el grupo.
-2. Consultar en Windsor.ai (conector `facebook`, cuenta `593147022047303`) objetivo, presupuestos, optimización, facturación, puja, destino, `adset_promoted_object`, `adset_targeting`, `title`, `body`, `call_to_action_type`, gasto y conversaciones.
+2. Consultar con el conector `Meta Ads`, solo en la cuenta `593147022047303`: con `ads_get_ad_entities`, objetivo, presupuestos, optimización, facturación, puja, destino, `promoted_object`, `targeting`, gasto y resultados; con `ads_get_creatives`, título, texto y botón (`call_to_action_type`).
 3. Revisar errores antes de copiar: título que parece saludo de chat, precios distintos entre campañas, texto que pide algo que el botón no hace, número que no es del asesor. Informarlos; no corregirlos sin aprobación.
 4. Si es de formulario (`ON_AD`), no guardar el ID del formulario en la configuración: se toma del formulario `ACTIVO` del grupo en la ficha de la marca. Reemplazar el celular escrito por `{CELULAR_LEGIBLE}` y cualquier enlace de WhatsApp (`w.app`, `wa.me`, `api.whatsapp.com`) del texto por `https://wa.me/{CELULAR}`.
 5. Guardar como `NombreMarca-config-grupo-tipo.md` (tipo `asesor` si va al WhatsApp del asesor, `formulario` si es formulario de Meta), agregar la fila en `config/indice.md` como `INACTIVA` y avisar.

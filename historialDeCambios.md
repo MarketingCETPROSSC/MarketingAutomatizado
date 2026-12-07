@@ -4,6 +4,17 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-07 09:08 — De Windsor.ai al conector oficial de Meta
+
+**Modificado**
+- `CLAUDE.md`: Meta Ads se usa con el conector oficial de Meta (`https://mcp.facebook.com/ads`). Solo la cuenta `593147022047303`; las demás que ve el conector no se usan hasta nuevo pedido.
+- `reglas/aprobacion-y-gasto.md`: todo aplica solo a esa cuenta; al crear, se prepara como borrador y se publica activo.
+- Skill `revisar-costos`: lee con `ads_get_ad_entities` (campaña, conjunto y anuncio, datos de hoy), distingue por ID y pausa con `ads_update_entity` (`status: PAUSED`).
+- Skill `crear-campana`: crea en borrador con las herramientas de Meta, comprueba que el WhatsApp del asesor esté vinculado y publica activo con `ads_activate_entity`.
+- Skill `reporte-diario` y `plantillas/config-campana.md`: leen con el conector de Meta.
+- `config/estandar-asesor.md`, `config/estandar-formulario.md` y `config/SantaFe-config-convalidacion-formulario.md`: nombres de campos del conector de Meta.
+- Skill `cambios-proyecto` y `paraElUsuario.md`: explican el conector y la cuenta única.
+
 ## 2026-12-05 10:07 — Asesores siempre en conversaciones
 
 **Modificado**

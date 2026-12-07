@@ -33,7 +33,7 @@ Cada cosa tiene un único lugar donde se define. Los demás archivos la usan o l
 | Ficha | `marcas/*.md` | Identidad, autorizaciones, números, asesores, formularios, cursos, carpeta, pendientes |
 | Moldes | `plantillas/` | Estructura de fichas, configuraciones y textos |
 | Procesos | `.claude/skills/` | Pasos para crear campañas, revisar costos y hacer reportes |
-| Tarea programada | Rutina en la nube (fuera del repositorio) | Ejecuta `revisar-costos` cada 2 horas con lo que está en GitHub; usa los conectores Windsor.ai y Google Drive |
+| Tarea programada | Rutina en la nube (fuera del repositorio) | Ejecuta `revisar-costos` cada 2 horas con lo que está en GitHub; usa los conectores Meta Ads y Google Drive |
 | Guía | `paraElUsuario.md` | Explicación para personas; no define reglas |
 | Registro | `historialDeCambios.md` | Cambios de construcción, el más reciente arriba, hora de Lima |
 
@@ -51,6 +51,7 @@ Conceptos que se repiten en varios archivos y deben cambiar juntos:
 | Cantidad y uso de piezas | Skill `crear-campana` | Reglas 7 y 8, estándares, `paraElUsuario.md` |
 | Aprobaciones y gasto | `reglas/aprobacion-y-gasto.md` | Skills, `paraElUsuario.md` |
 | Límites de costo y pausa automática | `reglas/aprobacion-y-gasto.md` | Skills `revisar-costos` y `reporte-diario`, `paraElUsuario.md` |
+| Cuenta publicitaria y conector de Meta | `CLAUDE.md`, "Dónde está cada cosa" | Skills `crear-campana`, `revisar-costos` y `reporte-diario`, `plantillas/config-campana.md`, `reglas/aprobacion-y-gasto.md` |
 | Reconocer la marca en nombres de Meta | Skill `revisar-costos` | Nombres de campaña de la skill `crear-campana` |
 | Número de una regla de revisión | `reglas/revision-antes-de-publicar.md` | Configuraciones y estándares que la citan ("regla 9") |
 | Estructura de la ficha | `plantillas/ficha-marca.md` | Las tres fichas (mismas secciones, mismo orden) |

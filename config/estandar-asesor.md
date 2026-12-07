@@ -11,8 +11,8 @@ Una campaña por asesor `ACTIVO` y grupo.
 |---|---|
 | objective | `OUTCOME_ENGAGEMENT` |
 | special_ad_categories | `[]` |
-| Presupuesto de campaña | ninguno (`is_adset_budget_sharing_enabled: false`) |
-| status | `paused` |
+| Presupuesto de campaña | ninguno: va en el conjunto |
+| Estado al crear | borrador; se publica activo al final (skill `crear-campana`, paso 12) |
 
 ## Conjunto de anuncios
 | Campo | Valor |
@@ -23,11 +23,11 @@ Una campaña por asesor `ACTIVO` y grupo.
 | Puja | `LOWEST_COST_WITHOUT_CAP` |
 | destination_type | `WHATSAPP` |
 | page_id | `498748840211226` |
-| whatsapp_phone_number | celular del asesor, nunca el número de la marca |
+| whatsapp_phone_number | celular del asesor con +51, nunca el número de la marca. Debe estar vinculado a la página |
 | Fecha de fin | sin fecha: gasta hasta que se pause |
-| status | `paused` |
+| Estado al crear | borrador; se publica activo al final (skill `crear-campana`, paso 12) |
 
-Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_audience`). Si la configuración trae otra segmentación, esa la reemplaza completa:
+Segmentación (Advantage+ va dentro, en `targeting_automation`). Si la configuración trae otra segmentación, esa la reemplaza completa:
 
 ```json
 {
@@ -44,9 +44,9 @@ Un anuncio por pieza, hasta 4 (ver la skill `crear-campana`). Todos con el mismo
 | Campo | Valor |
 |---|---|
 | Tipo | Conversación de WhatsApp |
-| call_to_action | `WHATSAPP_MESSAGE`, `app_destination: WHATSAPP` |
-| link | `https://api.whatsapp.com/send` |
-| status | `paused` |
+| call_to_action_type | `WHATSAPP_MESSAGE` |
+| link_url | `https://api.whatsapp.com/send` |
+| Estado al crear | borrador; se publica activo al final (skill `crear-campana`, paso 12) |
 
 En el título y el texto de la configuración:
 - `{CELULAR}` es el celular del asesor con 51 y sin espacios.

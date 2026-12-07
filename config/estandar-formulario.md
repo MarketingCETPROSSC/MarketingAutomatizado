@@ -12,7 +12,7 @@ Una sola campaña por formulario, sin asesor. Los formularios no llegan solos al
 | objective | `OUTCOME_LEADS` |
 | special_ad_categories | `[]` |
 | Presupuesto de campaña | `daily_budget: 5000` (S/50 al día por campaña), `bid_strategy: LOWEST_COST_WITHOUT_CAP` |
-| status | `paused` |
+| Estado al crear | borrador; se publica activo al final (skill `crear-campana`, paso 12) |
 
 ## Conjunto de anuncios
 | Campo | Valor |
@@ -23,9 +23,9 @@ Una sola campaña por formulario, sin asesor. Los formularios no llegan solos al
 | destination_type | `ON_AD` |
 | page_id | `498748840211226` |
 | Fecha de fin | sin fecha: gasta hasta que se pause |
-| status | `paused` |
+| Estado al crear | borrador; se publica activo al final (skill `crear-campana`, paso 12) |
 
-Segmentación (Advantage+ va dentro; no enviar además el parámetro `advantage_audience`). Si la configuración trae otra segmentación, esa la reemplaza completa:
+Segmentación (Advantage+ va dentro, en `targeting_automation`). Si la configuración trae otra segmentación, esa la reemplaza completa:
 
 ```json
 {
@@ -42,10 +42,10 @@ Un anuncio por pieza, hasta 4 (ver la skill `crear-campana`). Todos con el mismo
 | Campo | Valor |
 |---|---|
 | Tipo | Formulario dentro de Meta |
-| call_to_action | `SIGN_UP`, con `lead_gen_form_id` |
+| call_to_action_type | `SIGN_UP`, con `lead_gen_form_id` |
 | lead_gen_form_id | El del formulario `ACTIVO` del grupo en la ficha de la marca (hoy, el compartido por las tres marcas). Sin uno, no se crea la campaña |
-| link | `http://fb.me/` |
-| status | `paused` |
+| link_url | no se envía: el conector pone el enlace de formularios |
+| Estado al crear | borrador; se publica activo al final (skill `crear-campana`, paso 12) |
 
 En el texto de la configuración:
 - Va escrito el número de la marca para el grupo (sección 2 de la ficha), no el de un asesor.
