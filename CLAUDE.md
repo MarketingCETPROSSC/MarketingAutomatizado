@@ -33,7 +33,7 @@ Subcarpetas de `Registro de tareas`:
 
 | Subcarpeta | ID | Tarea | Skill |
 |---|---|---|---|
-| `Revisión de costos` | `18JoD6W-sqchxtYC8tKN6UUoDwWrtzG-n` | Dos tareas: a los :00 (formularios) y a los :30 (WhatsApp y formularios) de cada hora. Automatización iniciada el 2026-12-07 | `revisar-costos` |
+| `Revisión de costos` | `18JoD6W-sqchxtYC8tKN6UUoDwWrtzG-n` | Dos tareas, a los :00 y a los :30 de cada hora: solo campañas de formulario creadas por el sistema (WhatsApp y campañas del equipo, fuera desde el 2026-12-07). Automatización iniciada el 2026-12-07 | `revisar-costos` |
 | `Revisión de costos` (misma carpeta) | `18JoD6W-sqchxtYC8tKN6UUoDwWrtzG-n` | Cada hora, a los :45: reemplazo de campañas de formulario pausadas | `reemplazar-campana` |
 | `Reporte diario` | `1oeyBpoIsHgP6TijbtfgTLq4_6QmLcv5w` | Diaria, 23:30: gasto, resultados y cambios de presupuesto del día | `reporte-diario` |
 | `Conexión Meta` | `1QW1a00yt0WL6Z6Op_mPH1NjdFX-1h8Z7` | Diaria | `verificar-conexion` |

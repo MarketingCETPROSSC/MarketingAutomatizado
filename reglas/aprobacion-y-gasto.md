@@ -22,7 +22,9 @@ Todo se hace solo en la cuenta publicitaria indicada en `CLAUDE.md` ("Dónde est
 - Cambiar permisos de archivos o carpetas.
 
 ## Pausa automática por costo
-Se aplica cada hora, a los :30, con la skill `revisar-costos` (decisión del 2026-12-04; cada hora desde el 2026-12-07; automatización iniciada por la persona usuaria el 2026-12-07). Alcance: **todas las campañas activas de WhatsApp de la cuenta**, también las que no se crearon con este sistema. Las campañas de formulario no siguen esta pausa: siguen el **Presupuesto automático (formularios)**, que usa la columna Formulario de esta tabla como límite.
+**SUSPENDIDA desde el 2026-12-07:** por decisión de la persona usuaria, por ahora solo se trabaja con campañas de formulario creadas por este sistema. Las campañas de WhatsApp y las del equipo se pausaron a mano y ninguna tarea las revisa. Lo que sigue queda como referencia para cuando se retome.
+
+Se aplicaba cada hora, a los :30, con la skill `revisar-costos` (decisión del 2026-12-04; cada hora desde el 2026-12-07; automatización iniciada por la persona usuaria el 2026-12-07). Alcance: **todas las campañas activas de WhatsApp de la cuenta**, también las que no se crearon con este sistema. Las campañas de formulario no siguen esta pausa: siguen el **Presupuesto automático (formularios)**, que usa la columna Formulario de esta tabla como límite.
 
 Costo por resultado máximo, en soles. El resultado es la conversación de WhatsApp en campañas de mensajes y el formulario enviado en campañas de formulario:
 
@@ -50,7 +52,7 @@ POR DEFINIR: los criterios para reactivar, archivar o cerrar los dará la person
 ## Presupuesto automático (formularios)
 Definido el 2026-12-07 con la persona usuaria (reunión del equipo; flujo final confirmado ese mismo día). Automatización iniciada por la persona usuaria el 2026-12-07. Lo ejecuta la skill `revisar-costos` (revisión) y la skill `reemplazar-campana` (reemplazo).
 
-Alcance: solo campañas de **formulario**, de todas las marcas y de toda la cuenta (también las del equipo). WhatsApp no cambia de presupuesto solo.
+Alcance: solo campañas de **formulario creadas por este sistema**, de todas las marcas: las que se llaman `Marca-Formulario-AAAAMMDD-grupo-NN` (decisión del 2026-12-07). Las campañas de WhatsApp y las del equipo no se revisan ni se cambian.
 
 Umbrales por marca, en soles por formulario (corte = límite × 1.5, decisión del 2026-12-07):
 
@@ -82,13 +84,13 @@ Cómo funciona, revisando cada 30 minutos con los datos de hoy (hora de Lima):
 4. **Día nuevo:** los datos se reinician a medianoche. Si la campaña está en la escalera, en la primera revisión del día su presupuesto pasa al 50 % (tras la 1.ª mala) o al 40 % (tras la 2.ª) de la base. Hasta que gaste S/50 ese día, se mantiene su presupuesto y su lugar en la escalera.
 4b. **Gasto nuevo:** una revisión solo sube o cuenta como mala si la campaña gastó al menos S/10 desde la revisión anterior; si no, se mantiene sin contar. La pausa por sobre corte no necesita gasto nuevo.
 4c. **Mínimo de Meta:** si un presupuesto calculado queda por debajo del mínimo diario que acepta Meta, se usa ese mínimo y se informa.
-5. **Campañas que ya existen** al desplegar la regla: si llevan más de un día activas, entran directamente en crecimiento.
+5. **Campañas sin estado registrado:** si llevan más de un día activas, entran directamente en crecimiento.
 6. **Sin topes** de presupuesto por campaña ni total (decisión del 2026-12-07): el control del gasto lo hace el costo por resultado, con las bajadas y pausas de los puntos 1 y 2.
 7. **Reemplazo:** una tercera tarea programada, cada hora a los :45, crea la campaña de reemplazo de cada campaña de formulario que la revisión pausó (skill `reemplazar-campana`): otros flyers del grupo si los hay; si no, los mismos flyers con otro texto. Se usan las piezas que haya (mínimo 1). Siempre con la misma oferta de la configuración: sin otras promociones ni datos que no estén en ella. Si el grupo no tiene configuración de formulario `ACTIVA`, formulario `ACTIVO` o piezas, no se crea y se informa. Es la única tarea programada que crea y publica campañas.
-8. **Tareas programadas:** dos tareas, una a los :00 y otra a los :30 de cada hora, hacen esta revisión (la de los :30 hace también la pausa automática de WhatsApp). Cada una deja su documento en la subcarpeta `Revisión de costos`, con cada cambio de presupuesto, pausa y reemplazo pendiente, y una tabla de **estado** de cada campaña de formulario (fase, base, escalón y gasto de hoy). La revisión siguiente lee el estado del documento más reciente; si no lo encuentra, toma las campañas de más de un día como crecimiento sin escalón y las demás como prueba.
+8. **Tareas programadas:** dos tareas, una a los :00 y otra a los :30 de cada hora, hacen esta revisión. Cada una deja su documento en la subcarpeta `Revisión de costos`, con cada cambio de presupuesto, pausa y reemplazo pendiente, y una tabla de **estado** de cada campaña de formulario (fase, base, escalón y gasto de hoy). La revisión siguiente lee el estado del documento más reciente; si no lo encuentra, toma las campañas de más de un día como crecimiento sin escalón y las demás como prueba.
 9. **Tres campañas por grupo**, que compiten entre ellas: cada una con flyers distintos y un texto distinto, sin perder el enfoque de la configuración (plantilla de textos de la persona usuaria).
-10. **Relación con la pausa automática por costo:** para las campañas de formulario esta regla reemplaza a la pausa automática por costo. WhatsApp sigue con la pausa automática.
-11. **Nivel:** el presupuesto se cambia donde esté. Si está en la campaña, ahí. Si está en los conjuntos (campañas del equipo), se aplica a cada conjunto activo en proporción a su presupuesto. La pausa es de la campaña completa.
+10. **Relación con la pausa automática por costo:** para las campañas de formulario esta regla reemplaza a la pausa automática por costo (que está suspendida).
+11. **Nivel:** el presupuesto se cambia en la campaña (estándar de formulario). Si estuviera en los conjuntos, se aplica a cada conjunto activo en proporción a su presupuesto. La pausa es de la campaña completa.
 
 Las configuraciones de formulario se sacan de las configuraciones de WhatsApp de los asesores (decisión del 2026-12-07).
 

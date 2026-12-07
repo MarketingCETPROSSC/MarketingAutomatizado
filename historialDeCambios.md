@@ -4,6 +4,15 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-07 14:05 — Solo formularios del sistema
+
+**Modificado**
+- Por decisión de la persona usuaria, solo se trabaja con campañas de formulario creadas por este sistema (`Marca-Formulario-AAAAMMDD-grupo-NN`).
+- `reglas/aprobacion-y-gasto.md`: pausa automática por costo de WhatsApp suspendida; el alcance del presupuesto automático queda en los formularios del sistema.
+- Skill `revisar-costos`: solo formularios del sistema; paso de WhatsApp suspendido.
+- `CLAUDE.md` y `paraElUsuario.md`: actualizados.
+- Tareas en la nube de los :00 y :30: limitadas a formularios del sistema.
+
 ## 2026-12-07 13:58 — Inicio de la automatización
 
 **Nuevo**

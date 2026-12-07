@@ -38,7 +38,7 @@ MarketingAutomatizado/
 └── .claude/skills/
     ├── cambios-proyecto ⚪              → pasos para cambiar el repositorio sin romper su lógica
     ├── crear-campana ⚪                 → pasos para crear y activar campañas
-    ├── revisar-costos ⚪                → cada 30 min: pausa WhatsApp caro y ajusta presupuesto de formularios
+    ├── revisar-costos ⚪                → cada 30 min: ajusta presupuesto de los formularios del sistema (WhatsApp, en pausa)
     ├── reemplazar-campana ⚪            → cada hora: crea el reemplazo de formularios pausados
     ├── verificar-conexion ⚪            → cada día comprueba que Meta sigue conectado
     ├── investigar ⚪                    → cada lunes, 5 investigaciones de solo lectura
@@ -73,7 +73,7 @@ Las investigaciones solo leen y sugieren: nada se cambia en Meta sin tu decisió
 
 ## Presupuesto automático de formularios (activo desde el 2026-12-07)
 
-Solo para campañas de **formulario**, en todas las marcas. Las de WhatsApp no cambian de presupuesto solas. Las reglas completas están en [reglas/aprobacion-y-gasto.md](reglas/aprobacion-y-gasto.md).
+Desde el 2026-12-07 **solo se trabaja con formularios**: las campañas de WhatsApp y las del equipo están pausadas, y la automatización solo revisa las campañas de formulario creadas por este sistema (`Marca-Formulario-AAAAMMDD-grupo-NN`). Las reglas completas están en [reglas/aprobacion-y-gasto.md](reglas/aprobacion-y-gasto.md).
 
 En resumen, revisando cada 30 minutos:
 - Límite y corte por formulario: Stpol 1.10 y 1.65 · SantaFe 1.80 y 2.70 · Cintdel 0.90 y 1.35 (el corte es el límite × 1.5).
@@ -90,7 +90,7 @@ En resumen, revisando cada 30 minutos:
 - Sin topes de presupuesto: el control lo hace el costo por resultado.
 - Tres campañas por grupo, con flyers y textos distintos, compitiendo entre ellas.
 
-Funciona desde el 2026-12-07, junto con la pausa de WhatsApp a los :30.
+Funciona desde el 2026-12-07. La pausa automática de WhatsApp está suspendida.
 
 Se usan los 4 flyers subidos más recientemente a cada grupo; si hay menos, los que haya (mínimo 1). Los videos solo se usan cuando tú lo indicas. Los mismos flyers se repiten en las campañas de todos los asesores y en otros días.
 

@@ -1,6 +1,6 @@
 ---
 name: revisar-costos
-description: Revisa en Meta Ads el costo por resultado del día. En WhatsApp pausa lo que supere los límites por marca; en formularios sube, baja o pausa el presupuesto según el presupuesto automático. Ambas reglas están en `reglas/aprobacion-y-gasto.md`. Deja un documento en Drive en cada revisión. La ejecutan dos tareas programadas (:00 y :30); usar también cuando se pida revisar costos.
+description: Revisa en Meta Ads el costo por resultado del día de las campañas de formulario creadas por el sistema y sube, baja o pausa su presupuesto según el presupuesto automático (la pausa de WhatsApp está suspendida). Ambas reglas están en `reglas/aprobacion-y-gasto.md`. Deja un documento en Drive en cada revisión. La ejecutan dos tareas programadas (:00 y :30); usar también cuando se pida revisar costos.
 ---
 
 # Revisar costos
@@ -11,10 +11,7 @@ Las reglas están solo en `reglas/aprobacion-y-gasto.md`:
 
 Leerlas ahí en cada ejecución; no copiarlas en otro lugar.
 
-**Qué revisa cada tarea:**
-- La de los **:30** revisa WhatsApp y formularios.
-- La de los **:00** revisa solo formularios.
-- Si se pide a mano, se revisa todo.
+**Qué revisa:** desde el 2026-12-07, las dos tareas (:00 y :30) revisan solo campañas de formulario creadas por este sistema, las que se llaman `Marca-Formulario-AAAAMMDD-grupo-NN`. Las de WhatsApp y las del equipo no se revisan, no se cambian y no van en la tabla de estado. El paso 3 (WhatsApp) está suspendido, igual que la pausa automática por costo de las reglas.
 
 ## 1. Traer los datos del día
 - Fecha y hora de hoy en hora de Lima.
@@ -42,14 +39,14 @@ Leerlas ahí en cada ejecución; no copiarlas en otro lugar.
 
 Costo por resultado = gasto / resultados, redondeado a 2 decimales.
 
-## 3. WhatsApp: pausar
-Solo en la tarea de los :30 o a pedido. Para cada campaña activa de WhatsApp:
+## 3. WhatsApp: pausar (SUSPENDIDO)
+No se ejecuta mientras la pausa automática por costo esté suspendida. Cuando se retome: Para cada campaña activa de WhatsApp:
 1. **Campaña:** usar su gasto y sus resultados del día. Si cumple la regla de pausa (gasto mínimo, y costo mayor al límite o 0 resultados), pausarla y no revisar sus conjuntos ni anuncios.
 2. **Conjunto:** si la campaña no cumple, revisar cada conjunto activo de esa campaña con sus propios datos. Si cumple, pausarlo y no revisar sus anuncios.
 3. **Anuncio:** si su conjunto no cumple, revisar cada anuncio activo. Si cumple, pausarlo.
 
 ## 4. Formularios: presupuesto automático
-Se evalúa cada campaña de formulario activa, a nivel de campaña.
+Se evalúa cada campaña de formulario activa creada por el sistema (`Marca-Formulario-AAAAMMDD-grupo-NN`), a nivel de campaña. Si no hay ninguna, el documento de Drive dice "Sin campañas de formulario del sistema activas".
 
 **Leer el estado anterior:**
 - Buscar en la subcarpeta `Revisión de costos` (ID en `CLAUDE.md`) el documento de revisión más reciente con `search_files` (título que empieza con `Revisión ` o `RECONECTAR META - Revisión`; no los de `Reemplazo`) y leerlo con `read_file_content`.
