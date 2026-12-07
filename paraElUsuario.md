@@ -39,6 +39,8 @@ MarketingAutomatizado/
     ├── cambios-proyecto ⚪              → pasos para cambiar el repositorio sin romper su lógica
     ├── crear-campana ⚪                 → pasos para crear y activar campañas
     ├── revisar-costos ⚪                → cada 2 horas pausa lo que supera el costo por resultado
+    ├── verificar-conexion ⚪            → cada día comprueba que Meta sigue conectado
+    ├── investigar ⚪                    → cada lunes, 5 investigaciones de solo lectura
     └── reporte-diario ⚪                → pasos para el reporte de costos
 ```
 
@@ -55,8 +57,17 @@ MARKETING DIGITAL/
 ├── Stpol/     → general, presencial, convalidacion
 ├── SantaFe/   → titulacion, certificacion, convalidacion
 ├── Cintdel/   → general
-└── Registro de tareas/ → un documento "Revisión AAAA-MM-DD HH:MM - N pausadas" por cada revisión automática (cada 2 horas)
+└── Registro de tareas/          → un documento por cada ejecución, en la subcarpeta de su tarea
+    ├── Revisión de costos/      → cada 2 horas: "Revisión AAAA-MM-DD HH:MM - N pausadas"
+    ├── Conexión Meta/           → cada día, 08:00: "Conexión OK …", "RECONECTAR PRONTO …" o "RECONECTAR META …"
+    ├── Competencia/             → lunes: anuncios de otros institutos en Perú
+    ├── Mejores flyers/          → lunes: qué piezas dan resultados más baratos por grupo
+    ├── Horarios y regiones/     → lunes: horas y departamentos más baratos
+    ├── Comparación con el sector/ → lunes: nuestros costos frente a anunciantes parecidos
+    └── Recomendaciones de Meta/ → lunes: lo que sugiere Meta (no se aplica solo)
 ```
+
+Las investigaciones solo leen y sugieren: nada se cambia en Meta sin tu decisión.
 
 Se usan los 4 flyers o videos subidos más recientemente a cada grupo; si hay menos, los que haya. Los mismos flyers se repiten en las campañas de todos los asesores y en otros días.
 
@@ -66,7 +77,10 @@ Cada configuración solo guarda su oferta, título, texto y lo que la diferencia
 
 - Se usa el conector oficial de Meta (`Meta Ads`), agregado en Claude como conector personalizado con `https://mcp.facebook.com/ads`. Windsor.ai ya no se usa.
 - Solo se trabaja con la cuenta publicitaria `593147022047303`. El conector ve otras cuentas, pero no se tocan hasta que lo pidas.
-- La autorización de Facebook vence más o menos cada 60 días. Si los documentos de `Registro de tareas` muestran errores de datos, vuelve a conectarlo en **Plugins → Meta Ads → Conectar**.
+- La autorización de Facebook vence más o menos cada 60 días. Hay dos avisos en `Registro de tareas`:
+  - Cada día a las 08:00, la subcarpeta `Conexión Meta` recibe un documento con el día de conexión. Desde el día 55 dice `RECONECTAR PRONTO`, y si ya no conecta, `RECONECTAR META`.
+  - Si una revisión de costos no puede conectarse, su documento se titula `RECONECTAR META - Revisión …`.
+  En ambos casos, vuelve a conectarlo en **Plugins → Meta Ads → Conectar** y pide a Claude que actualice la fecha de conexión en `CLAUDE.md`.
 - Al crear, las campañas quedan primero como borrador en el Administrador de anuncios y se publican activas al terminar.
 
 ## Cómo agregar un grupo nuevo a cualquier marca

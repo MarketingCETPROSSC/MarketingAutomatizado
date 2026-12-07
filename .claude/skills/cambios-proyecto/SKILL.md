@@ -33,7 +33,7 @@ Cada cosa tiene un único lugar donde se define. Los demás archivos la usan o l
 | Ficha | `marcas/*.md` | Identidad, autorizaciones, números, asesores, formularios, cursos, carpeta, pendientes |
 | Moldes | `plantillas/` | Estructura de fichas, configuraciones y textos |
 | Procesos | `.claude/skills/` | Pasos para crear campañas, revisar costos y hacer reportes |
-| Tarea programada | Rutina en la nube (fuera del repositorio) | Ejecuta `revisar-costos` cada 2 horas con lo que está en GitHub; usa los conectores Meta Ads y Google Drive |
+| Tareas programadas | Rutinas en la nube (fuera del repositorio) | Ejecutan con lo que está en GitHub `revisar-costos` (cada 2 horas), `verificar-conexion` (diaria) e `investigar` (5 temas, los lunes); usan los conectores Meta Ads y Google Drive. Cada una escribe en su subcarpeta de `Registro de tareas` (`CLAUDE.md`) |
 | Guía | `paraElUsuario.md` | Explicación para personas; no define reglas |
 | Registro | `historialDeCambios.md` | Cambios de construcción, el más reciente arriba, hora de Lima |
 

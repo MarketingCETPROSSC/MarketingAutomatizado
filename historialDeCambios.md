@@ -4,6 +4,33 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-07 09:20 — Subcarpetas por tarea, verificación diaria e investigaciones
+
+**Nuevo**
+- En Drive, 7 subcarpetas dentro de `Registro de tareas`: Revisión de costos, Conexión Meta, Competencia, Mejores flyers, Horarios y regiones, Comparación con el sector y Recomendaciones de Meta.
+- Skill `verificar-conexion`: comprueba cada día la conexión con Meta y cuenta los días desde la última conexión.
+- Skill `investigar`: 5 investigaciones semanales de solo lectura.
+- Rutinas `verificar-conexion-meta-diaria` y una rutina semanal por cada investigación.
+
+**Modificado**
+- `CLAUDE.md`: tabla de subcarpetas con sus IDs y fecha de la última conexión con Meta.
+- `reglas/aprobacion-y-gasto.md`: cada tarea crea su documento en su subcarpeta; las investigaciones y la verificación solo leen.
+- Skill `revisar-costos`: escribe en la subcarpeta `Revisión de costos`.
+- Skill `cambios-proyecto` y `paraElUsuario.md`: explican las tareas y las subcarpetas.
+
+**Eliminado**
+- La rutina `recordatorio-reconectar-meta` quedó desactivada: la reemplaza la verificación diaria.
+
+## 2026-12-07 09:15 — Aviso de reconexión y fin de Windsor
+
+**Modificado**
+- Skill `revisar-costos`: si el conector de Meta pide reconectarse o falla la autorización, el documento de Drive se titula `RECONECTAR META - Revisión …`.
+- `paraElUsuario.md`: explica ese aviso y el recordatorio.
+- Rutina `revisar-costos-cada-2-horas`: ya no usa Windsor.ai; solo Meta Ads y Google Drive.
+
+**Nuevo**
+- Rutina de un solo uso `recordatorio-reconectar-meta`: el 2027-02-04 comprueba el conector y deja un documento de recordatorio en `Registro de tareas`.
+
 ## 2026-12-07 09:08 — De Windsor.ai al conector oficial de Meta
 
 **Modificado**

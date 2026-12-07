@@ -49,8 +49,9 @@ Si no se pausó nada, decirlo en una línea. No modificar el repositorio.
 
 ## 6. Dejar registro en Drive
 En **cada** revisión, aunque no se haya pausado nada o los datos hayan fallado, para que conste que se hizo:
-- Crear un documento nuevo con `create_file` de Google Drive en la carpeta `Registro de tareas` (el ID está en `CLAUDE.md`, "Dónde está cada cosa"), con `contentMimeType: text/plain`.
+- Crear un documento nuevo con `create_file` de Google Drive en la subcarpeta `Revisión de costos` de `Registro de tareas` (el ID está en `CLAUDE.md`), con `contentMimeType: text/plain`.
 - Título: `Revisión AAAA-MM-DD HH:MM - N pausadas`, con la hora de Lima y la cantidad de elementos pausados en esta revisión (0 si ninguno).
+- Si el conector `Meta Ads` no está disponible, pide volver a conectarse, da un error de permisos o de autorización, o `ads_get_ad_accounts` muestra la cuenta como no consultable: el título es `RECONECTAR META - Revisión AAAA-MM-DD HH:MM` y el contenido explica el error e indica: "Volver a conectar en Claude: Plugins → Meta Ads → Conectar."
 - Contenido simple:
   - Primera línea: fecha y hora de Lima y cantidad de campañas activas recibidas de Meta.
   - Una línea por elemento pausado: nivel, nombre, marca, tipo, gasto, resultados, costo por resultado y límite. Si no hubo pausas: "No se pausó nada."
