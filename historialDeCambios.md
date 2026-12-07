@@ -4,6 +4,27 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-07 13:58 — Inicio de la automatización
+
+**Nuevo**
+- Skill `reemplazar-campana`: crea y publica el reemplazo de las campañas de formulario pausadas. Es la única tarea programada que crea campañas. Corre cada hora, a los :45.
+- Tareas en la nube:
+  - revisión a los :00 (formularios);
+  - revisión a los :30 (WhatsApp y formularios);
+  - reemplazo a los :45;
+  - reporte diario a las 23:30, en la subcarpeta nueva `Reporte diario` de `Registro de tareas` (agregada a `CLAUDE.md`, `paraElUsuario.md` y la skill `reporte-diario`).
+
+**Modificado**
+- `reglas/aprobacion-y-gasto.md`:
+  - Presupuesto automático desplegado. La bajada se aplica a lo que le queda por gastar hoy (opción 1); el día siguiente arranca con el 50 % o el 40 % de la base.
+  - Una revisión solo cuenta con S/10 de gasto nuevo. Se usa el mínimo de Meta si el presupuesto queda debajo.
+  - El estado de cada campaña se guarda en el documento de revisión.
+  - El presupuesto se cambia en la campaña o, si está en los conjuntos, en proporción.
+  - La pausa automática por costo queda solo para WhatsApp.
+  - Permisos actualizados para los cambios de presupuesto y el reemplazo.
+- Skill `revisar-costos`: implementa el presupuesto automático de formularios y la tabla de estado en Drive.
+- `CLAUDE.md`, `paraElUsuario.md` y skill `cambios-proyecto`: horarios de las tareas nuevas.
+
 ## 2026-12-07 13:33 — Flujo final del presupuesto automático de formularios
 
 **Modificado**
