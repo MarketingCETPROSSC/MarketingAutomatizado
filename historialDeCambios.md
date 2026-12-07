@@ -4,6 +4,52 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-07 13:33 — Flujo final del presupuesto automático de formularios
+
+**Modificado**
+- `reglas/aprobacion-y-gasto.md`, sección "Presupuesto automático (formularios)":
+  - Corte = límite × 1.5 (Stpol 1.65, SantaFe 2.70, Cintdel 1.35). Se quitó la columna "objetivo", porque era igual al límite.
+  - Se juzga al gastar los S/50 iniciales, no S/30.
+  - En la prueba, una campaña "mala" tiene una revisión más antes de pausarse.
+  - Bajada en escalera en crecimiento: 50 %, luego 40 % del presupuesto previo, y pausa a la tercera revisión mala seguida. Al mejorar vuelve a subir de inmediato.
+  - Las campañas existentes entran en crecimiento.
+  - El reemplazo usa otros flyers o texto, con la misma oferta.
+  - Al desplegarse, para formularios reemplaza a la pausa automática por costo.
+- `paraElUsuario.md`: resumen actualizado.
+
+## 2026-12-07 12:46 — Presupuesto automático de formularios (definido, no desplegado)
+
+**Nuevo**
+- `reglas/aprobacion-y-gasto.md`: sección "Presupuesto automático (formularios)", con fases de prueba, crecimiento, bajada y pausa, revisión cada 30 minutos. No la ejecuta ninguna skill ni tarea todavía. Quedan valores POR DEFINIR.
+- `paraElUsuario.md`: resumen para personas.
+- Objetivo = límite por marca (SantaFe 1.80, Stpol 1.10, Cintdel 0.90), confirmado por la persona usuaria.
+- Decisiones: presupuesto inicial S/50 (subidas de +S/25 y +S/50), sin topes, dos tareas de revisión (:00 y :30) y una tarea que crea la campaña de reemplazo, tres campañas por grupo con flyers y textos distintos.
+
+## 2026-12-07 11:45 — Grupo de cada formulario
+
+**Modificado**
+- `marcas/santa-fe.md`: `SYSTEM SANTA FE TITULACION-P` para `titulacion` y `SYSTEM SANTA FE FORMACION CONTINUA` para `certificacion`, ambos `ACTIVO`. Esos grupos aún no tienen configuración de formulario.
+- `marcas/cintdel.md`: `SYSTEM CINTDEL VIRTUAL` para `general`, `ACTIVO`. Se quitó el pendiente de subir flyers: `Cintdel/general` ya tiene una imagen (subida el 2026-12-05).
+- `marcas/stpol.md`: `SYSTEM STPOL VIRTUAL` para el grupo nuevo `virtual`, `ACTIVO`. Falta su subcarpeta en Drive y su configuración.
+
+## 2026-12-07 11:30 — Revisión de costos en espera y videos solo a pedido
+
+**Modificado**
+- Rutina `revisar-costos-cada-hora`: desactivada hasta que la persona usuaria indique el inicio de la automatización; al activarse correrá a los :30 de cada hora. Lo explican `CLAUDE.md`, `reglas/aprobacion-y-gasto.md` y `paraElUsuario.md`.
+- Skill `crear-campana` y `paraElUsuario.md`: se usan solo imágenes (de 1 a 4); los videos solo cuando la persona usuaria lo pide.
+- `config/Stpol-config-presencial-formulario.md`: solo Ayacucho, sin ampliación de ubicación (`geo`) por Advantage+.
+
+## 2026-12-07 10:59 — Formularios propios por marca y revisión de costos cada hora
+
+**Modificado**
+- Fichas `marcas/stpol.md`, `marcas/santa-fe.md` y `marcas/cintdel.md`: se registran los 6 formularios que entregó la persona usuaria. Stpol presencial (`4777118992536847`) y Stpol convalidación (`1493996942665697`) quedan `ACTIVO`. Stpol virtual, SantaFe titulación-P, SantaFe formación continua y Cintdel virtual quedan `POR CONFIRMAR` hasta saber su grupo.
+- `config/indice.md`: `Stpol-config-presencial-formulario.md` y `Stpol-config-convalidacion-formulario.md` pasan a `ACTIVA`.
+- `config/estandar-formulario.md`: cada marca usa sus propios formularios.
+- Revisión de costos cada hora en lugar de cada 2 horas: `reglas/aprobacion-y-gasto.md`, `CLAUDE.md`, skills `revisar-costos` y `cambios-proyecto` y `paraElUsuario.md`. La rutina pasó a llamarse `revisar-costos-cada-hora` (minuto 57 de cada hora).
+
+**Eliminado**
+- El formulario compartido `956981943758563` de las tres fichas: Meta lo rechazó como formulario no válido. SantaFe `convalidacion` y Cintdel `general` quedan sin formulario.
+
 ## 2026-12-07 09:20 — Subcarpetas por tarea, verificación diaria e investigaciones
 
 **Nuevo**

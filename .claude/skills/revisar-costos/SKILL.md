@@ -1,6 +1,6 @@
 ---
 name: revisar-costos
-description: Revisa en Meta Ads el costo por resultado del día de todas las campañas activas, pausa la campaña, conjunto o anuncio que supere los límites por marca de `reglas/aprobacion-y-gasto.md` y deja un documento en Drive en cada revisión. La ejecuta la tarea programada cada 2 horas; usar también cuando se pida revisar costos y pausar lo caro.
+description: Revisa en Meta Ads el costo por resultado del día de todas las campañas activas, pausa la campaña, conjunto o anuncio que supere los límites por marca de `reglas/aprobacion-y-gasto.md` y deja un documento en Drive en cada revisión. La ejecuta la tarea programada cada hora; usar también cuando se pida revisar costos y pausar lo caro.
 ---
 
 # Revisar costos y pausar

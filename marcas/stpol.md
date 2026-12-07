@@ -39,9 +39,11 @@ Segunda forma de contacto, para configuraciones de formulario. Cada grupo con ca
 
 | Formulario | Enlace | ID | Grupos | Estado |
 |---|---|---|---|---|
-| Compartido (las tres marcas) | no registrado | `956981943758563` | convalidacion, presencial | ACTIVO |
+| SYSTEM STPOL PRESENCIAL | no registrado | `4777118992536847` | presencial | ACTIVO |
+| SYSTEM STPOL CONVALIDACION EDUCACION | no registrado | `1493996942665697` | convalidacion | ACTIVO |
+| SYSTEM STPOL VIRTUAL | no registrado | `1390534456347484` | virtual | ACTIVO |
 
-Por ahora las tres marcas usan el mismo formulario, igual que las 7 campañas de formulario activas en Meta (decisión del 2026-12-04). Para cambiarlo en un grupo: agregar una fila con el formulario nuevo como `ACTIVO` y quitar ese grupo de la fila anterior. Solo un formulario `ACTIVO` por grupo.
+El grupo `virtual` aún no tiene subcarpeta en Drive ni configuración: hasta crearlas no se hacen campañas de ese grupo. IDs entregados por la persona usuaria el 2026-12-07 (nombre y número tal como aparecen en Meta Business Suite, Formularios instantáneos). El de presencial se probó con el conector de Meta el 2026-12-07 y fue aceptado. El ID `956981943758563`, que estaba antes, fue rechazado por Meta ("must be a valid Lead Gen Data id") y se quitó. Para cambiar el formulario de un grupo: agregar una fila con el nuevo como `ACTIVO` y quitar ese grupo de la fila anterior. Solo un formulario `ACTIVO` por grupo.
 
 ## 5. Cursos
 Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.

@@ -38,7 +38,7 @@ MarketingAutomatizado/
 └── .claude/skills/
     ├── cambios-proyecto ⚪              → pasos para cambiar el repositorio sin romper su lógica
     ├── crear-campana ⚪                 → pasos para crear y activar campañas
-    ├── revisar-costos ⚪                → cada 2 horas pausa lo que supera el costo por resultado
+    ├── revisar-costos ⚪                → cada hora pausa lo que supera el costo por resultado
     ├── verificar-conexion ⚪            → cada día comprueba que Meta sigue conectado
     ├── investigar ⚪                    → cada lunes, 5 investigaciones de solo lectura
     └── reporte-diario ⚪                → pasos para el reporte de costos
@@ -58,7 +58,7 @@ MARKETING DIGITAL/
 ├── SantaFe/   → titulacion, certificacion, convalidacion
 ├── Cintdel/   → general
 └── Registro de tareas/          → un documento por cada ejecución, en la subcarpeta de su tarea
-    ├── Revisión de costos/      → cada 2 horas: "Revisión AAAA-MM-DD HH:MM - N pausadas"
+    ├── Revisión de costos/      → cada hora, a los :30 (desactivada hasta iniciar la automatización): "Revisión AAAA-MM-DD HH:MM - N pausadas"
     ├── Conexión Meta/           → cada día, 08:00: "Conexión OK …", "RECONECTAR PRONTO …" o "RECONECTAR META …"
     ├── Competencia/             → lunes: anuncios de otros institutos en Perú
     ├── Mejores flyers/          → lunes: qué piezas dan resultados más baratos por grupo
@@ -69,7 +69,27 @@ MARKETING DIGITAL/
 
 Las investigaciones solo leen y sugieren: nada se cambia en Meta sin tu decisión.
 
-Se usan los 4 flyers o videos subidos más recientemente a cada grupo; si hay menos, los que haya. Los mismos flyers se repiten en las campañas de todos los asesores y en otros días.
+## Presupuesto automático de formularios (definido, todavía no activo)
+
+Solo para campañas de **formulario**, en todas las marcas. Las de WhatsApp no cambian de presupuesto solas. Las reglas completas están en [reglas/aprobacion-y-gasto.md](reglas/aprobacion-y-gasto.md).
+
+En resumen, revisando cada 30 minutos:
+- Límite y corte por formulario: Stpol 1.10 y 1.65 · SantaFe 1.80 y 2.70 · Cintdel 0.90 y 1.35 (el corte es el límite × 1.5).
+- La campaña nueva arranca con S/50 al día y se juzga cuando gasta esos S/50:
+  - en el límite o por debajo → sube +S/25;
+  - entre el límite y el corte → tiene una revisión más para mejorar; si no mejora, se pausa;
+  - sobre el corte → se pausa de una vez.
+- Después, en cada revisión:
+  - en el límite o por debajo → +S/50;
+  - entre el límite y el corte → baja al 50 %, luego al 40 % del presupuesto que tenía, y a la tercera revisión mala seguida se pausa. Si mejora, vuelve a subir;
+  - sobre el corte → se pausa.
+- Cada pausa hace que otra tarea cree una campaña de reemplazo con otros flyers o texto, siempre con la misma oferta.
+- Sin topes de presupuesto: el control lo hace el costo por resultado.
+- Tres campañas por grupo, con flyers y textos distintos, compitiendo entre ellas.
+
+Empieza a funcionar cuando lo indiques, junto con el resto de la automatización.
+
+Se usan los 4 flyers subidos más recientemente a cada grupo; si hay menos, los que haya (mínimo 1). Los videos solo se usan cuando tú lo indicas. Los mismos flyers se repiten en las campañas de todos los asesores y en otros días.
 
 Cada configuración solo guarda su oferta, título, texto y lo que la diferencia del estándar (por ejemplo, otra segmentación). Lo común (objetivo, presupuesto, botón, página) está en `estandar-asesor.md` o `estandar-formulario.md`: si cambias algo ahí, cambia para todas las marcas.
 

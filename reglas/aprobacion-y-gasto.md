@@ -21,7 +21,7 @@ Todo se hace solo en la cuenta publicitaria indicada en `CLAUDE.md` ("Dónde est
 - Cambiar permisos de archivos o carpetas.
 
 ## Pausa automática por costo
-Se aplica cada 2 horas con la skill `revisar-costos` (decisión del 2026-12-04). Alcance: **todas las campañas activas de la cuenta**, también las que no se crearon con este sistema.
+Se aplica cada hora, a los :30, con la skill `revisar-costos` (decisión del 2026-12-04; cada hora desde el 2026-12-07). La tarea programada está desactivada hasta que la persona usuaria indique el inicio de la automatización. Alcance: **todas las campañas activas de la cuenta**, también las que no se crearon con este sistema.
 
 Costo por resultado máximo, en soles. El resultado es la conversación de WhatsApp en campañas de mensajes y el formulario enviado en campañas de formulario:
 
@@ -45,6 +45,47 @@ No se pausa y se informa cuando:
 - Faltan o fallan los datos de Meta del día.
 
 POR DEFINIR: los criterios para reactivar, archivar o cerrar los dará la persona usuaria.
+
+## Presupuesto automático (formularios) — DEFINIDO, NO DESPLEGADO
+Definido el 2026-12-07 con la persona usuaria (reunión del equipo; flujo final confirmado ese mismo día). **No se aplica todavía**: ninguna skill ni tarea programada lo ejecuta hasta que la persona usuaria indique el inicio de la automatización. Mientras tanto sigue valiendo "Crear o cambiar presupuestos… siempre con aprobación expresa".
+
+Alcance: solo campañas de **formulario**, de todas las marcas y de toda la cuenta (también las del equipo). WhatsApp no cambia de presupuesto solo.
+
+Umbrales por marca, en soles por formulario (corte = límite × 1.5, decisión del 2026-12-07):
+
+| Marca | Límite (hasta aquí sube) | Corte (sobre esto, pausa directa) |
+|---|---|---|
+| SantaFe | 1.80 | 2.70 |
+| Stpol | 1.10 | 1.65 |
+| Cintdel | 0.90 | 1.35 |
+
+- **Bueno:** costo ≤ límite.
+- **Malo:** límite < costo ≤ corte.
+- **Sobre corte:** costo > corte, o sin ningún formulario.
+
+Cómo funciona, revisando cada 30 minutos con los datos de hoy (hora de Lima):
+
+1. **Prueba:** la campaña nueva empieza con S/50 al día (presupuesto inicial del estándar de formulario). No se decide nada hasta que gaste los S/50. En esa primera evaluación:
+   - bueno → sube +S/25 (50 % del inicial) y pasa a crecimiento;
+   - malo → tiene una revisión más, sin cambiar el presupuesto. Si en ella es bueno, sube y pasa a crecimiento; si no, se pausa y se crea un reemplazo (punto 7);
+   - sobre corte → se pausa y se crea un reemplazo.
+2. **Crecimiento** (cada revisión):
+   - bueno → sube +S/50 (100 % del inicial);
+   - malo → bajada en escalera, siempre sobre el presupuesto que tenía antes de la primera revisión mala:
+     - 1.ª mala → queda en el 50 % (ejemplo: S/100 → S/50);
+     - 2.ª mala seguida → queda en el 40 % (S/100 → S/40);
+     - 3.ª mala seguida → se pausa y se crea un reemplazo;
+   - sobre corte → se pausa y se crea un reemplazo.
+3. **Si mejora** después de una bajada (vuelve a ser bueno), la escalera se reinicia y sigue la revisión normal: sube +S/50 desde el presupuesto que tenga en ese momento.
+4. **Día nuevo:** los datos se reinician a medianoche. Hasta que la campaña gaste S/50 ese día, se mantiene su presupuesto y su lugar en la escalera.
+5. **Campañas que ya existen** al desplegar la regla: si llevan más de un día activas, entran directamente en crecimiento.
+6. **Sin topes** de presupuesto por campaña ni total (decisión del 2026-12-07): el control del gasto lo hace el costo por resultado, con las bajadas y pausas de los puntos 1 y 2.
+7. **Reemplazo:** una tercera tarea programada crea la campaña de reemplazo de la que se pausó (skill `crear-campana`): otros flyers del grupo si los hay; si no, los mismos flyers con otro texto. Se usan las piezas que haya (mínimo 1). Siempre con la misma oferta de la configuración: sin otras promociones ni datos que no estén en ella. Es la única tarea programada que podrá crear y publicar campañas; al desplegarla se cambia también "Solo con una instrucción que lo pida".
+8. **Tareas programadas:** dos tareas, una a los :00 y otra a los :30 de cada hora, hacen esta revisión. Cada una deja su documento en la subcarpeta `Revisión de costos`, con cada cambio de presupuesto, pausa y reemplazo.
+9. **Tres campañas por grupo**, que compiten entre ellas: cada una con flyers distintos y un texto distinto, sin perder el enfoque de la configuración (plantilla de textos de la persona usuaria).
+10. **Relación con la pausa automática por costo:** al desplegarse, para las campañas de formulario esta regla reemplaza a la pausa automática por costo (que juzga con S/30 y pausa al pasar el límite). WhatsApp sigue con la pausa automática.
+
+Las configuraciones de formulario se sacan de las configuraciones de WhatsApp de los asesores (decisión del 2026-12-07).
 
 ## Ofertas
 Las ofertas (precios, promociones, duraciones como "12 meses" o "4 meses") son referenciales: van en el texto del anuncio, pero no son un plazo ni un motivo para bloquear un grupo, ni para pausar, cancelar o activar campañas.

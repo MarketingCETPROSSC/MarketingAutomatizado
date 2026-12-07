@@ -36,9 +36,9 @@ Segunda forma de contacto, para configuraciones de formulario. Cada grupo con ca
 
 | Formulario | Enlace | ID | Grupos | Estado |
 |---|---|---|---|---|
-| Compartido (las tres marcas) | no registrado | `956981943758563` | general | ACTIVO |
+| SYSTEM CINTDEL VIRTUAL | no registrado | `1043830328739014` | general | ACTIVO |
 
-Por ahora las tres marcas usan el mismo formulario, igual que las 7 campañas de formulario activas en Meta (decisión del 2026-12-04). Para cambiarlo en un grupo: agregar una fila con el formulario nuevo como `ACTIVO` y quitar ese grupo de la fila anterior. Solo un formulario `ACTIVO` por grupo.
+ID y grupo entregados por la persona usuaria el 2026-12-07 (nombre y número tal como aparecen en Meta Business Suite, Formularios instantáneos). Reemplaza al ID `956981943758563`, que Meta rechazó. Para cambiar el formulario de un grupo: agregar una fila con el nuevo como `ACTIVO` y quitar ese grupo de la fila anterior. Solo un formulario `ACTIVO` por grupo.
 
 ## 5. Cursos
 Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.
@@ -68,6 +68,5 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 - Sin restricciones propias registradas; aplican las de `reglas/revision-antes-de-publicar.md`.
 
 ## 8. Pendientes
-- [ ] Subir flyers a Drive `Cintdel/general` (está vacía; basta uno)
 - [ ] Nombre completo de Susana
 - [ ] Logo

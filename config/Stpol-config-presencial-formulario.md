@@ -25,18 +25,17 @@ Referencial: va en el texto, pero no es motivo para bloquear, pausar ni cancelar
 
 ## Revisar antes de usar
 - El texto lleva el número de la marca para este grupo (987 289 910).
-- Advantage+ puede ampliar también la ubicación (`geo: 1`): para una oferta presencial conviene decidir si se permite.
 - Se agregó al final "¡Completa el formulario…!", porque el botón abre el formulario (regla 9).
 
 ## Excepciones al estándar
-Segmentación (reemplaza la del estándar; solo la región Ayacucho):
+Segmentación (reemplaza la del estándar). Solo la región Ayacucho: la ubicación no se amplía, porque las clases son presenciales en la sede de Ayacucho (decisión del 2026-12-07; por ahora solo Stpol tiene grupo presencial):
 
 ```json
 {
   "age_min": 18,
   "age_max": 65,
   "geo_locations": {"regions": [{"key": "2761"}], "location_types": ["home", "recent"]},
-  "targeting_automation": {"advantage_audience": 1, "individual_setting": {"age": 1, "gender": 1, "geo": 1}}
+  "targeting_automation": {"advantage_audience": 1, "individual_setting": {"age": 1, "gender": 1}}
 }
 ```
 

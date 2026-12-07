@@ -33,7 +33,7 @@ Subcarpetas de `Registro de tareas`:
 
 | Subcarpeta | ID | Tarea | Skill |
 |---|---|---|---|
-| `Revisión de costos` | `18JoD6W-sqchxtYC8tKN6UUoDwWrtzG-n` | Cada 2 horas | `revisar-costos` |
+| `Revisión de costos` | `18JoD6W-sqchxtYC8tKN6UUoDwWrtzG-n` | Cada hora, a los :30. Desactivada hasta que la persona usuaria indique el inicio de la automatización | `revisar-costos` |
 | `Conexión Meta` | `1QW1a00yt0WL6Z6Op_mPH1NjdFX-1h8Z7` | Diaria | `verificar-conexion` |
 | `Competencia` | `1pe6V3gaWFtwg7H57TyHCQfnx_w6TqRie` | Semanal | `investigar` |
 | `Mejores flyers` | `1QgggSsoAgD091tM3pwfUkVFGbCi4GIWm` | Semanal | `investigar` |

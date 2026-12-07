@@ -20,8 +20,8 @@ Asesores: [marcas/stpol.md](../marcas/stpol.md)
 | Estado | Grupo | Tipo | Archivo | Campaña de referencia | Para qué |
 |---|---|---|---|---|---|
 | ACTIVA | general | asesor | [Stpol-config-general-asesor.md](Stpol-config-general-asesor.md) | `PAOLO-MILAGROS-STPOL-TODOS-02` | Todo el Perú, 18 a 65 años. S/0.53 por conversación |
-| INACTIVA | convalidacion | formulario | [Stpol-config-convalidacion-formulario.md](Stpol-config-convalidacion-formulario.md) | `YANI-FORMULARIO-STPOL-CONVALIDACIONES-EDUCACION` | Todo el Perú. S/6.18 por formulario (poco eficiente) |
-| INACTIVA | presencial | formulario | [Stpol-config-presencial-formulario.md](Stpol-config-presencial-formulario.md) | `YANI-FORMULARIO-STPOL-PRESENCIAL-AYACUCHO` | Ayacucho. S/2.83 por formulario |
+| ACTIVA | convalidacion | formulario | [Stpol-config-convalidacion-formulario.md](Stpol-config-convalidacion-formulario.md) | `YANI-FORMULARIO-STPOL-CONVALIDACIONES-EDUCACION` | Todo el Perú. S/6.18 por formulario (poco eficiente). Su carpeta de Drive está vacía: sin piezas no se crea campaña |
+| ACTIVA | presencial | formulario | [Stpol-config-presencial-formulario.md](Stpol-config-presencial-formulario.md) | `YANI-FORMULARIO-STPOL-PRESENCIAL-AYACUCHO` | Ayacucho. S/2.83 por formulario. Probada el 2026-12-07 |
 
 ## SantaFe
 Asesores: [marcas/santa-fe.md](../marcas/santa-fe.md)
