@@ -22,7 +22,7 @@ Todo se hace solo en la cuenta publicitaria indicada en `CLAUDE.md` ("Dónde est
 - Cambiar permisos de archivos o carpetas.
 
 ## Pausa automática por costo
-**SUSPENDIDA desde el 2026-12-07:** por decisión de la persona usuaria, por ahora solo se trabaja con campañas de formulario creadas por este sistema. Las campañas de WhatsApp y las del equipo se pausaron a mano y ninguna tarea las revisa. Lo que sigue queda como referencia para cuando se retome.
+**SUSPENDIDA desde el 2026-12-07:** por decisión de la persona usuaria, por ahora solo se trabaja con campañas de formulario creadas por este sistema. Las campañas de WhatsApp y las del equipo están pausadas, no se crean ni se activan (confirmado el 2026-12-10) y ninguna tarea las revisa. Lo que sigue queda como referencia para cuando se retome.
 
 Se aplicaba cada hora, a los :30, con la skill `revisar-costos` (decisión del 2026-12-04; cada hora desde el 2026-12-07; automatización iniciada por la persona usuaria el 2026-12-07). Alcance: **todas las campañas activas de WhatsApp de la cuenta**, también las que no se crearon con este sistema. Las campañas de formulario no siguen esta pausa: siguen el **Presupuesto automático (formularios)**, que usa la columna Formulario de esta tabla como límite.
 

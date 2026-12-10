@@ -14,12 +14,15 @@
 
 Referencias elegidas con los resultados del 2026-12-03.
 
+Desde el 2026-12-10 solo se trabaja con formularios: las configuraciones de asesor (WhatsApp) quedan `INACTIVA` y no se crean ni activan campañas de WhatsApp (decisión de la persona usuaria).
+
 ## Stpol
 Asesores: [marcas/stpol.md](../marcas/stpol.md)
 
 | Estado | Grupo | Tipo | Archivo | Campaña de referencia | Para qué |
 |---|---|---|---|---|---|
-| ACTIVA | general | asesor | [Stpol-config-general-asesor.md](Stpol-config-general-asesor.md) | `PAOLO-MILAGROS-STPOL-TODOS-02` | Todo el Perú, 18 a 65 años. S/0.53 por conversación |
+| INACTIVA | general | asesor | [Stpol-config-general-asesor.md](Stpol-config-general-asesor.md) | `PAOLO-MILAGROS-STPOL-TODOS-02` | Todo el Perú, 18 a 65 años. S/0.53 por conversación |
+| ACTIVA | general | formulario | [Stpol-config-general-formulario.md](Stpol-config-general-formulario.md) | `YANI-FORMULARIO-STPOL-TODOS` | Todo el Perú, 18 a 65 años. Formulario SYSTEM STPOL VIRTUAL. Creada el 2026-12-10 |
 | ACTIVA | convalidacion | formulario | [Stpol-config-convalidacion-formulario.md](Stpol-config-convalidacion-formulario.md) | `YANI-FORMULARIO-STPOL-CONVALIDACIONES-EDUCACION` | Todo el Perú. S/6.18 por formulario (poco eficiente). Su carpeta de Drive está vacía: sin piezas no se crea campaña |
 | ACTIVA | presencial | formulario | [Stpol-config-presencial-formulario.md](Stpol-config-presencial-formulario.md) | `YANI-FORMULARIO-STPOL-PRESENCIAL-AYACUCHO` | Ayacucho. S/2.83 por formulario. Probada el 2026-12-07 |
 
@@ -28,8 +31,10 @@ Asesores: [marcas/santa-fe.md](../marcas/santa-fe.md)
 
 | Estado | Grupo | Tipo | Archivo | Campaña de referencia | Para qué |
 |---|---|---|---|---|---|
-| ACTIVA | titulacion | asesor | [SantaFe-config-titulacion-asesor.md](SantaFe-config-titulacion-asesor.md) | `PAOLO-ANGEL-SANTA-FE-TODOS-2` | Regiones seleccionadas, 22 a 65 años. S/1.15 por conversación |
-| ACTIVA | certificacion | asesor | [SantaFe-config-certificacion-asesor.md](SantaFe-config-certificacion-asesor.md) | `PAOLO-ANGEL-SANTA-FE-TODOS-3-CERTIFICATE` | Todo el Perú, 18 a 65 años. S/2.46 por conversación |
+| INACTIVA | titulacion | asesor | [SantaFe-config-titulacion-asesor.md](SantaFe-config-titulacion-asesor.md) | `PAOLO-ANGEL-SANTA-FE-TODOS-2` | Regiones seleccionadas, 22 a 65 años. S/1.15 por conversación |
+| INACTIVA | certificacion | asesor | [SantaFe-config-certificacion-asesor.md](SantaFe-config-certificacion-asesor.md) | `PAOLO-ANGEL-SANTA-FE-TODOS-3-CERTIFICATE` | Todo el Perú, 18 a 65 años. S/2.46 por conversación |
+| ACTIVA | titulacion | formulario | [SantaFe-config-titulacion-formulario.md](SantaFe-config-titulacion-formulario.md) | Sale de la configuración de asesor de titulación | Regiones seleccionadas, 22 a 65 años. Creada el 2026-12-10 |
+| ACTIVA | certificacion | formulario | [SantaFe-config-certificacion-formulario.md](SantaFe-config-certificacion-formulario.md) | Sale de la configuración de asesor de certificación | Todo el Perú, 18 a 65 años. Creada el 2026-12-10 |
 | INACTIVA | convalidacion | formulario | [SantaFe-config-convalidacion-formulario.md](SantaFe-config-convalidacion-formulario.md) | `YANI-FORMULARIO-SANTA FE-CONVALIDACIONES - TITULACIONES` | Todo el Perú. S/2.85 por formulario |
 
 ## Cintdel
@@ -37,5 +42,5 @@ Asesores: [marcas/cintdel.md](../marcas/cintdel.md)
 
 | Estado | Grupo | Tipo | Archivo | Campaña de referencia | Para qué |
 |---|---|---|---|---|---|
-| ACTIVA | general | asesor | [Cintdel-config-general-asesor.md](Cintdel-config-general-asesor.md) | `YANI-SUSAN-CINTDEL-TODOS` | Todo el Perú. S/3.90 por conversación |
-| INACTIVA | general | formulario | [Cintdel-config-general-formulario.md](Cintdel-config-general-formulario.md) | `YANI-FORMULARIO-CINTDEL` | Todo el Perú. S/2.82 por formulario |
+| INACTIVA | general | asesor | [Cintdel-config-general-asesor.md](Cintdel-config-general-asesor.md) | `YANI-SUSAN-CINTDEL-TODOS` | Todo el Perú. S/3.90 por conversación |
+| ACTIVA | general | formulario | [Cintdel-config-general-formulario.md](Cintdel-config-general-formulario.md) | `YANI-FORMULARIO-CINTDEL` | Todo el Perú. S/2.82 por formulario |

@@ -18,14 +18,14 @@ Referencial: va en el texto, pero no es motivo para bloquear, pausar ni cancelar
 
 | Dato | Valor |
 |---|---|
-| Qué se promociona | Cursos con certificación en corto tiempo |
-| Precio | Promoción: inscripción S/20 (pago único), primer certificado S/30, primera pensión S/30. Regular: matrícula S/50, pensión S/120 |
+| Qué se promociona | Cursos de formación laboral con certificado (Auxiliar de Educación Inicial, Estimulación Temprana, Computación, Diseño Gráfico, Edición de Video, Excel Profesional, Inglés Americano, Quechua Chanka) |
+| Precio | Promoción: inscripción S/20 (antes S/50), pensión mensual S/30 (antes S/75). Tomado del flyer del 2026-12-05 de `Cintdel/general`; reemplaza la promoción anterior (primer certificado S/30, pensión regular S/120), que ya no coincide con el flyer |
 | Beneficio que obtiene | Certificado. Flyer y anuncio dicen "Convenio con UGEL Huamanga" |
-| Duración y modalidad | Virtual. La duración no figura |
+| Duración y modalidad | Virtual, a nivel nacional e internacional. La duración no figura |
 
 ## Revisar antes de usar
-- Anuncia solo la primera pensión y el primer certificado: confirmar cuánto se paga después.
 - El texto lleva el número de la marca para este grupo (941 092 442).
+- Precios actualizados al flyer del 2026-12-05 (2026-12-10).
 
 ## Excepciones al estándar
 Ninguna.
@@ -43,17 +43,11 @@ Ninguna.
 
 🔥 ¡Aprovecha nuestra PROMOCIÓN ESPECIAL!
 
-🔴 Matrícula regular: S/50.
-🔴 Pensión regular: S/120.
-
-🎉 𝗣𝗥𝗢𝗠𝗢𝗖𝗜Ó𝗡 𝗗𝗘 𝗛𝗢𝗬:
-
-✅ Inscripción: S/20 (pago único).
-✅ Primer certificado: S/30.
-✅ Primera pensión: S/30.
+✅ Inscripción: antes S/50, ahora 𝗦/𝟮𝟬.
+✅ Pensión mensual: antes S/75, ahora 𝗦/𝟯𝟬.
 
 📚 Aprende desde cero.
-💻 Modalidad virtual.
+💻 Modalidad virtual, a nivel nacional.
 👨‍🏫 Docentes calificados.
 ⏰ Horarios flexibles.
 🎓 Cursos con alta demanda laboral.

@@ -73,7 +73,7 @@ Las investigaciones solo leen y sugieren: nada se cambia en Meta sin tu decisió
 
 ## Presupuesto automático de formularios (activo desde el 2026-12-07)
 
-Desde el 2026-12-07 **solo se trabaja con formularios**: las campañas de WhatsApp y las del equipo están pausadas, y la automatización solo revisa las campañas de formulario creadas por este sistema (`Marca-Formulario-AAAAMMDD-grupo-NN`). Las reglas completas están en [reglas/aprobacion-y-gasto.md](reglas/aprobacion-y-gasto.md).
+Desde el 2026-12-07 **solo se trabaja con formularios**: las campañas de WhatsApp y las del equipo están pausadas, y la automatización solo revisa las campañas de formulario creadas por este sistema (`Marca-Formulario-AAAAMMDD-grupo-NN`). Las reglas completas están en [reglas/aprobacion-y-gasto.md](reglas/aprobacion-y-gasto.md). Desde el 2026-12-10 tampoco se crean campañas de WhatsApp: las configuraciones de asesor están `INACTIVA` y hay formulario activo en Stpol presencial y general, SantaFe titulación y certificación y Cintdel general.
 
 En resumen, revisando cada 30 minutos:
 - Límite y corte por formulario: Stpol 1.10 y 1.65 · SantaFe 1.80 y 2.70 · Cintdel 0.90 y 1.35 (el corte es el límite × 1.5).

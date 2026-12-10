@@ -4,6 +4,26 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-10 09:24 — Stpol general con formulario
+
+**Nuevo**
+- `config/Stpol-config-general-formulario.md` (`ACTIVA`), tomada de `YANI-FORMULARIO-STPOL-TODOS`.
+
+**Modificado**
+- `marcas/stpol.md`: el formulario SYSTEM STPOL VIRTUAL (`1390534456347484`), también llamado "STPOL TODOS" o "general", queda para los grupos `virtual, general`.
+- `config/indice.md`: fila de la nueva configuración.
+
+## 2026-12-10 08:45 — Solo formularios: configuraciones nuevas
+
+**Nuevo**
+- `config/SantaFe-config-titulacion-formulario.md` y `config/SantaFe-config-certificacion-formulario.md` (`ACTIVA`).
+
+**Modificado**
+- `config/indice.md`: configuraciones de asesor (WhatsApp) `INACTIVA`; `Cintdel-config-general-formulario.md` `ACTIVA`.
+- `config/Cintdel-config-general-formulario.md`: oferta según el flyer del 2026-12-05 (inscripción S/20, pensión S/30).
+- `marcas/santa-fe.md`, `reglas/aprobacion-y-gasto.md` y `paraElUsuario.md`: por decisión de la persona usuaria, no se crean ni activan campañas de WhatsApp.
+- Tareas en la nube encendidas: revisión de costos (:00 y :30), reemplazo (:45) y verificación de conexión (diaria).
+
 ## 2026-12-07 14:05 — Solo formularios del sistema
 
 **Modificado**
