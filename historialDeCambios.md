@@ -4,6 +4,16 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-11 08:52 — Reemplazo a los :10 y :40, sin documentos vacíos
+
+**Nuevo**
+- Tarea en la nube `reemplazar-campana-40 (formularios pausados)`, igual a la de los :10.
+
+**Modificado**
+- Tarea en la nube del reemplazo: de los :45 a los :10, renombrada `reemplazar-campana-10 (formularios pausados)`. Así cada reemplazo sale unos 10 minutos después de cada revisión (:00 y :30).
+- Skill `reemplazar-campana`: si no hay pendientes no deja documento en Drive; antes de crear, comprueba en Meta que otra ejecución no haya creado ya el reemplazo.
+- `CLAUDE.md`, `reglas/aprobacion-y-gasto.md` (punto 7), `paraElUsuario.md` y skill `cambios-proyecto`: nuevos horarios.
+
 ## 2026-12-10 09:24 — Stpol general con formulario
 
 **Nuevo**

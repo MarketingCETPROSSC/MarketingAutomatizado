@@ -1,6 +1,6 @@
 ---
 name: reemplazar-campana
-description: Crea y publica la campaña de reemplazo de cada campaña de formulario que la revisión de costos pausó, con otros flyers o texto y la misma oferta. La ejecuta la tarea programada cada hora a los :45; usar también cuando se pida reemplazar una campaña de formulario pausada.
+description: Crea y publica la campaña de reemplazo de cada campaña de formulario que la revisión de costos pausó, con otros flyers o texto y la misma oferta. La ejecutan dos tareas programadas iguales, a los :10 y a los :40 de cada hora; usar también cuando se pida reemplazar una campaña de formulario pausada.
 ---
 
 # Reemplazar campañas de formulario pausadas
@@ -11,8 +11,9 @@ La regla está en `reglas/aprobacion-y-gasto.md`, sección "Presupuesto automát
 - Hora de Lima.
 - En la subcarpeta `Revisión de costos` (ID en `CLAUDE.md`), buscar con `search_files` los documentos de revisión de las últimas 24 horas y leerlos con `read_file_content`. Juntar sus líneas `REEMPLAZO PENDIENTE | id | nombre | marca | grupo`.
 - Descartar los ya atendidos: los que tienen en la misma carpeta un documento cuyo título contiene `Reemplazo` y el `id` de la campaña pausada.
+- Descartar también los que otra ejecución está atendiendo: si en Meta ya hay una campaña `Marca-Formulario-AAAAMMDD-grupo-NN` de la misma marca y grupo creada después de la pausa, el reemplazo ya existe. No crear otro.
 - Comprobar en Meta (`ads_get_ad_entities`, `object_ids`) que la campaña sigue pausada. Si está activa (alguien la reactivó), no reemplazarla e informarlo.
-- Si no hay pendientes, dejar el documento del paso 5 con "Sin reemplazos pendientes" y terminar.
+- Si no hay pendientes, no dejar ningún documento en Drive: solo informar "Sin reemplazos pendientes" en el resumen y terminar.
 
 ## 2. Saber marca y grupo
 - La marca viene de la línea pendiente.
@@ -54,7 +55,7 @@ La regla está en `reglas/aprobacion-y-gasto.md`, sección "Presupuesto automát
     - la nueva, con id, piezas y si el texto es el de la configuración o uno nuevo;
     - el texto completo si es nuevo;
     - o el motivo por el que no se creó.
-- **Si no hubo pendientes:** un solo documento `Reemplazo AAAA-MM-DD HH:MM - sin pendientes`.
+- **Si no hubo pendientes:** no se crea documento (decisión del 2026-12-11, para no llenar la carpeta).
 - No editar, mover, compartir ni borrar archivos de Drive.
 
 ## 6. Informar

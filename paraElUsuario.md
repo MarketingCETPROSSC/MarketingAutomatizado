@@ -39,7 +39,7 @@ MarketingAutomatizado/
     ├── cambios-proyecto ⚪              → pasos para cambiar el repositorio sin romper su lógica
     ├── crear-campana ⚪                 → pasos para crear y activar campañas
     ├── revisar-costos ⚪                → cada 30 min: ajusta presupuesto de los formularios del sistema (WhatsApp, en pausa)
-    ├── reemplazar-campana ⚪            → cada hora: crea el reemplazo de formularios pausados
+    ├── reemplazar-campana ⚪            → a los :10 y :40: crea el reemplazo de formularios pausados
     ├── verificar-conexion ⚪            → cada día comprueba que Meta sigue conectado
     ├── investigar ⚪                    → cada lunes, 5 investigaciones de solo lectura
     └── reporte-diario ⚪                → pasos para el reporte de costos
@@ -59,7 +59,7 @@ MARKETING DIGITAL/
 ├── SantaFe/   → titulacion, certificacion, convalidacion
 ├── Cintdel/   → general
 └── Registro de tareas/          → un documento por cada ejecución, en la subcarpeta de su tarea
-    ├── Revisión de costos/      → a los :00 y :30: "Revisión AAAA-MM-DD HH:MM - N pausadas - M cambios"; a los :45: "Reemplazo …"
+    ├── Revisión de costos/      → a los :00 y :30: "Revisión AAAA-MM-DD HH:MM - N pausadas - M cambios"; a los :10 y :40: "Reemplazo …", solo si hubo algo que reemplazar
     ├── Reporte diario/          → cada día, 23:30: gasto, resultados y cambios de presupuesto
     ├── Conexión Meta/           → cada día, 08:00: "Conexión OK …", "RECONECTAR PRONTO …" o "RECONECTAR META …"
     ├── Competencia/             → lunes: anuncios de otros institutos en Perú
