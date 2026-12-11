@@ -64,18 +64,19 @@ Se evalúa cada campaña de formulario activa creada por el sistema (`Marca-Form
 
 **Decidir** con las reglas de la sección "Presupuesto automático (formularios)":
 - Bueno, malo o sobre corte, según los umbrales de la marca.
-- Gasto mínimo del día: S/50.
+- Gasto mínimo del día: S/20 (todas las fases).
 - Gasto nuevo de al menos S/10 desde la revisión anterior.
 - Prueba, prueba extra, crecimiento, escalera y día nuevo.
 
 En resumen:
-- **Día nuevo y escalón 1 o 2:** en la primera revisión del día, el presupuesto pasa al 50 % o al 40 % de la base.
-- **Gastó menos de S/50 hoy:** no se cambia nada.
-- **Sobre corte (costo > corte o 0 formularios, con S/50 gastados):** pausar la campaña y anotar `REEMPLAZO PENDIENTE`.
+- **Día nuevo y escalón 1 o 2:** en la primera revisión del día, el presupuesto pasa al 50 % o al 40 % de la base, sin bajar de S/20.
+- **Tope de S/5 (se mira primero, en todas las fases):** costo por formulario de hoy > S/5, o más de S/5 gastados hoy con 0 formularios → pausar la campaña y anotar `REEMPLAZO PENDIENTE`, aunque no haya gastado S/20 ni S/10 nuevos.
+- **Gastó menos de S/20 hoy:** no se cambia nada.
+- **Sobre corte (costo > corte o 0 formularios, con S/20 gastados):** pausar la campaña y anotar `REEMPLAZO PENDIENTE`.
 - **Sin S/10 nuevos desde la revisión anterior:** no se cambia nada y no cuenta.
 - **`PRUEBA`:**
   - bueno → +S/25 y pasa a `CRECIMIENTO`;
-  - malo → pasa a `PRUEBA-EXTRA` sin cambiar el presupuesto.
+  - malo → pasa a `PRUEBA-EXTRA`; el presupuesto solo cambia si el piso lo exige.
 - **`PRUEBA-EXTRA`:**
   - bueno → +S/25 y pasa a `CRECIMIENTO`;
   - malo → pausar y anotar `REEMPLAZO PENDIENTE`.
@@ -84,7 +85,7 @@ En resumen:
   - malo con escalón 0 → base = presupuesto actual; nuevo = gastado hoy + 50 % de (base − gastado hoy); escalón 1;
   - malo con escalón 1 → nuevo = gastado hoy + 40 % de (base − gastado hoy); escalón 2;
   - malo con escalón 2 → pausar y anotar `REEMPLAZO PENDIENTE`.
-- Si lo gastado hoy ya alcanzó la base, el nuevo presupuesto es lo gastado hoy.
+- **Piso mientras está mala** (punto 4d de la regla): cada vez que una campaña queda mala (`PRUEBA` → `PRUEBA-EXTRA`, escalón 1 o 2) y en el día nuevo, su presupuesto es el mayor de: el calculado, S/20 y gastado hoy + S/10.
 - Si queda bajo el mínimo diario de Meta, usar el mínimo e informarlo.
 
 **Aplicar:**

@@ -41,7 +41,7 @@ La regla está en `reglas/aprobacion-y-gasto.md`, sección "Presupuesto automát
 ## 4. Crear y publicar
 - Seguir la skill `crear-campana` pasos 8 a 12, con:
   - nombre `Marca-Formulario-AAAAMMDD-grupo-NN` y el siguiente `NN` del día;
-  - presupuesto inicial del estándar de formulario (S/50).
+  - presupuesto inicial del estándar de formulario (S/20).
 - Publicar activo solo si la campaña, el conjunto y todos sus anuncios quedaron sin errores. Si algo falla, queda como borrador y se informa.
 - La campaña nueva empieza en fase `PRUEBA`.
 - No reactivar ni cambiar la campaña pausada. No usar `ads_duplicate_entity`.

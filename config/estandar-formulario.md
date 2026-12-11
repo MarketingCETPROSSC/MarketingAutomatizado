@@ -11,7 +11,7 @@ Una sola campaña por formulario, sin asesor. Los formularios no llegan solos al
 |---|---|
 | objective | `OUTCOME_LEADS` |
 | special_ad_categories | `[]` |
-| Presupuesto de campaña | `daily_budget: 5000` (S/50 al día por campaña), `bid_strategy: LOWEST_COST_WITHOUT_CAP` |
+| Presupuesto de campaña | `daily_budget: 2000` (S/20 al día por campaña, desde el 2026-12-11), `bid_strategy: LOWEST_COST_WITHOUT_CAP` |
 | Estado al crear | borrador; se publica activo al final (skill `crear-campana`, paso 12) |
 
 ## Conjunto de anuncios

@@ -34,7 +34,7 @@ Costo por resultado máximo, en soles. El resultado es la conversación de Whats
 | Stpol | 0.70 | 1.10 |
 | Cintdel | 0.60 | 0.90 |
 
-Gasto mínimo del día antes de juzgar: **S/20** en WhatsApp. Con menos gasto no se pausa, aunque el costo sea alto. (Formularios: S/50, en el presupuesto automático.)
+Gasto mínimo del día antes de juzgar: **S/20** en WhatsApp. Con menos gasto no se pausa, aunque el costo sea alto. (Formularios: S/20, en el presupuesto automático.)
 
 Se pausa lo que, con los datos del día (hora de Lima), cumpla las dos condiciones:
 1. Gastó al menos el mínimo de su tipo.
@@ -65,25 +65,27 @@ Umbrales por marca, en soles por formulario (corte = límite × 1.5, decisión d
 - **Bueno:** costo ≤ límite.
 - **Malo:** límite < costo ≤ corte.
 - **Sobre corte:** costo > corte, o sin ningún formulario.
+- **Tope de S/5** (todas las marcas, decisión del 2026-12-11): si el costo por formulario de hoy pasa de S/5, o la campaña gastó más de S/5 hoy sin ningún formulario, se pausa y se crea un reemplazo (punto 7) en cualquier revisión y fase, sin esperar el gasto mínimo de S/20 ni el gasto nuevo de S/10.
 
 Cómo funciona, revisando cada 30 minutos con los datos de hoy (hora de Lima):
 
-1. **Prueba:** la campaña nueva empieza con S/50 al día (presupuesto inicial del estándar de formulario). No se decide nada hasta que gaste los S/50. En esa primera evaluación:
-   - bueno → sube +S/25 (50 % del inicial) y pasa a crecimiento;
-   - malo → tiene una revisión más, sin cambiar el presupuesto. Si en ella es bueno, sube y pasa a crecimiento; si no, se pausa y se crea un reemplazo (punto 7);
+1. **Prueba:** la campaña nueva empieza con S/20 al día (presupuesto inicial del estándar de formulario; era S/50 hasta el 2026-12-11). No se decide nada hasta que gaste S/20 en el día (gasto mínimo, igual para todas las fases). En esa primera evaluación:
+   - bueno → sube +S/25 y pasa a crecimiento (monto fijo, decisión del 2026-12-11);
+   - malo → tiene una revisión más, con el piso del punto 4d para que pueda seguir gastando. Si en ella es bueno, sube y pasa a crecimiento; si no, se pausa y se crea un reemplazo (punto 7);
    - sobre corte → se pausa y se crea un reemplazo.
 2. **Crecimiento** (cada revisión):
-   - bueno → sube +S/50 (100 % del inicial);
+   - bueno → sube +S/50 (monto fijo, decisión del 2026-12-11);
    - malo → bajada en escalera. La **base** es el presupuesto diario que tenía antes de la primera revisión mala. La bajada se aplica a lo que le queda por gastar hoy, para que la campaña siga gastando más despacio y se vea si mejora (decisión del 2026-12-07):
      - 1.ª mala → nuevo presupuesto = gastado hoy + 50 % de (base − gastado hoy). Ejemplo: base S/175, gastó S/85 → S/85 + S/45 = S/130;
      - 2.ª mala seguida → nuevo presupuesto = gastado hoy + 40 % de (base − gastado hoy). Ejemplo: gastó S/100 → S/100 + S/30 = S/130;
      - 3.ª mala seguida → se pausa y se crea un reemplazo;
-     - si lo gastado hoy ya alcanzó la base, el nuevo presupuesto es lo gastado hoy (no puede gastar más hoy);
+     - en todos los casos se aplica el piso del punto 4d;
    - sobre corte → se pausa y se crea un reemplazo.
 3. **Si mejora** después de una bajada (vuelve a ser bueno), la escalera se reinicia y sigue la revisión normal: sube +S/50 desde el presupuesto que tenga en ese momento.
-4. **Día nuevo:** los datos se reinician a medianoche. Si la campaña está en la escalera, en la primera revisión del día su presupuesto pasa al 50 % (tras la 1.ª mala) o al 40 % (tras la 2.ª) de la base. Hasta que gaste S/50 ese día, se mantiene su presupuesto y su lugar en la escalera.
+4. **Día nuevo:** los datos se reinician a medianoche. Si la campaña está en la escalera, en la primera revisión del día su presupuesto pasa al 50 % (tras la 1.ª mala) o al 40 % (tras la 2.ª) de la base, sin bajar de S/20 (piso del punto 4d). Hasta que gaste S/20 ese día, se mantiene su presupuesto y su lugar en la escalera.
 4b. **Gasto nuevo:** una revisión solo sube o cuenta como mala si la campaña gastó al menos S/10 desde la revisión anterior; si no, se mantiene sin contar. La pausa por sobre corte no necesita gasto nuevo.
 4c. **Mínimo de Meta:** si un presupuesto calculado queda por debajo del mínimo diario que acepta Meta, se usa ese mínimo y se informa.
+4d. **Piso mientras está mala** (decisión del 2026-12-11): una campaña mala (entre el límite y el corte) no se queda sin presupuesto para seguir trabajando. Cuando la revisión la marca como mala (prueba o escalera) y en el día nuevo, su presupuesto es el mayor de: el calculado, S/20 y lo gastado hoy + S/10. Así puede juntar los S/10 de gasto nuevo que necesita la revisión siguiente; si no mejora, se pausa en la revisión que le toca (prueba extra o 3.ª mala).
 5. **Campañas sin estado registrado:** si llevan más de un día activas, entran directamente en crecimiento.
 6. **Sin topes** de presupuesto por campaña ni total (decisión del 2026-12-07): el control del gasto lo hace el costo por resultado, con las bajadas y pausas de los puntos 1 y 2.
 7. **Reemplazo:** dos tareas programadas iguales, a los :10 y a los :40 de cada hora (unos 10 minutos después de cada revisión), crean la campaña de reemplazo de cada campaña de formulario que la revisión pausó (skill `reemplazar-campana`): otros flyers del grupo si los hay; si no, los mismos flyers con otro texto. Se usan las piezas que haya (mínimo 1). Siempre con la misma oferta de la configuración: sin otras promociones ni datos que no estén en ella. Si el grupo no tiene configuración de formulario `ACTIVA`, formulario `ACTIVO` o piezas, no se crea y se informa. Es la única tarea programada que crea y publica campañas.

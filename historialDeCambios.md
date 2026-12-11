@@ -4,6 +4,25 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-11 09:15 — Tope de S/5 por formulario
+
+**Nuevo**
+- `reglas/aprobacion-y-gasto.md`: tope de S/5 para todas las marcas (decisión de la persona usuaria). Si el costo por formulario del día pasa de S/5, o la campaña gastó más de S/5 sin formularios, se pausa y se reemplaza en cualquier revisión, sin esperar el gasto mínimo de S/20.
+
+**Modificado**
+- Skill `revisar-costos` (se mira antes que las demás reglas) y `paraElUsuario.md`.
+
+## 2026-12-11 09:05 — Presupuesto inicial S/20 y piso mientras está mala
+
+**Modificado** (decisiones de la persona usuaria del 2026-12-11)
+- `config/estandar-formulario.md`: presupuesto inicial de S/50 a S/20 (`daily_budget: 2000`).
+- `reglas/aprobacion-y-gasto.md`:
+  - gasto mínimo para juzgar: S/20 en todas las fases (antes S/50);
+  - subidas sin cambio: +S/25 la primera y +S/50 las siguientes, como montos fijos;
+  - punto 4d nuevo, piso mientras está mala: el presupuesto es el mayor de: el calculado, S/20 y gastado hoy + S/10. Reemplaza a "si lo gastado alcanzó la base, el presupuesto es lo gastado". El día nuevo tampoco baja de S/20.
+- Skills `revisar-costos` y `reemplazar-campana` y `paraElUsuario.md`: los mismos valores.
+- Meta (aprobado por la persona usuaria): las 15 campañas de formulario activas del 2026-12-10 pasaron de S/50 a S/20 al día.
+
 ## 2026-12-11 08:52 — Reemplazo a los :10 y :40, sin documentos vacíos
 
 **Nuevo**

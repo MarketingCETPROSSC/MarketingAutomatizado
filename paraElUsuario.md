@@ -77,13 +77,15 @@ Desde el 2026-12-07 **solo se trabaja con formularios**: las campañas de WhatsA
 
 En resumen, revisando cada 30 minutos:
 - Límite y corte por formulario: Stpol 1.10 y 1.65 · SantaFe 1.80 y 2.70 · Cintdel 0.90 y 1.35 (el corte es el límite × 1.5).
-- La campaña nueva arranca con S/50 al día y se juzga cuando gasta esos S/50:
+- Tope de S/5 para todas: si un formulario sale a más de S/5, o la campaña gasta más de S/5 sin ningún formulario, se pausa y se reemplaza de inmediato, sin esperar los S/20.
+- La campaña nueva arranca con S/20 al día (desde el 2026-12-11; antes S/50). Ninguna campaña se juzga hasta gastar S/20 en el día:
   - en el límite o por debajo → sube +S/25;
   - entre el límite y el corte → tiene una revisión más para mejorar; si no mejora, se pausa;
   - sobre el corte → se pausa de una vez.
 - Después, en cada revisión:
   - en el límite o por debajo → +S/50;
   - entre el límite y el corte → baja: le deja el 50 % de lo que le quedaba por gastar hoy, luego el 40 %, y a la tercera revisión mala seguida se pausa. Al día siguiente arranca con el 50 % o el 40 % de su presupuesto anterior. Si mejora, vuelve a subir;
+  - mientras está entre el límite y el corte, nunca se queda sin presupuesto: tiene al menos S/20 al día y S/10 más de lo que ya gastó, para que siga trabajando hasta la revisión que decide;
   - solo cuenta una revisión si la campaña gastó al menos S/10 desde la anterior;
   - sobre el corte → se pausa.
 - Cada pausa hace que otra tarea cree una campaña de reemplazo con otros flyers o texto, siempre con la misma oferta.
