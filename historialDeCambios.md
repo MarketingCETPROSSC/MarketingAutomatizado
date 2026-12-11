@@ -4,6 +4,14 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-11 09:38 — La revisión publica sus propios cambios de presupuesto
+
+**Modificado** (decisión de la persona usuaria)
+- El conector de Meta está en modo borrador: un cambio de presupuesto queda como borrador hasta publicarlo (las pausas se aplican directo).
+- Skill `revisar-costos`: si un cambio de presupuesto vuelve con `is_draft: true`, la revisión publica solo ese cambio con `ads_activate_entity` (`object_ids` = esa campaña, `publish_as_active: false`). Después comprueba en Meta el valor nuevo; si no quedó, anota `PRESUPUESTO NO APLICADO`. Sigue prohibido activar, reactivar o publicar otros borradores.
+- `reglas/aprobacion-y-gasto.md` ("Sin pedir permiso"): lo mismo.
+- Tareas en la nube de los :00 y :30: instrucciones con el mismo permiso y la misma prohibición.
+
 ## 2026-12-11 09:15 — Tope de S/5 por formulario
 
 **Nuevo**

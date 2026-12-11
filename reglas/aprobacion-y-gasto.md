@@ -6,7 +6,7 @@ Todo se hace solo en la cuenta publicitaria indicada en `CLAUDE.md` ("Dónde est
 - Leer Drive y los datos de Meta.
 - Calcular reportes y señalar campañas caras.
 - Pausar campañas, conjuntos y anuncios que cumplan la **Pausa automática por costo** (más abajo). Solo pausar: nunca activar ni borrar.
-- En campañas de formulario, subir, bajar y pausar según el **Presupuesto automático (formularios)** (más abajo), y crear y publicar su campaña de reemplazo (tarea de reemplazo, punto 7).
+- En campañas de formulario, subir, bajar y pausar según el **Presupuesto automático (formularios)** (más abajo), y crear y publicar su campaña de reemplazo (tarea de reemplazo, punto 7). Si Meta deja un cambio de presupuesto como borrador, la revisión publica solo ese cambio y comprueba que quedó (decisión del 2026-12-11); eso no activa ni reactiva nada.
 - En cada ejecución de una tarea programada, crear un documento nuevo con el resultado en su subcarpeta de `Registro de tareas` (IDs en `CLAUDE.md`). Solo crear: no editar, mover, compartir ni borrar archivos.
 - Las investigaciones semanales (skill `investigar`) y la verificación diaria de conexión (skill `verificar-conexion`) solo leen: nunca pausan, activan ni cambian nada, aunque recomienden hacerlo.
 

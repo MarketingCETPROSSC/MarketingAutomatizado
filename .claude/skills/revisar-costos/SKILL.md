@@ -93,10 +93,11 @@ En resumen:
   - Usar `ads_update_entity` con `fields` exactamente `{"daily_budget": <céntimos>}` (S/1 = 100), sin otro campo.
   - Si el presupuesto está en la campaña, cambiarlo ahí.
   - Si está en los conjuntos, cambiar cada conjunto activo en proporción a su presupuesto.
-  - Comprobar con `ads_get_ad_entities` (`object_ids`) que quedó el valor nuevo.
-- **Pausa:** `fields` exactamente `{"status":"PAUSED"}` en la campaña. Comprobar que quedó en pausa.
+  - Si la respuesta trae `is_draft: true` (el conector está en modo borrador), el cambio aún no está en Meta: publicarlo con `ads_activate_entity` (decisión del 2026-12-11), con `entity_id` y `object_ids` = solo el id de la campaña (o conjunto) que se acaba de cambiar y `publish_as_active: false`. Nada más: ni otras campañas, ni otros borradores, ni `publish_as_active: true`.
+  - Comprobar con `ads_get_ad_entities` (`object_ids`, `object_state: live`) que el presupuesto quedó con el valor nuevo; si sigue en publicación, volver a leer hasta 3 veces. Si no quedó, anotarlo en el documento como `PRESUPUESTO NO APLICADO | id | nombre | antes | pedido` y no contarlo como cambio hecho.
+- **Pausa:** `fields` exactamente `{"status":"PAUSED"}` en la campaña. Se aplica directo (`is_draft: false`): no publicar nada después. Comprobar que quedó en pausa.
 - Una acción por elemento. Si falla, no repetirla a ciegas: consultar el estado e informarlo.
-- Nunca usar `ads_activate_entity`. No cambiar otros campos, ni archivar, ni borrar.
+- `ads_activate_entity` solo para publicar el cambio de presupuesto que esta revisión acaba de hacer, como arriba. Nunca para activar o reactivar campañas, conjuntos o anuncios, ni para publicar otros borradores. No cambiar otros campos, ni archivar, ni borrar.
 
 ## 5. Informar
 Terminar con un resumen breve:
