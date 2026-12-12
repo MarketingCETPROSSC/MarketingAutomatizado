@@ -42,7 +42,9 @@ MarketingAutomatizado/
     ├── reemplazar-campana ⚪            → a los :10 y :40: crea el reemplazo de formularios pausados
     ├── verificar-conexion ⚪            → cada día comprueba que Meta sigue conectado
     ├── investigar ⚪                    → cada lunes, 5 investigaciones de solo lectura
-    └── reporte-diario ⚪                → pasos para el reporte de costos
+    ├── reporte-diario ⚪                → pasos para el reporte de costos
+    └── reporte-areas                   → revisa a las 9, 11, 13, 15, 17 y 19 h: reportes por grupo de Deysi y Aníbal; el día 1, cierre del mes
+        └── asignacion.md ✏️            → qué grupo es de qué equipo (Aníbal: solo convalidación)
 ```
 
 ## Lo que siempre editarás
@@ -50,6 +52,11 @@ MarketingAutomatizado/
 - **[marcas/stpol.md](marcas/stpol.md), [marcas/santa-fe.md](marcas/santa-fe.md) y [marcas/cintdel.md](marcas/cintdel.md):** asesor, celular, grupos y estado `ACTIVO`; y los formularios con su enlace y grupo.
 - **[config/indice.md](config/indice.md):** qué configuración está `ACTIVA`. Solo una por marca y grupo.
 - **Drive:** subir los flyers nuevos a la carpeta de su grupo. Solo piezas aprobadas y vigentes.
+- **Pagos (para el reporte de áreas):** el reporte se crea en la primera revisión (9, 11, 13, 15, 17 o 19 h) después de que subas el PDF o anotes el cargo; si no subes nada, sale igual a las 19 h, con el aviso "Sin pago nuevo registrado hoy".
+  - subir cada PDF de pago de Meta a `Reporte-Area / Descargas De Meta ads`;
+  - escribir cada cargo del BCP en el documento `Pagos BCP`, una línea por pago: `AAAA-MM-DD | monto BCP` (por ejemplo, `2026-12-11 | 1252.83`);
+  - tu carpeta de comprobantes de pago, en `Reporte-Area`, es solo tuya: ninguna tarea la abre;
+  - si una campaña sale como "pendiente", decir a qué grupo va en [asignacion.md](.claude/skills/reporte-areas/asignacion.md).
 
 ## Carpetas de Drive
 
@@ -61,6 +68,10 @@ MARKETING DIGITAL/
 └── Registro de tareas/          → un documento por cada ejecución, en la subcarpeta de su tarea
     ├── Revisión de costos/      → a los :00 y :30: "Revisión AAAA-MM-DD HH:MM - N pausadas - M cambios"; a los :10 y :40: "Reemplazo …", solo si hubo algo que reemplazar
     ├── Reporte diario/          → cada día, 23:30: gasto, resultados y cambios de presupuesto
+    ├── Reporte-Area/            → una vez al día: "Reporte general …" (solo para ti); el día 1, "Cierre general AAAA-MM"
+    │   ├── Deysi/               → "Reporte Deysi …"; el día 1, "Cierre Deysi AAAA-MM"
+    │   ├── Anibal/              → "Reporte Aníbal …"; el día 1, "Cierre Aníbal AAAA-MM"
+    │   └── Descargas De Meta ads/ → tú subes aquí el PDF de cada pago de Meta y escribes cada cargo en el documento "Pagos BCP"
     ├── Conexión Meta/           → cada día, 08:00: "Conexión OK …", "RECONECTAR PRONTO …" o "RECONECTAR META …"
     ├── Competencia/             → lunes: anuncios de otros institutos en Perú
     ├── Mejores flyers/          → lunes: qué piezas dan resultados más baratos por grupo

@@ -4,6 +4,23 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-11 11:47 — Reporte de áreas (Deysi y Aníbal)
+
+**Nuevo** (pedido de la persona usuaria, a partir de su procedimiento de informes)
+- Skill `reporte-areas`: cada día a las 9:00 crea `Reporte Deysi`, `Reporte Aníbal` y `Reporte general` en `Registro de tareas / Reporte-Area`, **por grupo** (no por asesor). Usa el consumo diario de Meta, los PDF de pagos de `Descargas De Meta ads` (encabezado y bloques por campaña, leídos con Drive) y el documento `Pagos BCP`. El acumulado va desde el día 1 del mes. El día 1 crea además el cierre del mes anterior (`Cierre Deysi`, `Cierre Aníbal`, `Cierre general`).
+- `.claude/skills/reporte-areas/asignacion.md`: grupo y equipo de cada campaña (decisiones de la persona usuaria del 2026-12-11). Aníbal solo tiene SantaFe convalidación y Stpol convalidación; todos los demás grupos son de Deysi. SantaFe titulación también se llama "santa fe virtual" o "santa fe general". Ana María no está activa.
+- Sin base histórica anterior al control diario: no hace falta conciliar los pagos del 01 al 05/12.
+- `Pagos BCP`: una línea por cargo, `AAAA-MM-DD | monto BCP`. Se une a los PDF por la fecha de pago (formato elegido por la persona usuaria).
+- La carpeta de comprobantes de pago de la persona usuaria, dentro de `Reporte-Area`, no se abre ni se lista (`CLAUDE.md` y skill).
+- Horario: la tarea revisa a las 9, 11, 13, 15, 17 y 19 h (`0 0,14,16,18,20,22 * * *` UTC). Crea los reportes una vez al día, cuando hay un PDF subido hoy o `Pagos BCP` cambió hoy. Si no, espera a la siguiente revisión; a las 19 h los crea siempre (paso 0 de la skill). Tarea renombrada a `reporte-areas-9-a-19`.
+- Formato de los reportes: HTML convertido a documento de Google, con tablas, colores y totales en negrita, y sin celdas combinadas (aprobado por la persona usuaria a partir de un ejemplo).
+- Tarea en la nube `reporte-areas-0900`.
+
+**Modificado**
+- `CLAUDE.md`: fila de `Reporte-Area` con los IDs de sus subcarpetas.
+- `reglas/aprobacion-y-gasto.md`: dónde crea y qué lee el reporte de áreas (solo lectura en Meta).
+- `paraElUsuario.md`: carpetas y qué sube o escribe la persona usuaria.
+
 ## 2026-12-11 09:38 — La revisión publica sus propios cambios de presupuesto
 
 **Modificado** (decisión de la persona usuaria)

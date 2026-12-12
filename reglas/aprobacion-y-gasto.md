@@ -8,7 +8,8 @@ Todo se hace solo en la cuenta publicitaria indicada en `CLAUDE.md` ("Dónde est
 - Pausar campañas, conjuntos y anuncios que cumplan la **Pausa automática por costo** (más abajo). Solo pausar: nunca activar ni borrar.
 - En campañas de formulario, subir, bajar y pausar según el **Presupuesto automático (formularios)** (más abajo), y crear y publicar su campaña de reemplazo (tarea de reemplazo, punto 7). Si Meta deja un cambio de presupuesto como borrador, la revisión publica solo ese cambio y comprueba que quedó (decisión del 2026-12-11); eso no activa ni reactiva nada.
 - En cada ejecución de una tarea programada, crear un documento nuevo con el resultado en su subcarpeta de `Registro de tareas` (IDs en `CLAUDE.md`). Solo crear: no editar, mover, compartir ni borrar archivos.
-- Las investigaciones semanales (skill `investigar`) y la verificación diaria de conexión (skill `verificar-conexion`) solo leen: nunca pausan, activan ni cambian nada, aunque recomienden hacerlo.
+- El reporte de áreas (skill `reporte-areas`) crea sus documentos en `Reporte-Area` y en sus subcarpetas `Deysi` y `Anibal`, y solo lee `Descargas De Meta ads`.
+- Las investigaciones semanales (skill `investigar`), la verificación diaria de conexión (skill `verificar-conexion`) y el reporte de áreas (skill `reporte-areas`) solo leen: nunca pausan, activan ni cambian nada, aunque recomienden hacerlo.
 
 ## Solo con una instrucción que lo pida
 - Crear campañas, conjuntos y anuncios y **activarlos** (decisión del 2026-12-05). El pedido de crear ya aprueba la activación: se preparan como borrador y, cuando todo quedó sin errores, se publican activos en el mismo pedido. Si algo falla, todo queda en pausa y se informa. Solo en una conversación con la persona usuaria. Las tareas programadas nunca crean ni activan, salvo la tarea de reemplazo del presupuesto automático de formularios (punto 7), que solo crea el reemplazo de una campaña de formulario pausada.
