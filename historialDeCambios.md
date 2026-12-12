@@ -4,6 +4,18 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-12 09:43 — Nombres permitidos en piezas, flyer repetido y reintento por falta de pieza
+
+Motivo: los tres reemplazos de Cintdel general del 2026-12-11 no se crearon porque su única pieza muestra un certificado con el nombre de una persona. Cintdel quedó sin campañas de formulario activas.
+
+**Modificado** (decisiones de la persona usuaria)
+- `reglas/revision-antes-de-publicar.md`, regla 6: se permiten los nombres de personas, porque la persona que aparece ya lo confirmó, y los certificados, diplomas o constancias que emite la marca. Siguen prohibidos los documentos de identidad, números de documento, direcciones y firmas. Los rostros siguen necesitando autorización.
+- Skill `reemplazar-campana`:
+  - Elige las piezas por uso: primero las nuevas y las menos usadas, contadas en Meta por el ID de Drive del nombre del anuncio. No se usa un documento aparte.
+  - Si repite las piezas de la campaña pausada, el título del documento lleva `FLAYER REPETIDO`.
+  - Si ninguna pieza pasa la revisión, el título dice `NO CREADO - ESPERA PIEZA`. Las tareas de :10 y :40 lo reintentan durante 7 días, apenas haya una pieza válida. Los demás `NO CREADO` no se reintentan.
+- `reglas/aprobacion-y-gasto.md`, punto 7, y `paraElUsuario.md`: lo mismo.
+
 ## 2026-12-11 11:47 — Reporte de áreas (Deysi y Aníbal)
 
 **Nuevo** (pedido de la persona usuaria, a partir de su procedimiento de informes)

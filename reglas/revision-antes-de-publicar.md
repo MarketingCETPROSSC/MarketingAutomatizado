@@ -7,7 +7,10 @@ Si algo falla, no crear ese anuncio y anotar el motivo.
 3. La pieza corresponde al grupo de la campaña, y su precio actual, fechas, duración y beneficios coinciden con la configuración usada. El precio anterior ("antes S/…") no se valida.
 4. No promete empleo, título inmediato ni convalidación automática. No afirma que todos los programas dan título. Menciones a la UGEL, al Ministerio de Educación u otra entidad (visado, convenio, respaldo) solo si figuran en "Autorización que se puede mencionar" de la ficha.
 5. No quedan campos sin completar (`[COLOCAR FECHA]`) ni fechas de inicio vencidas.
-6. No muestra nombres, rostros o documentos de personas sin autorización confirmada.
+6. Datos de personas:
+   - **Se permiten** los nombres de personas y los certificados, diplomas o constancias que emite la propia marca a sus alumnos, aunque muestren su nombre (decisión del 2026-12-12: la persona que aparece ya lo confirmó).
+   - **No se permiten** documentos de identidad (DNI, pasaporte, carné de extranjería) ni datos personales como números de documento, direcciones o firmas legibles.
+   - Los rostros siguen necesitando autorización confirmada.
 7. Descartar duplicados (mismo tamaño en bytes o mismo contenido).
 8. Una pieza puede repetirse en otras campañas, asesores y días. Solo dentro de una misma campaña no se usa dos veces.
 9. El texto pide la misma acción que el botón: en WhatsApp, escribir; en formulario, completar el formulario. Si no coinciden, se ajusta el texto.

@@ -66,7 +66,7 @@ MARKETING DIGITAL/
 ├── SantaFe/   → titulacion, certificacion, convalidacion
 ├── Cintdel/   → general
 └── Registro de tareas/          → un documento por cada ejecución, en la subcarpeta de su tarea
-    ├── Revisión de costos/      → a los :00 y :30: "Revisión AAAA-MM-DD HH:MM - N pausadas - M cambios"; a los :10 y :40: "Reemplazo …", solo si hubo algo que reemplazar
+    ├── Revisión de costos/      → a los :00 y :30: "Revisión AAAA-MM-DD HH:MM - N pausadas - M cambios"; a los :10 y :40: "Reemplazo …", solo si hubo algo que reemplazar ("FLAYER REPETIDO" si repitió flyers; "NO CREADO - ESPERA PIEZA" si falta un flyer válido)
     ├── Reporte diario/          → cada día, 23:30: gasto, resultados y cambios de presupuesto
     ├── Reporte-Area/            → una vez al día: "Reporte general …" (solo para ti); el día 1, "Cierre general AAAA-MM"
     │   ├── Deysi/               → "Reporte Deysi …"; el día 1, "Cierre Deysi AAAA-MM"
@@ -99,7 +99,11 @@ En resumen, revisando cada 30 minutos:
   - mientras está entre el límite y el corte, nunca se queda sin presupuesto: tiene al menos S/20 al día y S/10 más de lo que ya gastó, para que siga trabajando hasta la revisión que decide;
   - solo cuenta una revisión si la campaña gastó al menos S/10 desde la anterior;
   - sobre el corte → se pausa.
-- Cada pausa hace que otra tarea cree una campaña de reemplazo con otros flyers o texto, siempre con la misma oferta.
+- Cada pausa hace que otra tarea cree una campaña de reemplazo con otros flyers o texto, siempre con la misma oferta:
+  - elige primero los flyers nuevos y los menos usados del grupo (lo cuenta en Meta, por el ID del flyer en el nombre del anuncio);
+  - si no hay otros, repite los mismos con un texto nuevo, y el documento dice `FLAYER REPETIDO`;
+  - si ningún flyer pasa la revisión, el documento dice `NO CREADO - ESPERA PIEZA`. Al subir un flyer válido al grupo, el reemplazo sale solo en menos de 30 minutos (durante 7 días).
+- Los flyers pueden mostrar nombres de personas y certificados de la marca con nombre. No pueden mostrar DNI ni otros documentos de identidad, números de documento, direcciones ni firmas. Los rostros necesitan autorización.
 - Sin topes de presupuesto: el control lo hace el costo por resultado.
 - Tres campañas por grupo, con flyers y textos distintos, compitiendo entre ellas.
 
