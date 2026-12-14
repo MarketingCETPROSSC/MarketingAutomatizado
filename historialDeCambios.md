@@ -4,6 +4,11 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-14 09:42 — Pausa con S/10 gastados sin formularios
+
+**Modificado** (decisión de la persona usuaria)
+- `reglas/aprobacion-y-gasto.md` (presupuesto automático y punto 4e), skill `revisar-costos` y `paraElUsuario.md`: una campaña sin formularios se pausa y se reemplaza al gastar S/10 o más en el día, en cualquier revisión y fase. Hace 11 minutos se había quitado la pausa por S/5 sin formularios, lo que la dejaba gastar hasta S/20; este es el punto medio. El tope de S/5 sigue solo para el costo por resultado.
+
 ## 2026-12-14 09:31 — El tope de S/5 solo mira el costo por resultado
 
 **Modificado** (decisión de la persona usuaria: "lo que nos importa son los costos por resultado")

@@ -84,11 +84,11 @@ Las investigaciones solo leen y sugieren: nada se cambia en Meta sin tu decisió
 
 ## Presupuesto automático de formularios (activo desde el 2026-12-07)
 
-Desde el 2026-12-07 **solo se trabaja con formularios**: las campañas de WhatsApp están pausadas. Desde el 2026-12-14, la automatización revisa todas las campañas de formulario activas, las del sistema (`Marca-Formulario-AAAAMMDD-grupo-NN`) y las que cree el equipo. La primera revisión de cada día mira además cómo cerró ayer cada formulario activo: si ayer pasó el tope de S/5, o gastó S/20 o más sobre el corte, lo pausa y se crea el reemplazo, aunque hoy recién empiece. Las reglas completas están en [reglas/aprobacion-y-gasto.md](reglas/aprobacion-y-gasto.md). Desde el 2026-12-10 tampoco se crean campañas de WhatsApp: las configuraciones de asesor están `INACTIVA` y hay formulario activo en Stpol presencial y general, SantaFe titulación y certificación y Cintdel general.
+Desde el 2026-12-07 **solo se trabaja con formularios**: las campañas de WhatsApp están pausadas. Desde el 2026-12-14, la automatización revisa todas las campañas de formulario activas, las del sistema (`Marca-Formulario-AAAAMMDD-grupo-NN`) y las que cree el equipo. La primera revisión de cada día mira además cómo cerró ayer cada formulario activo: si ayer pasó el tope de S/5, gastó S/10 sin formularios, o gastó S/20 o más sobre el corte, lo pausa y se crea el reemplazo, aunque hoy recién empiece. Las reglas completas están en [reglas/aprobacion-y-gasto.md](reglas/aprobacion-y-gasto.md). Desde el 2026-12-10 tampoco se crean campañas de WhatsApp: las configuraciones de asesor están `INACTIVA` y hay formulario activo en Stpol presencial y general, SantaFe titulación y certificación y Cintdel general.
 
 En resumen, revisando cada 30 minutos:
 - Límite y corte por formulario: Stpol 1.10 y 1.65 · SantaFe 1.80 y 2.70 · Cintdel 0.90 y 1.35 (el corte es el límite × 1.5).
-- Tope de S/5 para todas: si un formulario sale a más de S/5, se pausa y se reemplaza de inmediato, sin esperar los S/20. Solo cuenta el costo por resultado: una campaña sin formularios sigue hasta gastar S/20 y ahí se pausa.
+- Tope de S/5 para todas: si un formulario sale a más de S/5, se pausa y se reemplaza de inmediato, sin esperar los S/20. Una campaña sin ningún formulario se pausa al gastar S/10.
 - La campaña nueva arranca con S/20 al día (desde el 2026-12-11; antes S/50). Ninguna campaña se juzga hasta gastar S/20 en el día:
   - en el límite o por debajo → sube +S/25;
   - entre el límite y el corte → tiene una revisión más para mejorar; si no mejora, se pausa;
