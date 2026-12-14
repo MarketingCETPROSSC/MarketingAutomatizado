@@ -28,13 +28,7 @@ Referencial: va en el texto, pero no es motivo para bloquear, pausar ni cancelar
 - Se agregó al final "¡Completa el formulario…!", porque el botón abre el formulario (regla 9).
 
 ## Excepciones al estándar
-El presupuesto va en el conjunto (S/40), no en la campaña.
-
-| Nivel | Campo | Valor |
-|---|---|---|
-| Campaña | Presupuesto de campaña | ninguno: va en el conjunto |
-| Conjunto | daily_budget | `4000` (S/40 al día por campaña) |
-| Conjunto | Puja | `LOWEST_COST_WITHOUT_CAP` |
+Ninguna. Hasta el 2026-12-14 el presupuesto iba en el conjunto (S/40); por decisión de la persona usuaria usa el estándar (S/20 en la campaña).
 
 ## Título
 ```

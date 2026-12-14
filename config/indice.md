@@ -35,7 +35,7 @@ Asesores: [marcas/santa-fe.md](../marcas/santa-fe.md)
 | INACTIVA | certificacion | asesor | [SantaFe-config-certificacion-asesor.md](SantaFe-config-certificacion-asesor.md) | `PAOLO-ANGEL-SANTA-FE-TODOS-3-CERTIFICATE` | Todo el Perú, 18 a 65 años. S/2.46 por conversación |
 | ACTIVA | titulacion | formulario | [SantaFe-config-titulacion-formulario.md](SantaFe-config-titulacion-formulario.md) | Sale de la configuración de asesor de titulación | Regiones seleccionadas, 22 a 65 años. Creada el 2026-12-10 |
 | ACTIVA | certificacion | formulario | [SantaFe-config-certificacion-formulario.md](SantaFe-config-certificacion-formulario.md) | Sale de la configuración de asesor de certificación | Todo el Perú, 18 a 65 años. Creada el 2026-12-10 |
-| INACTIVA | convalidacion | formulario | [SantaFe-config-convalidacion-formulario.md](SantaFe-config-convalidacion-formulario.md) | `YANI-FORMULARIO-SANTA FE-CONVALIDACIONES - TITULACIONES` | Todo el Perú. S/2.85 por formulario |
+| ACTIVA | convalidacion | formulario | [SantaFe-config-convalidacion-formulario.md](SantaFe-config-convalidacion-formulario.md) | `YANI-FORMULARIO-SANTA FE-CONVALIDACIONES - TITULACIONES` | Todo el Perú. S/2.85 por formulario. Formulario SYSTEM SANTA FE CONVALIDACION TITULACION. Activa desde el 2026-12-14 |
 
 ## Cintdel
 Asesores: [marcas/cintdel.md](../marcas/cintdel.md)

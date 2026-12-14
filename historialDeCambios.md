@@ -4,6 +4,13 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-14 10:50 — SantaFe convalidación activa, con el estándar
+
+**Modificado** (decisión de la persona usuaria)
+- `config/indice.md`: `SantaFe-config-convalidacion-formulario.md` pasa a `ACTIVA`.
+- `config/SantaFe-config-convalidacion-formulario.md`: se quita la excepción de presupuesto (S/40 en el conjunto). Usa el estándar de formulario: S/20 en la campaña.
+- `paraElUsuario.md`: grupos con formulario activo.
+
 ## 2026-12-14 10:37 — Formulario de SantaFe convalidación
 
 **Modificado** (datos de la persona usuaria)
