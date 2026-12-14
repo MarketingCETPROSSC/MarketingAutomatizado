@@ -4,6 +4,11 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-14 11:11 — Cinco campañas en Stpol general
+
+**Modificado** (decisión de la persona usuaria: "vamos a mantener 5 formularios en stpol general")
+- `reglas/aprobacion-y-gasto.md` (punto 9) y `paraElUsuario.md`: Stpol `general` mantiene cinco campañas de formulario; los demás grupos siguen con tres.
+
 ## 2026-12-14 10:50 — SantaFe convalidación activa, con el estándar
 
 **Modificado** (decisión de la persona usuaria)
