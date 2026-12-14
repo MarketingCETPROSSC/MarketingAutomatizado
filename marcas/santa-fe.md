@@ -44,8 +44,9 @@ Segunda forma de contacto, para configuraciones de formulario. Cada grupo con ca
 |---|---|---|---|---|
 | SYSTEM SANTA FE TITULACION-P | no registrado | `29474207168910490` | titulacion | ACTIVO |
 | SYSTEM SANTA FE FORMACION CONTINUA | no registrado | `1859318902059999` | certificacion | ACTIVO |
+| SYSTEM SANTA FE CONVALIDACION TITULACION | no registrado | `1839212350697045` | convalidacion | ACTIVO |
 
-IDs y grupos entregados por la persona usuaria el 2026-12-07 (nombre y número tal como aparecen en Meta Business Suite, Formularios instantáneos). `titulacion` y `certificacion` tienen configuración de formulario `ACTIVA` desde el 2026-12-10. El ID `956981943758563`, que estaba antes para `convalidacion`, fue rechazado por Meta y se quitó: `convalidacion` queda sin formulario. Para cambiar el formulario de un grupo: agregar una fila con el nuevo como `ACTIVO` y quitar ese grupo de la fila anterior. Solo un formulario `ACTIVO` por grupo.
+IDs y grupos entregados por la persona usuaria el 2026-12-07 (nombre y número tal como aparecen en Meta Business Suite, Formularios instantáneos). `titulacion` y `certificacion` tienen configuración de formulario `ACTIVA` desde el 2026-12-10. El ID `956981943758563`, que estaba antes para `convalidacion`, fue rechazado por Meta y se quitó. El formulario de `convalidacion` (`1839212350697045`) lo entregó la persona usuaria el 2026-12-14. Para cambiar el formulario de un grupo: agregar una fila con el nuevo como `ACTIVO` y quitar ese grupo de la fila anterior. Solo un formulario `ACTIVO` por grupo.
 
 ## 5. Cursos
 Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.
@@ -84,6 +85,6 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 - Sin restricciones propias registradas; aplican las de `reglas/revision-antes-de-publicar.md`.
 
 ## 8. Pendientes
-- [ ] El flyer de `convalidacion` del 2026-12-03 imprime 902 463 838 (celular de Mayra), no el número de la marca 976 344 774
+- [x] El flyer de `convalidacion` del 2026-12-03 imprimía 902 463 838 (celular de Mayra). Los flyers actuales de la carpeta imprimen 976 344 774, el número de la marca: lo confirmó la persona usuaria y se comprobó en dos piezas el 2026-12-14
 - [ ] Confirmar la página de Facebook (en la configuración)
 - [ ] Logo

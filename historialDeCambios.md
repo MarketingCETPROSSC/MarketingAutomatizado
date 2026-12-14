@@ -4,6 +4,12 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-14 10:37 — Formulario de SantaFe convalidación
+
+**Modificado** (datos de la persona usuaria)
+- `marcas/santa-fe.md`: formulario `SYSTEM SANTA FE CONVALIDACION TITULACION` (`1839212350697045`), `ACTIVO` para `convalidacion`. Pendiente del número de Mayra en los flyers, resuelto: los flyers actuales imprimen 976 344 774.
+- `config/SantaFe-config-convalidacion-formulario.md`: nota de "Revisar antes de usar" actualizada. La configuración sigue `INACTIVA` hasta que la persona usuaria decida activarla. Su excepción de presupuesto (S/40 en el conjunto) no coincide con el estándar actual (S/20 en la campaña).
+
 ## 2026-12-14 09:42 — Pausa con S/10 gastados sin formularios
 
 **Modificado** (decisión de la persona usuaria)
