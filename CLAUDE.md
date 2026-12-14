@@ -33,7 +33,7 @@ Subcarpetas de `Registro de tareas`:
 
 | Subcarpeta | ID | Tarea | Skill |
 |---|---|---|---|
-| `Revisión de costos` | `18JoD6W-sqchxtYC8tKN6UUoDwWrtzG-n` | Dos tareas, a los :00 y a los :30 de cada hora: solo campañas de formulario creadas por el sistema (WhatsApp y campañas del equipo, fuera desde el 2026-12-07). Automatización iniciada el 2026-12-07 | `revisar-costos` |
+| `Revisión de costos` | `18JoD6W-sqchxtYC8tKN6UUoDwWrtzG-n` | Dos tareas, a los :00 y a los :30 de cada hora: todas las campañas de formulario activas, del sistema y del equipo (desde el 2026-12-14), con el cierre del día anterior en la primera revisión del día. WhatsApp, fuera desde el 2026-12-07. Automatización iniciada el 2026-12-07 | `revisar-costos` |
 | `Revisión de costos` (misma carpeta) | `18JoD6W-sqchxtYC8tKN6UUoDwWrtzG-n` | Dos tareas, a los :10 y a los :40 de cada hora: reemplazo de campañas de formulario pausadas. Solo dejan documento si crean o no pueden crear un reemplazo | `reemplazar-campana` |
 | `Reporte diario` | `1oeyBpoIsHgP6TijbtfgTLq4_6QmLcv5w` | Diaria, 23:30: gasto, resultados y cambios de presupuesto del día | `reporte-diario` |
 | `Reporte-Area` | `1_ii9PdllmEsyBjpLV6rhicaEtdNSGwNu` | Revisa a las 9, 11, 13, 15, 17 y 19 h y crea una vez al día el reporte de inversión por grupo de cada área comercial, cuando hay un PDF nuevo o un cambio en `Pagos BCP` (a las 19 h, siempre); el día 1, cierre del mes anterior. Subcarpetas: `Deysi` (`1H-xOz1J7IF6bwsitYRUQkfJIz8S5_ZgD`) y `Anibal` (`1pnST6VnT0-bpB1EqOBn8AkV8ckkaRuJw`) reciben su reporte; `Descargas De Meta ads` (`1SMOyKLs1bERWJ-nUD5SshmggBoNaeWmo`) guarda los PDF de pagos de Meta y el documento `Pagos BCP`, que sube y escribe la persona usuaria | `reporte-areas` |

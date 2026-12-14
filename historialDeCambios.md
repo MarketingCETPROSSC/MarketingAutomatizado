@@ -4,6 +4,19 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-14 09:19 — Todos los formularios activos y cierre del día anterior
+
+Motivo: el 2026-12-13, desde las 08:30, las tareas se cortaron porque se agotó el límite de uso semanal de Claude, y volvieron el 2026-12-14 a las 06:00. Varias campañas de formulario pasaron el tope de S/5 o el corte (por ejemplo, Stpol-Formulario-20261213-presencial-01 con S/13.83 por formulario). A medianoche los datos se reiniciaron y la revisión, que solo mira el día de hoy, ya no las juzgaba.
+
+**Modificado** (decisiones de la persona usuaria)
+- `reglas/aprobacion-y-gasto.md`:
+  - Alcance del presupuesto automático: todas las campañas de formulario activas, del sistema y del equipo (antes, solo las del sistema, decisión del 2026-12-07).
+  - Nuevo punto 4e, **cierre del día anterior**: la primera revisión del día que funcione pausa y manda a reemplazo lo que ayer pasó el tope de S/5, o gastó S/20 o más sobre el corte o sin formularios.
+  - Texto de la suspensión de WhatsApp ajustado.
+- Skill `revisar-costos`: el mismo alcance y el paso del cierre. El cierre se marca en el documento con `CIERRE DEL DÍA ANTERIOR: <fecha>`, para no repetirlo.
+- `CLAUDE.md` y `paraElUsuario.md`: lo mismo.
+- Tareas en la nube de los :00 y :30: instrucciones con el nuevo alcance (antes limitaban al formato `Marca-Formulario-…`).
+
 ## 2026-12-12 09:43 — Nombres permitidos en piezas, flyer repetido y reintento por falta de pieza
 
 Motivo: los tres reemplazos de Cintdel general del 2026-12-11 no se crearon porque su única pieza muestra un certificado con el nombre de una persona. Cintdel quedó sin campañas de formulario activas.

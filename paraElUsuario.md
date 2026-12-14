@@ -38,7 +38,7 @@ MarketingAutomatizado/
 └── .claude/skills/
     ├── cambios-proyecto ⚪              → pasos para cambiar el repositorio sin romper su lógica
     ├── crear-campana ⚪                 → pasos para crear y activar campañas
-    ├── revisar-costos ⚪                → cada 30 min: ajusta presupuesto de los formularios del sistema (WhatsApp, en pausa)
+    ├── revisar-costos ⚪                → cada 30 min: ajusta presupuesto de todos los formularios activos (WhatsApp, en pausa)
     ├── reemplazar-campana ⚪            → a los :10 y :40: crea el reemplazo de formularios pausados
     ├── verificar-conexion ⚪            → cada día comprueba que Meta sigue conectado
     ├── investigar ⚪                    → cada lunes, 5 investigaciones de solo lectura
@@ -84,7 +84,7 @@ Las investigaciones solo leen y sugieren: nada se cambia en Meta sin tu decisió
 
 ## Presupuesto automático de formularios (activo desde el 2026-12-07)
 
-Desde el 2026-12-07 **solo se trabaja con formularios**: las campañas de WhatsApp y las del equipo están pausadas, y la automatización solo revisa las campañas de formulario creadas por este sistema (`Marca-Formulario-AAAAMMDD-grupo-NN`). Las reglas completas están en [reglas/aprobacion-y-gasto.md](reglas/aprobacion-y-gasto.md). Desde el 2026-12-10 tampoco se crean campañas de WhatsApp: las configuraciones de asesor están `INACTIVA` y hay formulario activo en Stpol presencial y general, SantaFe titulación y certificación y Cintdel general.
+Desde el 2026-12-07 **solo se trabaja con formularios**: las campañas de WhatsApp están pausadas. Desde el 2026-12-14, la automatización revisa todas las campañas de formulario activas, las del sistema (`Marca-Formulario-AAAAMMDD-grupo-NN`) y las que cree el equipo. La primera revisión de cada día mira además cómo cerró ayer cada formulario activo: si ayer pasó el tope de S/5, o gastó S/20 o más sobre el corte, lo pausa y se crea el reemplazo, aunque hoy recién empiece. Las reglas completas están en [reglas/aprobacion-y-gasto.md](reglas/aprobacion-y-gasto.md). Desde el 2026-12-10 tampoco se crean campañas de WhatsApp: las configuraciones de asesor están `INACTIVA` y hay formulario activo en Stpol presencial y general, SantaFe titulación y certificación y Cintdel general.
 
 En resumen, revisando cada 30 minutos:
 - Límite y corte por formulario: Stpol 1.10 y 1.65 · SantaFe 1.80 y 2.70 · Cintdel 0.90 y 1.35 (el corte es el límite × 1.5).

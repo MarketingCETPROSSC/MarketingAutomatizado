@@ -1,6 +1,6 @@
 ---
 name: revisar-costos
-description: Revisa en Meta Ads el costo por resultado del día de las campañas de formulario creadas por el sistema y sube, baja o pausa su presupuesto según el presupuesto automático (la pausa de WhatsApp está suspendida). Ambas reglas están en `reglas/aprobacion-y-gasto.md`. Deja un documento en Drive en cada revisión. La ejecutan dos tareas programadas (:00 y :30); usar también cuando se pida revisar costos.
+description: Revisa en Meta Ads el costo por resultado del día (y el cierre de ayer) de todas las campañas de formulario activas y sube, baja o pausa su presupuesto según el presupuesto automático (la pausa de WhatsApp está suspendida). Ambas reglas están en `reglas/aprobacion-y-gasto.md`. Deja un documento en Drive en cada revisión. La ejecutan dos tareas programadas (:00 y :30); usar también cuando se pida revisar costos.
 ---
 
 # Revisar costos
@@ -11,7 +11,7 @@ Las reglas están solo en `reglas/aprobacion-y-gasto.md`:
 
 Leerlas ahí en cada ejecución; no copiarlas en otro lugar.
 
-**Qué revisa:** desde el 2026-12-07, las dos tareas (:00 y :30) revisan solo campañas de formulario creadas por este sistema, las que se llaman `Marca-Formulario-AAAAMMDD-grupo-NN`. Las de WhatsApp y las del equipo no se revisan, no se cambian y no van en la tabla de estado. El paso 3 (WhatsApp) está suspendido, igual que la pausa automática por costo de las reglas.
+**Qué revisa:** desde el 2026-12-14, las dos tareas (:00 y :30) revisan todas las campañas de formulario activas: las del sistema (`Marca-Formulario-AAAAMMDD-grupo-NN`) y las del equipo. Las de WhatsApp no se revisan, no se cambian y no van en la tabla de estado. El paso 3 (WhatsApp) está suspendido, igual que la pausa automática por costo de las reglas.
 
 ## 1. Traer los datos del día
 - Fecha y hora de hoy en hora de Lima.
@@ -46,7 +46,16 @@ No se ejecuta mientras la pausa automática por costo esté suspendida. Cuando s
 3. **Anuncio:** si su conjunto no cumple, revisar cada anuncio activo. Si cumple, pausarlo.
 
 ## 4. Formularios: presupuesto automático
-Se evalúa cada campaña de formulario activa creada por el sistema (`Marca-Formulario-AAAAMMDD-grupo-NN`), a nivel de campaña. Si no hay ninguna, el documento de Drive dice "Sin campañas de formulario del sistema activas".
+Se evalúa cada campaña de formulario activa (tipo formulario del paso 2, del sistema o del equipo), a nivel de campaña. Si su marca no se reconoce, no se toca y se informa. Si no hay ninguna, el documento de Drive dice "Sin campañas de formulario activas".
+
+**Cierre del día anterior (punto 4e de la regla), antes de evaluar hoy:**
+- Se hace si el documento de revisión más reciente no tiene la línea `CIERRE DEL DÍA ANTERIOR: <fecha de ayer>`. Así lo hace la primera revisión del día que funcione, aunque las anteriores hayan fallado.
+- Consultar `ads_get_ad_entities` en nivel `campaign`, con `date_preset: yesterday`, los mismos campos del paso 1, solo los `id` de las campañas de formulario activas hoy (`object_ids`).
+- Pausar la campaña y anotar `REEMPLAZO PENDIENTE` (con el motivo `cierre de ayer`) si ayer:
+  - costo por formulario > S/5, o más de S/5 gastados con 0 formularios; o
+  - S/20 o más gastados con costo > corte de su marca, o con 0 formularios.
+- Las que se pausan aquí ya no se evalúan con los datos de hoy. El cierre no cambia presupuestos.
+- Escribir en el documento `CIERRE DEL DÍA ANTERIOR: <fecha de ayer>` y, debajo, una línea por campaña pausada por el cierre (id, nombre, marca, gasto, formularios y costo de ayer), o "ninguna".
 
 **Leer el estado anterior:**
 - Buscar en la subcarpeta `Revisión de costos` (ID en `CLAUDE.md`) el documento de revisión más reciente con `search_files` (título que empieza con `Revisión ` o `RECONECTAR META - Revisión`; no los de `Reemplazo`) y leerlo con `read_file_content`.
@@ -123,6 +132,7 @@ En **cada** revisión, aunque no se haya cambiado nada o los datos hayan fallado
   - Una línea por elemento pausado: nivel, nombre, marca, tipo, gasto, resultados, costo por resultado y límite.
   - Una línea por cambio de presupuesto: id, nombre, presupuesto anterior y nuevo, costo y motivo.
   - Una línea por reemplazo: `REEMPLAZO PENDIENTE | id | nombre | marca | grupo si se reconoce`.
+  - La línea `CIERRE DEL DÍA ANTERIOR: <fecha de ayer>`, con lo que se hizo o "ninguna". La llevan todas las revisiones del día y se copia de la anterior, para que el cierre no se repita.
   - Si no hubo cambios: "Sin cambios."
   - La tabla `ESTADO FORMULARIOS` actualizada, con todas las campañas de formulario activas, una por línea, separadas por `|`, con las columnas del paso 4.
   - Al final: "Reactivar requiere aprobación."

@@ -23,7 +23,7 @@ Todo se hace solo en la cuenta publicitaria indicada en `CLAUDE.md` ("Dónde est
 - Cambiar permisos de archivos o carpetas.
 
 ## Pausa automática por costo
-**SUSPENDIDA desde el 2026-12-07:** por decisión de la persona usuaria, por ahora solo se trabaja con campañas de formulario creadas por este sistema. Las campañas de WhatsApp y las del equipo están pausadas, no se crean ni se activan (confirmado el 2026-12-10) y ninguna tarea las revisa. Lo que sigue queda como referencia para cuando se retome.
+**SUSPENDIDA desde el 2026-12-07:** por decisión de la persona usuaria, por ahora solo se trabaja con campañas de formulario. Las campañas de WhatsApp y las del equipo de ese momento están pausadas, no se crean ni se activan (confirmado el 2026-12-10) y ninguna tarea las revisa. Lo que sigue queda como referencia para cuando se retome.
 
 Se aplicaba cada hora, a los :30, con la skill `revisar-costos` (decisión del 2026-12-04; cada hora desde el 2026-12-07; automatización iniciada por la persona usuaria el 2026-12-07). Alcance: **todas las campañas activas de WhatsApp de la cuenta**, también las que no se crearon con este sistema. Las campañas de formulario no siguen esta pausa: siguen el **Presupuesto automático (formularios)**, que usa la columna Formulario de esta tabla como límite.
 
@@ -53,7 +53,7 @@ POR DEFINIR: los criterios para reactivar, archivar o cerrar los dará la person
 ## Presupuesto automático (formularios)
 Definido el 2026-12-07 con la persona usuaria (reunión del equipo; flujo final confirmado ese mismo día). Automatización iniciada por la persona usuaria el 2026-12-07. Lo ejecuta la skill `revisar-costos` (revisión) y la skill `reemplazar-campana` (reemplazo).
 
-Alcance: solo campañas de **formulario creadas por este sistema**, de todas las marcas: las que se llaman `Marca-Formulario-AAAAMMDD-grupo-NN` (decisión del 2026-12-07). Las campañas de WhatsApp y las del equipo no se revisan ni se cambian.
+Alcance: **todas las campañas de formulario activas** de la cuenta, de todas las marcas: las del sistema (`Marca-Formulario-AAAAMMDD-grupo-NN`) y las que cree el equipo (decisión del 2026-12-14; antes, desde el 2026-12-07, solo las del sistema). Una campaña es de formulario si su objetivo es `OUTCOME_LEADS` o su resultado es formulario enviado. La marca sale del nombre; si no se reconoce, no se toca y se informa. Las campañas de WhatsApp no se revisan ni se cambian.
 
 Umbrales por marca, en soles por formulario (corte = límite × 1.5, decisión del 2026-12-07):
 
@@ -87,6 +87,11 @@ Cómo funciona, revisando cada 30 minutos con los datos de hoy (hora de Lima):
 4b. **Gasto nuevo:** una revisión solo sube o cuenta como mala si la campaña gastó al menos S/10 desde la revisión anterior; si no, se mantiene sin contar. La pausa por sobre corte no necesita gasto nuevo.
 4c. **Mínimo de Meta:** si un presupuesto calculado queda por debajo del mínimo diario que acepta Meta, se usa ese mínimo y se informa.
 4d. **Piso mientras está mala** (decisión del 2026-12-11): una campaña mala (entre el límite y el corte) no se queda sin presupuesto para seguir trabajando. Cuando la revisión la marca como mala (prueba o escalera) y en el día nuevo, su presupuesto es el mayor de: el calculado, S/20 y lo gastado hoy + S/10. Así puede juntar los S/10 de gasto nuevo que necesita la revisión siguiente; si no mejora, se pausa en la revisión que le toca (prueba extra o 3.ª mala).
+4e. **Cierre del día anterior** (decisión del 2026-12-14): la primera revisión de cada día que funcione mira el resultado final de ayer de cada campaña de formulario que siga activa. Se pausa y se crea un reemplazo (punto 7), aunque hoy no haya gastado nada, si ayer:
+   - pasó el tope de S/5 (costo por formulario mayor a S/5, o más de S/5 gastados sin formularios), o
+   - gastó S/20 o más con costo sobre el corte o sin formularios.
+
+   Así se juzga lo que pasó cuando las tareas no corrieron (por ejemplo, el 2026-12-13, cuando se agotó el límite de uso semanal) y el gasto de la noche después de la última revisión. El cierre no sube ni baja presupuestos.
 5. **Campañas sin estado registrado:** si llevan más de un día activas, entran directamente en crecimiento.
 6. **Sin topes** de presupuesto por campaña ni total (decisión del 2026-12-07): el control del gasto lo hace el costo por resultado, con las bajadas y pausas de los puntos 1 y 2.
 7. **Reemplazo:** dos tareas programadas iguales, a los :10 y a los :40 de cada hora (unos 10 minutos después de cada revisión), crean la campaña de reemplazo de cada campaña de formulario que la revisión pausó (skill `reemplazar-campana`): otros flyers del grupo si los hay, primero los nuevos y los menos usados; si no, los mismos flyers con otro texto, y el documento lo marca como `FLAYER REPETIDO`. Se usan las piezas que haya (mínimo 1). Si ninguna pieza pasa la revisión, el documento dice `NO CREADO - ESPERA PIEZA` y las tareas lo reintentan solas durante 7 días, apenas llegue una pieza válida (decisión del 2026-12-12). Siempre con la misma oferta de la configuración: sin otras promociones ni datos que no estén en ella. Si el grupo no tiene configuración de formulario `ACTIVA`, formulario `ACTIVO` o piezas, no se crea y se informa. Es la única tarea programada que crea y publica campañas.
