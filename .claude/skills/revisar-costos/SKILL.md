@@ -52,7 +52,7 @@ Se evalúa cada campaña de formulario activa (tipo formulario del paso 2, del s
 - Se hace si el documento de revisión más reciente no tiene la línea `CIERRE DEL DÍA ANTERIOR: <fecha de ayer>`. Así lo hace la primera revisión del día que funcione, aunque las anteriores hayan fallado.
 - Consultar `ads_get_ad_entities` en nivel `campaign`, con `date_preset: yesterday`, los mismos campos del paso 1, solo los `id` de las campañas de formulario activas hoy (`object_ids`).
 - Pausar la campaña y anotar `REEMPLAZO PENDIENTE` (con el motivo `cierre de ayer`) si ayer:
-  - costo por formulario > S/5, o más de S/5 gastados con 0 formularios; o
+  - costo por formulario > S/5 (con al menos 1 formulario); o
   - S/20 o más gastados con costo > corte de su marca, o con 0 formularios.
 - Las que se pausan aquí ya no se evalúan con los datos de hoy. El cierre no cambia presupuestos.
 - Escribir en el documento `CIERRE DEL DÍA ANTERIOR: <fecha de ayer>` y, debajo, una línea por campaña pausada por el cierre (id, nombre, marca, gasto, formularios y costo de ayer), o "ninguna".
@@ -79,7 +79,7 @@ Se evalúa cada campaña de formulario activa (tipo formulario del paso 2, del s
 
 En resumen:
 - **Día nuevo y escalón 1 o 2:** en la primera revisión del día, el presupuesto pasa al 50 % o al 40 % de la base, sin bajar de S/20.
-- **Tope de S/5 (se mira primero, en todas las fases):** costo por formulario de hoy > S/5, o más de S/5 gastados hoy con 0 formularios → pausar la campaña y anotar `REEMPLAZO PENDIENTE`, aunque no haya gastado S/20 ni S/10 nuevos.
+- **Tope de S/5 (se mira primero, en todas las fases):** costo por formulario de hoy > S/5, con al menos 1 formulario → pausar la campaña y anotar `REEMPLAZO PENDIENTE`, aunque no haya gastado S/20 ni S/10 nuevos. Con 0 formularios no hay costo por resultado: no se pausa por el tope, sino por sobre corte al llegar a S/20 gastados.
 - **Gastó menos de S/20 hoy:** no se cambia nada.
 - **Sobre corte (costo > corte o 0 formularios, con S/20 gastados):** pausar la campaña y anotar `REEMPLAZO PENDIENTE`.
 - **Sin S/10 nuevos desde la revisión anterior:** no se cambia nada y no cuenta.

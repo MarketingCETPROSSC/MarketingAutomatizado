@@ -4,6 +4,11 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-14 09:31 — El tope de S/5 solo mira el costo por resultado
+
+**Modificado** (decisión de la persona usuaria: "lo que nos importa son los costos por resultado")
+- `reglas/aprobacion-y-gasto.md` (tope de S/5 y punto 4e), skill `revisar-costos` y `paraElUsuario.md`: ya no se pausa por gastar más de S/5 sin formularios. El tope solo se aplica cuando hay al menos 1 formulario y el costo pasa de S/5. Una campaña sin formularios se pausa al llegar a S/20 gastados (sobre corte), como antes.
+
 ## 2026-12-14 09:19 — Todos los formularios activos y cierre del día anterior
 
 Motivo: el 2026-12-13, desde las 08:30, las tareas se cortaron porque se agotó el límite de uso semanal de Claude, y volvieron el 2026-12-14 a las 06:00. Varias campañas de formulario pasaron el tope de S/5 o el corte (por ejemplo, Stpol-Formulario-20261213-presencial-01 con S/13.83 por formulario). A medianoche los datos se reiniciaron y la revisión, que solo mira el día de hoy, ya no las juzgaba.

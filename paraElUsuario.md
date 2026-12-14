@@ -88,7 +88,7 @@ Desde el 2026-12-07 **solo se trabaja con formularios**: las campañas de WhatsA
 
 En resumen, revisando cada 30 minutos:
 - Límite y corte por formulario: Stpol 1.10 y 1.65 · SantaFe 1.80 y 2.70 · Cintdel 0.90 y 1.35 (el corte es el límite × 1.5).
-- Tope de S/5 para todas: si un formulario sale a más de S/5, o la campaña gasta más de S/5 sin ningún formulario, se pausa y se reemplaza de inmediato, sin esperar los S/20.
+- Tope de S/5 para todas: si un formulario sale a más de S/5, se pausa y se reemplaza de inmediato, sin esperar los S/20. Solo cuenta el costo por resultado: una campaña sin formularios sigue hasta gastar S/20 y ahí se pausa.
 - La campaña nueva arranca con S/20 al día (desde el 2026-12-11; antes S/50). Ninguna campaña se juzga hasta gastar S/20 en el día:
   - en el límite o por debajo → sube +S/25;
   - entre el límite y el corte → tiene una revisión más para mejorar; si no mejora, se pausa;

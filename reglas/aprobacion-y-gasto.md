@@ -66,7 +66,7 @@ Umbrales por marca, en soles por formulario (corte = límite × 1.5, decisión d
 - **Bueno:** costo ≤ límite.
 - **Malo:** límite < costo ≤ corte.
 - **Sobre corte:** costo > corte, o sin ningún formulario.
-- **Tope de S/5** (todas las marcas, decisión del 2026-12-11): si el costo por formulario de hoy pasa de S/5, o la campaña gastó más de S/5 hoy sin ningún formulario, se pausa y se crea un reemplazo (punto 7) en cualquier revisión y fase, sin esperar el gasto mínimo de S/20 ni el gasto nuevo de S/10.
+- **Tope de S/5** (todas las marcas, decisión del 2026-12-11): si el costo por formulario de hoy pasa de S/5, se pausa y se crea un reemplazo (punto 7) en cualquier revisión y fase, sin esperar el gasto mínimo de S/20 ni el gasto nuevo de S/10. Solo mira el costo por resultado: una campaña sin formularios no tiene costo y no se pausa por el tope; se pausa al llegar a S/20 gastados sin formularios, por sobre corte (decisión del 2026-12-14; antes también se pausaba con más de S/5 gastados sin formularios).
 
 Cómo funciona, revisando cada 30 minutos con los datos de hoy (hora de Lima):
 
@@ -88,7 +88,7 @@ Cómo funciona, revisando cada 30 minutos con los datos de hoy (hora de Lima):
 4c. **Mínimo de Meta:** si un presupuesto calculado queda por debajo del mínimo diario que acepta Meta, se usa ese mínimo y se informa.
 4d. **Piso mientras está mala** (decisión del 2026-12-11): una campaña mala (entre el límite y el corte) no se queda sin presupuesto para seguir trabajando. Cuando la revisión la marca como mala (prueba o escalera) y en el día nuevo, su presupuesto es el mayor de: el calculado, S/20 y lo gastado hoy + S/10. Así puede juntar los S/10 de gasto nuevo que necesita la revisión siguiente; si no mejora, se pausa en la revisión que le toca (prueba extra o 3.ª mala).
 4e. **Cierre del día anterior** (decisión del 2026-12-14): la primera revisión de cada día que funcione mira el resultado final de ayer de cada campaña de formulario que siga activa. Se pausa y se crea un reemplazo (punto 7), aunque hoy no haya gastado nada, si ayer:
-   - pasó el tope de S/5 (costo por formulario mayor a S/5, o más de S/5 gastados sin formularios), o
+   - pasó el tope de S/5 (costo por formulario mayor a S/5), o
    - gastó S/20 o más con costo sobre el corte o sin formularios.
 
    Así se juzga lo que pasó cuando las tareas no corrieron (por ejemplo, el 2026-12-13, cuando se agotó el límite de uso semanal) y el gasto de la noche después de la última revisión. El cierre no sube ni baja presupuestos.
