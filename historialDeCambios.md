@@ -4,6 +4,12 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-15 16:40 — Diez campañas en Stpol general y SantaFe titulación
+
+**Modificado** (decisión de la persona usuaria: "en total debe haber 10 de cada una, general y titulación")
+- `reglas/aprobacion-y-gasto.md` (punto 9) y `paraElUsuario.md`: Stpol `general` y SantaFe `titulacion` mantienen diez campañas de formulario activas; los demás grupos siguen con tres. Hasta hoy: Stpol `general` cinco y SantaFe `titulacion` tres. Se crean las que faltan en Meta con la skill `crear-campana`.
+- SantaFe no tiene grupo `general`: la persona usuaria aclaró que se refería a `titulacion`.
+
 ## 2026-12-14 11:11 — Cinco campañas en Stpol general
 
 **Modificado** (decisión de la persona usuaria: "vamos a mantener 5 formularios en stpol general")
