@@ -105,7 +105,7 @@ En resumen, revisando cada 30 minutos:
   - si ningún flyer pasa la revisión, el documento dice `NO CREADO - ESPERA PIEZA`. Al subir un flyer válido al grupo, el reemplazo sale solo en menos de 30 minutos (durante 7 días).
 - Los flyers pueden mostrar nombres de personas y certificados de la marca con nombre. No pueden mostrar DNI ni otros documentos de identidad, números de documento, direcciones ni firmas. Los rostros necesitan autorización.
 - Sin topes de presupuesto: el control lo hace el costo por resultado.
-- Tres campañas por grupo (Stpol general: cinco), con flyers y textos distintos, compitiendo entre ellas.
+- Tres campañas por grupo (Stpol general y SantaFe titulación: quince), con flyers y textos distintos, compitiendo entre ellas.
 
 Funciona desde el 2026-12-07. La pausa automática de WhatsApp está suspendida.
 
