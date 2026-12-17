@@ -4,6 +4,16 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-17 12:55 — Prioridad del costo acumulado sobre los topes
+
+**Nuevo** (decisión de la persona usuaria: "se prioriza el costo por resultado", opción A)
+- `reglas/aprobacion-y-gasto.md` (tope, sin formularios y punto 4e), `.claude/skills/revisar-costos/SKILL.md` y `paraElUsuario.md`: antes de pausar por el tope de S/5 o por S/10 sin formularios, se mira el costo por formulario acumulado desde la creación de la campaña. Si es ≤ límite de su marca, no se pausa por el tope y se juzga normal al gastar S/20. El corte, la escalera y el cierre por sobre corte no cambian. Motivo: el 2026-12-17 se pausó `Stpol-Formulario-20261210-general-01` (120 resultados) por S/4.09 con 1 formulario en la mañana.
+
+## 2026-12-17 12:16 — Sin formularios vuelve a S/10
+
+**Modificado** (decisión de la persona usuaria: "mejor cambiale a 10 como estaba")
+- `reglas/aprobacion-y-gasto.md`, `.claude/skills/revisar-costos/SKILL.md` y `paraElUsuario.md`: la pausa de una campaña sin formularios vuelve a S/10 gastados en el día. Con esto, los dos topes quedan como estaban antes de las 09:57 (S/5 por formulario y S/10 sin formularios).
+
 ## 2026-12-17 10:53 — Tope por formulario vuelve a S/5
 
 **Modificado** (decisión de la persona usuaria: "3.5 mejor ponle a 5")

@@ -53,8 +53,9 @@ Se evalúa cada campaña de formulario activa (tipo formulario del paso 2, del s
 - Consultar `ads_get_ad_entities` en nivel `campaign`, con `date_preset: yesterday`, los mismos campos del paso 1, solo los `id` de las campañas de formulario activas hoy (`object_ids`).
 - Pausar la campaña y anotar `REEMPLAZO PENDIENTE` (con el motivo `cierre de ayer`) si ayer:
   - costo por formulario > S/5 (con al menos 1 formulario); o
-  - S/5 o más gastados con 0 formularios; o
+  - S/10 o más gastados con 0 formularios; o
   - S/20 o más gastados con costo > corte de su marca.
+- Las dos primeras condiciones están sujetas a la **prioridad del costo acumulado** (ver abajo): si la campaña la cumple, no se pausa por ellas.
 - Las que se pausan aquí ya no se evalúan con los datos de hoy. El cierre no cambia presupuestos.
 - Escribir en el documento `CIERRE DEL DÍA ANTERIOR: <fecha de ayer>` y, debajo, una línea por campaña pausada por el cierre (id, nombre, marca, gasto, formularios y costo de ayer), o "ninguna".
 
@@ -81,7 +82,8 @@ Se evalúa cada campaña de formulario activa (tipo formulario del paso 2, del s
 En resumen:
 - **Día nuevo y escalón 1 o 2:** en la primera revisión del día, el presupuesto pasa al 50 % o al 40 % de la base, sin bajar de S/20.
 - **Tope de S/5 (se mira primero, en todas las fases):** costo por formulario de hoy > S/5, con al menos 1 formulario → pausar la campaña y anotar `REEMPLAZO PENDIENTE`, aunque no haya gastado S/20 ni S/10 nuevos. 
-- **Sin formularios (también se mira primero, en todas las fases):** S/5 o más gastados hoy con 0 formularios → pausar la campaña y anotar `REEMPLAZO PENDIENTE`, aunque no haya gastado S/20 ni S/10 nuevos desde la revisión anterior.
+- **Sin formularios (también se mira primero, en todas las fases):** S/10 o más gastados hoy con 0 formularios → pausar la campaña y anotar `REEMPLAZO PENDIENTE`, aunque no haya gastado S/20 ni S/10 nuevos desde la revisión anterior.
+- **Prioridad del costo acumulado (antes de aplicar cualquiera de los dos topes anteriores, también en el cierre de ayer):** consultar `ads_get_ad_entities` en nivel `campaign`, con `date_preset: maximum`, `object_ids` = solo esa campaña y los campos `amount_spent` y `results`. Costo acumulado = gasto total / formularios totales. Si tiene al menos 1 formulario y ese costo es ≤ límite de su marca, **no pausar por el tope**: anotar en el documento `TOPE OMITIDO POR ACUMULADO | id | nombre | costo de hoy | costo acumulado | límite` y seguir con las reglas de abajo (se juzga al gastar S/20). Si no lo cumple, o la consulta falla, pausar como dice el tope.
 - **Gastó menos de S/20 hoy:** no se cambia nada.
 - **Sobre corte (costo > corte o 0 formularios, con S/20 gastados):** pausar la campaña y anotar `REEMPLAZO PENDIENTE`.
 - **Sin S/10 nuevos desde la revisión anterior:** no se cambia nada y no cuenta.
