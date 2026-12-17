@@ -4,6 +4,16 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-17 10:53 — Tope por formulario vuelve a S/5
+
+**Modificado** (decisión de la persona usuaria: "3.5 mejor ponle a 5")
+- `reglas/aprobacion-y-gasto.md`, `.claude/skills/revisar-costos/SKILL.md` y `paraElUsuario.md`: el tope de costo por formulario vuelve a S/5. Sigue en S/5 la pausa de una campaña sin formularios (cambio de las 09:57).
+
+## 2026-12-17 09:57 — Topes de formulario más bajos
+
+**Modificado** (decisión de la persona usuaria: "el tope de 5 soles bajale a 3.50 y el tope de 10 soles bajale a 5")
+- `reglas/aprobacion-y-gasto.md` (tope y sin formularios, punto 4e), `.claude/skills/revisar-costos/SKILL.md` (cierre de ayer y resumen) y `paraElUsuario.md`: el tope de costo por formulario pasa de S/5 a S/3.50, y la pausa de una campaña sin formularios pasa de S/10 a S/5 gastados en el día. No cambian el gasto nuevo de S/10 entre revisiones (4b) ni el piso de +S/10 (4d).
+
 ## 2026-12-14 11:11 — Cinco campañas en Stpol general
 
 **Modificado** (decisión de la persona usuaria: "vamos a mantener 5 formularios en stpol general")
