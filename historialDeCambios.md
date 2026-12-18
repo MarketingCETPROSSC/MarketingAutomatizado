@@ -4,6 +4,12 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-17 23:18 — Stpol convalidación ya tiene pieza
+
+**Modificado** (pedido de la persona usuaria: "quiero una campaña de convalidacion stpol creala")
+- `config/indice.md`: Stpol `convalidacion` ya no dice que su carpeta está vacía; tiene 1 pieza y su primera campaña del sistema es `Stpol-Formulario-20261217-convalidacion-01`.
+- `config/Stpol-config-convalidacion-formulario.md` ("Revisar antes de usar") y `marcas/stpol.md` (pendientes): el flyer actual imprime 976 344 774, el número de la marca, no el celular de Mayra. Pendiente cerrado.
+
 ## 2026-12-17 12:55 — Prioridad del costo acumulado sobre los topes
 
 **Nuevo** (decisión de la persona usuaria: "se prioriza el costo por resultado", opción A)

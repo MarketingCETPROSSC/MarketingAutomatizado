@@ -24,7 +24,7 @@ Referencial: va en el texto, pero no es motivo para bloquear, pausar ni cancelar
 | Duración y modalidad | No figura en el anuncio |
 
 ## Revisar antes de usar
-- El original y el flyer muestran 902 463 838 (celular de Mayra). El texto lleva el número de la marca para este grupo (976 344 774).
+- El anuncio original mostraba 902 463 838 (celular de Mayra). El flyer actual de la carpeta (`Convalida tu experiencia laboral.png`, subido el 2026-12-14) imprime 976 344 774, el número de la marca, igual que el texto (comprobado el 2026-12-17).
 - Se agregó al final "¡Completa el formulario…!", porque el botón abre el formulario (regla 9).
 
 ## Excepciones al estándar

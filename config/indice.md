@@ -23,7 +23,7 @@ Asesores: [marcas/stpol.md](../marcas/stpol.md)
 |---|---|---|---|---|---|
 | INACTIVA | general | asesor | [Stpol-config-general-asesor.md](Stpol-config-general-asesor.md) | `PAOLO-MILAGROS-STPOL-TODOS-02` | Todo el Perú, 18 a 65 años. S/0.53 por conversación |
 | ACTIVA | general | formulario | [Stpol-config-general-formulario.md](Stpol-config-general-formulario.md) | `YANI-FORMULARIO-STPOL-TODOS` | Todo el Perú, 18 a 65 años. Formulario SYSTEM STPOL VIRTUAL. Creada el 2026-12-10 |
-| ACTIVA | convalidacion | formulario | [Stpol-config-convalidacion-formulario.md](Stpol-config-convalidacion-formulario.md) | `YANI-FORMULARIO-STPOL-CONVALIDACIONES-EDUCACION` | Todo el Perú. S/6.18 por formulario (poco eficiente). Su carpeta de Drive está vacía: sin piezas no se crea campaña |
+| ACTIVA | convalidacion | formulario | [Stpol-config-convalidacion-formulario.md](Stpol-config-convalidacion-formulario.md) | `YANI-FORMULARIO-STPOL-CONVALIDACIONES-EDUCACION` | Todo el Perú. S/6.18 por formulario (poco eficiente). Formulario SYSTEM STPOL CONVALIDACION EDUCACION. Su carpeta de Drive tiene 1 pieza (2026-12-14). Primera campaña del sistema: `Stpol-Formulario-20261217-convalidacion-01` |
 | ACTIVA | presencial | formulario | [Stpol-config-presencial-formulario.md](Stpol-config-presencial-formulario.md) | `YANI-FORMULARIO-STPOL-PRESENCIAL-AYACUCHO` | Ayacucho. S/2.83 por formulario. Probada el 2026-12-07 |
 
 ## SantaFe
