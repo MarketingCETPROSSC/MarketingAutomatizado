@@ -86,5 +86,5 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 - [ ] Documento que recibe el alumno en los cursos
 - [ ] Autorización del nombre que se ve en un diploma de una pieza de convalidación
 - [ ] Nombre completo de Carlos
-- [x] El flyer de `convalidacion` del 2026-12-03 imprimía 902 463 838 (celular de Mayra, asesora de SantaFe). El flyer actual de la carpeta imprime 976 344 774, el número de la marca (comprobado el 2026-12-17)
+- [ ] El flyer de `convalidacion` del 2026-12-03 imprime 902 463 838 (celular de Mayra, asesora de SantaFe), no el número de la marca 976 344 774
 - [ ] Logo
