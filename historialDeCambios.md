@@ -4,6 +4,11 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-17 15:20 — Integración de la rama de quince campañas
+
+**Modificado** (pedido de la persona usuaria: integrar `claude/epic-albattani-vfifjg` en `main` antes de pasar las tareas programadas a la nube)
+- `reglas/aprobacion-y-gasto.md` (punto 9), `paraElUsuario.md` e historial: se integran las entradas del 2026-12-15 y 2026-12-16 (quince campañas en Stpol `general` y SantaFe `titulacion`). El punto 9 deja de decir "cinco" como valor vigente.
+
 ## 2026-12-17 12:55 — Prioridad del costo acumulado sobre los topes
 
 **Nuevo** (decisión de la persona usuaria: "se prioriza el costo por resultado", opción A)
@@ -23,6 +28,16 @@ Hora de Lima.
 
 **Modificado** (decisión de la persona usuaria: "el tope de 5 soles bajale a 3.50 y el tope de 10 soles bajale a 5")
 - `reglas/aprobacion-y-gasto.md` (tope y sin formularios, punto 4e), `.claude/skills/revisar-costos/SKILL.md` (cierre de ayer y resumen) y `paraElUsuario.md`: el tope de costo por formulario pasa de S/5 a S/3.50, y la pausa de una campaña sin formularios pasa de S/10 a S/5 gastados en el día. No cambian el gasto nuevo de S/10 entre revisiones (4b) ni el piso de +S/10 (4d).
+## 2026-12-16 17:10 — Quince campañas en Stpol general y SantaFe titulación
+
+**Modificado** (decisión de la persona usuaria: "agrega 5 formularios más a Stpol general y SantaFe titulación")
+- `reglas/aprobacion-y-gasto.md` (punto 9) y `paraElUsuario.md`: Stpol `general` y SantaFe `titulacion` mantienen quince campañas de formulario activas; los demás grupos siguen con tres. Hasta hoy: diez en cada una. Se crearon en Meta las cinco que faltaban en cada grupo con la skill `crear-campana`.
+
+## 2026-12-15 16:40 — Diez campañas en Stpol general y SantaFe titulación
+
+**Modificado** (decisión de la persona usuaria: "en total debe haber 10 de cada una, general y titulación")
+- `reglas/aprobacion-y-gasto.md` (punto 9) y `paraElUsuario.md`: Stpol `general` y SantaFe `titulacion` mantienen diez campañas de formulario activas; los demás grupos siguen con tres. Hasta hoy: Stpol `general` cinco y SantaFe `titulacion` tres. Se crean las que faltan en Meta con la skill `crear-campana`.
+- SantaFe no tiene grupo `general`: la persona usuaria aclaró que se refería a `titulacion`.
 
 ## 2026-12-14 11:11 — Cinco campañas en Stpol general
 
