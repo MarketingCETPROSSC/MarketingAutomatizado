@@ -103,7 +103,7 @@ En resumen, revisando cada 30 minutos:
   - elige primero los flyers nuevos y los menos usados del grupo (lo cuenta en Meta, por el ID del flyer en el nombre del anuncio);
   - si no hay otros, repite los mismos con un texto nuevo, y el documento dice `FLAYER REPETIDO`;
   - si ningún flyer pasa la revisión, el documento dice `NO CREADO - ESPERA PIEZA`. Al subir un flyer válido al grupo, el reemplazo sale solo en menos de 30 minutos (durante 7 días).
-- Los flyers pueden mostrar nombres de personas y certificados de la marca con nombre. No pueden mostrar DNI ni otros documentos de identidad, números de documento, direcciones ni firmas. Los rostros necesitan autorización.
+- Los flyers pueden mostrar nombres de personas y certificados de la marca con nombre. No pueden mostrar DNI ni otros documentos de identidad, números de documento, direcciones ni firmas. La persona usuaria confirmó que las personas que aparecen en las piezas actuales cuentan con autorización documentada y privada; para piezas nuevas se debe comprobar la autorización.
 - Sin topes de presupuesto: el control lo hace el costo por resultado.
 - Tres campañas por grupo (Stpol general: cinco), con flyers y textos distintos, compitiendo entre ellas.
 
