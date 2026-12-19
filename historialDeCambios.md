@@ -1,5 +1,12 @@
 # Historial de cambios (temporal)
 
+## 2026-12-19 — Autorización de rostros en piezas actuales
+
+### Modificado
+- `reglas/revision-antes-de-publicar.md`: la persona usuaria confirmó que las personas que aparecen en las piezas actuales de las marcas cuentan con autorización documentada y privada. No se incorporan documentos ni datos privados al repositorio. Las piezas nuevas requieren comprobación.
+- `paraElUsuario.md`: se actualizó la explicación de esta confirmación.
+
+
 Registra los cambios hechos **durante la construcción** de la estructura. No registra el uso (campañas, reportes ni activaciones). Las skills no lo leen ni lo escriben. Se eliminará al terminar la construcción.
 
 Hora de Lima.
