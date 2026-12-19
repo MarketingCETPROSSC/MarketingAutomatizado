@@ -27,7 +27,7 @@ Las configuraciones se extraen de una campaña de Meta elegida como referencia, 
 | Control de campañas | Hoja `1BCirTZ727e4gEW5lyl9baJS5QgtEGeK3n1vwMBKP7rI` |
 | Reportes | Hojas de reporte en Drive |
 | Registro de las tareas programadas | Drive, MARKETING DIGITAL / `Registro de tareas` (`1Cm74CK1aZlv07zDut376zH8iF9CJn3Ri`), con una subcarpeta por tema (tabla siguiente). Cada tarea deja ahí un documento nuevo en cada ejecución |
-| Cuenta publicitaria | Meta Ads vía el conector oficial de Meta (`Meta Ads`, `https://mcp.facebook.com/ads`), cuenta `593147022047303`, moneda PEN. Es la única cuenta con la que se trabaja: el conector ve otras, pero no se leen ni se tocan hasta que la persona usuaria lo pida (decisión del 2026-12-07). Última conexión: **2026-12-07** (actualizar al reconectar) |
+| Cuenta publicitaria | Meta Ads vía el conector oficial de Meta (`Meta Ads`, `https://mcp.facebook.com/ads`), cuenta `593147022047303`, moneda PEN. Es la única cuenta con la que se trabaja: el conector ve otras, pero no se leen ni se tocan hasta que la persona usuaria lo pida (decisión del 2026-12-07). Última conexión: **2026-12-19** (actualizar al reconectar) |
 
 Subcarpetas de `Registro de tareas`:
 

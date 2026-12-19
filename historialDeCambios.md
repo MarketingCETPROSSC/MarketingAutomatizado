@@ -4,6 +4,11 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-19 10:36 — Reconexión del conector Meta Ads
+
+**Modificado**
+- `CLAUDE.md` ("Dónde está cada cosa", fila "Cuenta publicitaria"): la fecha de última conexión pasa de 2026-12-07 a 2026-12-19. La persona usuaria volvió a conectar el conector `Meta Ads` con el Facebook que administra la cuenta `593147022047303` y conectó en Google Drive la cuenta `mktstpol@gmail.com`. Comprobado: la cuenta aparece `ACTIVE`, `is_ads_mcp_enabled` y consultable, en PEN; Drive tiene permiso de escritura en `Registro de tareas` y sus subcarpetas y acceso a la hoja de control. La skill `verificar-conexion` cuenta los días desde esta fecha, así que el aviso `RECONECTAR PRONTO` vuelve a correr desde el 2026-12-19.
+
 ## 2026-12-17 12:55 — Prioridad del costo acumulado sobre los topes
 
 **Nuevo** (decisión de la persona usuaria: "se prioriza el costo por resultado", opción A)
