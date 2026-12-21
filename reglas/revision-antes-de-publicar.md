@@ -10,7 +10,7 @@ Si algo falla, no crear ese anuncio y anotar el motivo.
 6. Datos de personas:
    - **Se permiten** los nombres de personas y los certificados, diplomas o constancias que emite la propia marca a sus alumnos, aunque muestren su nombre (decisión del 2026-12-12: la persona que aparece ya lo confirmó).
    - **No se permiten** documentos de identidad (DNI, pasaporte, carné de extranjería) ni datos personales como números de documento, direcciones o firmas legibles.
-   - Los rostros siguen necesitando autorización confirmada.
+   - La persona usuaria confirmó el 2026-12-19 que cuenta con autorización documentada y privada para usar los rostros de todas las personas que aparecen en las piezas actuales de las marcas. Las tareas pueden usar esa confirmación sin solicitarla de nuevo ni divulgar documentos o datos privados. Para piezas nuevas, comprobar la autorización antes de usar rostros.
 7. Descartar duplicados (mismo tamaño en bytes o mismo contenido).
 8. Una pieza puede repetirse en otras campañas, asesores y días. Solo dentro de una misma campaña no se usa dos veces.
 9. El texto pide la misma acción que el botón: en WhatsApp, escribir; en formulario, completar el formulario. Si no coinciden, se ajusta el texto.
