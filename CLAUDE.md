@@ -45,7 +45,7 @@ Subcarpetas de `Registro de tareas / Facebook`, para Meta (movidas ahí el 2026-
 | `Comparación con el sector` | `1ZZkKvCJS3x1a_lZesy50PvFprMcEjQF3` | Semanal | `investigar` |
 | `Recomendaciones de Meta` | `19pxvLsQLLyKSJdJdGQV9Zo5qhiuN4SQV` | Semanal | `investigar` |
 
-Subcarpetas de `Registro de tareas / TikTok` (creadas el 2026-12-21; las tareas aún no están creadas):
+Subcarpetas de `Registro de tareas / TikTok` (creadas el 2026-12-21; las tareas corren en la nube desde ese día):
 
 | Subcarpeta | ID | Tarea | Skill |
 |---|---|---|---|

@@ -11,6 +11,14 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-21 12:47 — TikTok: tareas en la nube
+
+**Nuevo**
+- Cinco tareas de TikTok en la nube (fuera del repositorio), con los conectores TikTok for Business y Google Drive: `tiktok-revisar-costos-05` y `-35` y `tiktok-reemplazar-campana-15` y `-45` con Sonnet, y `tiktok-verificar-conexion-diaria` (8:05 de Lima) con Haiku.
+
+**Modificado**
+- `CLAUDE.md`, `paraElUsuario.md` y skill `cambios-proyecto`: las tareas de TikTok ya existen. Las de Meta siguen en la nube pero apagadas: la persona usuaria pidió no crearlas ni reactivarlas todavía. Esto corrige la entrada de las 12:41, que daba por decidido pasar Meta a la nube.
+
 ## 2026-12-21 12:41 — TikTok: lo aprendido en la primera campaña; tareas a la nube
 
 **Modificado**
