@@ -4,6 +4,13 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-21 12:41 — TikTok: lo aprendido en la primera campaña; tareas a la nube
+
+**Modificado**
+- `config/estandar-tiktok-formulario.md`: TikTok aceptó `LEAD_GENERATION`, S/20 diarios y un carrusel de 4 flyers. El `material_name` es uno por carrusel (`AD01 <ID> | AD02 <ID> …`), no por imagen. Música solo de la biblioteca comercial de TikTok (`sources: SYSTEM`), con licencia para anuncios en TikTok. Con un solo flyer no hay música recomendada: se busca por palabra.
+- Skills `tiktok-crear-campana` y `tiktok-reemplazar-campana`: el mismo ajuste del `material_name`, más la música y la `ad_configuration` completa.
+- Skill `cambios-proyecto`: decisión de la persona usuaria: Meta y TikTok corren en la nube leyendo `main`, con Sonnet en revisión y reemplazo y Haiku en la verificación de conexión. Al crear las de la nube se apagan las tareas locales de Meta.
+
 ## 2026-12-21 12:31 — TikTok: decisiones del estándar y primer formulario
 
 **Modificado** (decisiones de la persona usuaria)

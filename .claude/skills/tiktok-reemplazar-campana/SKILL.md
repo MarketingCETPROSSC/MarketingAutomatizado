@@ -26,7 +26,7 @@ Igual que el paso 1 de `reemplazar-campana`, pero en la subcarpeta `TikTok / Rev
 
 ## 3. Elegir piezas y texto
 - Seguir `tiktok-crear-campana` pasos 1 a 5: estándar sin pendientes, configuración `ACTIVA` con sección TikTok, formulario de TikTok `ACTIVO`, carpeta y revisión de piezas. Si falta algo, no crear e informarlo.
-- **Piezas usadas por la pausada:** leer su anuncio (`smart_plus_ad_get`, `filtering.campaign_ids`) y sacar los IDs de Drive de los `material_name` de sus imágenes. En campañas del equipo sin IDs de Drive, se toma como que no usó ninguna pieza de la carpeta.
+- **Piezas usadas por la pausada:** leer su anuncio (`smart_plus_ad_get`, `filtering.campaign_ids`) y sacar los IDs de Drive del `material_name` de su carrusel. En campañas del equipo sin IDs de Drive, se toma como que no usó ninguna pieza de la carpeta.
 - **Uso de cada pieza:** como dice `tiktok-crear-campana` ("Cómo se cuenta el uso de una pieza"), solo en TikTok.
 - **Piezas:** hasta 4 y mínimo las que pida el estándar; primero las que no usó la pausada, de menos a más usadas y, si empatan, de la más reciente a la más antigua. Si no hay ninguna distinta, las mismas (**flyer repetido**).
 - **Textos:**

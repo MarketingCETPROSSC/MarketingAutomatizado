@@ -16,11 +16,11 @@ Lo creado queda en `DISABLE` (no gasta) hasta el último paso.
 5. **Textos:** los de "Textos TikTok" de la configuración (hasta 5). Comprobar que cada uno tenga de 1 a 100 caracteres, sin emojis, sin número ni enlace. Mostrar los puntos de "Revisar antes de usar (TikTok)" y no seguir sin una decisión sobre cada uno.
 6. **Resumen y aprobación:** campañas por marca y grupo, formulario, piezas, textos, segmentación y presupuesto diario por campaña y total. Esperar aprobación, salvo que el pedido ya apruebe ese lote.
 7. **Subir las imágenes:** por cada pieza, `file_image_ad_upload` vía `tool_execute` con `upload_type: UPLOAD_BY_URL`, `image_url: https://lh3.googleusercontent.com/d/<ID de Drive>` y `file_name: <campaña> - ADnn - <ID de Drive>` (debe ser único en la cuenta). El archivo debe estar compartido como "cualquier persona con el enlace". Guardar cada `image_id`. Si una falla, no usarla y decirlo.
-8. **Música del carrusel:** `file_music_get` vía `tool_execute` con `music_scene: CAROUSEL_ADS`, `search_type: SEARCH_BY_RECOMMEND` y las imágenes subidas; usar la primera. Si no recomienda ninguna, no crear e informarlo.
+8. **Música del carrusel:** `file_music_get` vía `tool_execute` con `music_scene: CAROUSEL_ADS`, `search_type: SEARCH_BY_RECOMMEND` y `filtering.image_urls` con las `image_url` que devolvió la subida; usar la primera con `sources: ["SYSTEM"]` (biblioteca comercial de TikTok). Con una sola imagen, ver la fila "Formato" del estándar. Si no hay ninguna, no crear e informarlo.
 9. **Crear**, en este orden, cada paso con `operation_status: DISABLE`:
    - Campaña con `smart_plus_campaign_create` (estándar, sección Campaña).
    - Grupo de anuncios con `smart_plus_adgroup_create`: estándar, segmentación de la configuración si la trae, `schedule_start_time` = ahora en UTC (`AAAA-MM-DD HH:MM:SS`).
-   - Anuncio con `smart_plus_ad_create`: `identity_type`/`identity_id` del estándar, `ad_text_list` con los textos, `ad_configuration.call_to_action_id` del estándar, `page_list: [{page_id}]` con el formulario y un `creative_list` con un carrusel (`ad_format: CAROUSEL_ADS`, `image_info` con los `image_id` y `music_info.music_id`). Cada imagen lleva `material_name: ADnn - <ID de Drive>`, para contar después el uso de cada pieza.
+   - Anuncio con `smart_plus_ad_create`: `ad_text_list` con los textos; `page_list: [{page_id}]` con el formulario; `ad_configuration` con `call_to_action_id`, `creative_auto_add_toggle` y `creative_auto_enhancement_strategy_list` del estándar; y un `creative_list` con un carrusel (`ad_format: CAROUSEL_ADS`, `identity_type`/`identity_id` del estándar, `image_info` con los `image_id` en el orden AD01…AD04, `music_info.music_id` y `material_name: AD01 <ID de Drive> | AD02 <ID de Drive> …`).
    - Después de cada paso, revisar la respuesta. Si TikTok rechaza un valor, corregir solo ese valor y anotarlo para el estándar; si no se puede, parar.
 10. No duplicar campañas existentes ni cambiar campañas existentes.
 11. Si un paso falla o no se sabe si se creó, no repetirlo a ciegas: consultar primero (`smart_plus_campaign_get` con `filtering.campaign_name`).
@@ -33,11 +33,12 @@ Lo creado queda en `DISABLE` (no gasta) hasta el último paso.
 | Campaña | `Marca-TikTok-AAAAMMDD-grupo-NN` | `Stpol-TikTok-20261222-general-01` |
 | Grupo de anuncios | `<campaña> - <grupo>` | `Stpol-TikTok-20261222-general-01 - general` |
 | Anuncio | `<campaña> - AD` | `Stpol-TikTok-20261222-general-01 - AD` |
-| Imagen (`material_name`) | `ADnn - <ID del archivo en Drive>`, de `AD01` a `AD04` | `AD01 - 1ZFb1wiDDFKdAByGQB0YS2VcbBcpJg7cg` |
+| Carrusel (`material_name`) | `AD01 <ID de Drive> \| AD02 <ID de Drive> …` | `AD01 1t0m6BrnyHUJXeGV8xrR1dV8kwsp-pFrt \| AD02 13cqE1jcq1SX3lo55dgo6VZ50eR68Ff-X` |
+| Imagen subida (`file_name`) | `<campaña> - ADnn - <ID de Drive>` | `Stpol-TikTok-20261221-general-01 - AD01 - 1t0m6BrnyHUJXeGV8xrR1dV8kwsp-pFrt` |
 
 Fecha de Lima. `NN` es consecutivo por marca, grupo y día en TikTok. Antes de asignarlo, buscar el inicio del nombre (`Marca-TikTok-AAAAMMDD-grupo`) con `smart_plus_campaign_get`, `filtering.campaign_name`, sin filtrar por estado.
 
 El nombre lleva la marca, así la revisión de costos la reconoce.
 
 ## Cómo se cuenta el uso de una pieza
-Leer los anuncios de la cuenta con `smart_plus_ad_get` (todos los estados, todas las páginas) y contar en cuántos aparece el ID de Drive en el `material_name` de sus imágenes (`creative_list`). Si TikTok no devuelve el `material_name`, buscar el ID en el nombre de las imágenes subidas (`file_name`) con `file_image_ad_search`.
+Leer los anuncios de la cuenta con `smart_plus_ad_get` (todos los estados, todas las páginas) y contar en cuántos aparece el ID de Drive en el `material_name` de su carrusel (`creative_list`). Si TikTok no devuelve el `material_name`, contar las imágenes subidas cuyo `file_name` contiene el ID (`file_image_ad_search`).
