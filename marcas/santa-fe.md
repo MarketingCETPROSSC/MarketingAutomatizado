@@ -48,6 +48,15 @@ Segunda forma de contacto, para configuraciones de formulario. Cada grupo con ca
 
 IDs y grupos entregados por la persona usuaria el 2026-12-07 (nombre y número tal como aparecen en Meta Business Suite, Formularios instantáneos). `titulacion` y `certificacion` tienen configuración de formulario `ACTIVA` desde el 2026-12-10. El ID `956981943758563`, que estaba antes para `convalidacion`, fue rechazado por Meta y se quitó. El formulario de `convalidacion` (`1839212350697045`) lo entregó la persona usuaria el 2026-12-14. Para cambiar el formulario de un grupo: agregar una fila con el nuevo como `ACTIVO` y quitar ese grupo de la fila anterior. Solo un formulario `ACTIVO` por grupo.
 
+### Formularios de TikTok
+Formularios instantáneos de la cuenta de TikTok (`CLAUDE.md`). Son distintos de los de Meta. Mismas reglas: solo `ACTIVO` se usa, uno por grupo. El ID es el `page_id` de TikTok.
+
+| Formulario | ID | Grupos | Estado |
+|---|---|---|---|
+| POR COMPLETAR | | titulacion, certificacion, convalidacion | POR COMPLETAR |
+
+Los entregará la persona usuaria (2026-12-21).
+
 ## 5. Cursos
 Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.
 

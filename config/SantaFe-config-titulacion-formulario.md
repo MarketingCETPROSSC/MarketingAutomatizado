@@ -79,3 +79,39 @@ WhatsApp: 941 493 113
 
 📝 ¡Completa el formulario y aprovecha esta gran oportunidad!
 ```
+
+## TikTok
+Usa [estandar-tiktok-formulario.md](estandar-tiktok-formulario.md), con la misma oferta de arriba.
+
+### Revisar antes de usar (TikTok)
+- Textos escritos por Claude el 2026-12-21 a partir de esta configuración: confirmarlos en la primera campaña de TikTok.
+- La segmentación de Meta no se puede copiar igual: TikTok no tiene radio alrededor de una ciudad ni edad mínima de 22. Se usa el departamento completo en lugar de Ayacucho (80 km) y Chiclayo (78 km, departamento de Lambayeque), y "18 o más" en lugar de 22 a 65 ("25 o más" dejaría fuera a las personas de 22 a 24).
+
+### Excepciones al estándar TikTok
+Segmentación: los mismos departamentos que en Meta.
+
+```json
+{
+  "targeting_optimization_mode": "AUTOMATIC",
+  "targeting_spec": {
+    "location_ids": [
+      "3947018", "3695753",
+      "3699674", "3947421", "3947319", "3699087", "3946080", "3941583",
+      "3939467", "3696417", "3938526", "3937485", "3695781", "3936451",
+      "3934607", "3932834", "3931275", "3691146"
+    ],
+    "spc_audience_age": "OVER_EIGHTEEN"
+  }
+}
+```
+
+Ayacucho y Lambayeque (por Chiclayo); Áncash, Apurímac, Arequipa, Cajamarca, Callao, Cusco, Huancavelica, Huánuco, Ica, Junín, La Libertad, Lima, Moquegua, Pasco, Puno y Tumbes. IDs consultados en TikTok el 2026-12-21.
+
+### Textos TikTok
+Uno por línea, hasta 100 caracteres, sin emojis.
+
+```
+Titúlate en 12 meses en el CETPRO Los Ángeles de Santa Fe. Matrícula S/35. Completa el formulario.
+Titulación en 12 meses, pensión de S/65, virtual y presencial. Santa Fe. Completa el formulario.
+Obtén tu título institucional en 12 meses, cumpliendo los requisitos. Completa el formulario.
+```

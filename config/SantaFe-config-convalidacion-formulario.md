@@ -56,3 +56,21 @@ WhatsApp: 976 344 774
 
 📝 ¡Completa el formulario y aprovecha esta gran oportunidad!
 ```
+
+## TikTok
+Usa [estandar-tiktok-formulario.md](estandar-tiktok-formulario.md), con la misma oferta de arriba.
+
+### Revisar antes de usar (TikTok)
+- Textos escritos por Claude el 2026-12-21 a partir de esta configuración: confirmarlos en la primera campaña de TikTok.
+
+### Excepciones al estándar TikTok
+Ninguna.
+
+### Textos TikTok
+Uno por línea, hasta 100 caracteres, sin emojis.
+
+```
+Titúlate por experiencia laboral en solo 4 meses con Santa Fe. Completa el formulario.
+Convalida tu experiencia y obtén tu título, cumpliendo los requisitos. Completa el formulario.
+Título institucional en 4 meses, sujeto a requisitos. CETPRO Santa Fe. Completa el formulario.
+```

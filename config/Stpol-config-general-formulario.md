@@ -68,3 +68,22 @@ WhatsApp: 987 289 910
 
 📝 ¡Completa el formulario y aprovecha esta gran oportunidad!
 ```
+
+## TikTok
+Usa [estandar-tiktok-formulario.md](estandar-tiktok-formulario.md), con la misma oferta de arriba.
+
+### Revisar antes de usar (TikTok)
+- Textos escritos por Claude el 2026-12-21 a partir de esta configuración: confirmarlos en la primera campaña de TikTok.
+- La campaña de TikTok que ya funcionaba (`STPOL GENERAL - 01`, `1884862870516785`) llevaba "¡Estudia en STPOL Virtual! Pensión S/45. Solicita información y conoce nuestras promociones." y, al 2026-12-21, tenía 94 formularios a S/1.42.
+
+### Excepciones al estándar TikTok
+Ninguna.
+
+### Textos TikTok
+Uno por línea, hasta 100 caracteres, sin emojis.
+
+```
+Estudia en STPOL con matrícula de S/30 y pensión de solo S/45 al mes. Completa el formulario.
+Cursos de alta demanda laboral, virtual y presencial, en STPOL. Completa el formulario.
+Aprende desde cero con docentes calificados y horarios flexibles en STPOL. Completa el formulario.
+```

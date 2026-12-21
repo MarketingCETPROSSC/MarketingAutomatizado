@@ -56,3 +56,21 @@ WhatsApp: 976 344 774
 
 📝 ¡Completa el formulario y aprovecha esta gran oportunidad!
 ```
+
+## TikTok
+Usa [estandar-tiktok-formulario.md](estandar-tiktok-formulario.md), con la misma oferta de arriba.
+
+### Revisar antes de usar (TikTok)
+- Textos escritos por Claude el 2026-12-21 a partir de esta configuración: confirmarlos en la primera campaña de TikTok.
+
+### Excepciones al estándar TikTok
+Ninguna.
+
+### Textos TikTok
+Uno por línea, hasta 100 caracteres, sin emojis.
+
+```
+Convalida tu experiencia laboral: certificado visado por la UGEL Huamanga. Completa el formulario.
+Certificado para ascensos laborales, visado por la UGEL Huamanga. STPOL. Completa el formulario.
+¿Trabajas con niños y estudiantes? Obtén tu certificado con STPOL. Completa el formulario.
+```

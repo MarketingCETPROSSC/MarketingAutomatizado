@@ -18,5 +18,6 @@ Lo que se repite no se copia: está en `config/estandar-asesor.md` o `config/est
 2. **Oferta:** qué se promociona, precio, beneficio que obtiene, modalidad o duración. Es referencial. Luego **Revisar antes de usar**, con los errores o dudas encontrados.
 3. **Excepciones al estándar:** solo los valores de la campaña de referencia que no coinciden con el estándar (objetivo, presupuesto, optimización, puja, segmentación…). Si cambia la segmentación, se escribe completa. Si no hay diferencias: "Ninguna".
 4. **Título y Texto:** en asesor, con `https://wa.me/{CELULAR}`; en formulario, con el número de la marca y la frase final para completar el formulario.
+5. **TikTok** (solo en configuraciones de formulario): usa `config/estandar-tiktok-formulario.md` con la misma oferta. Lleva **Revisar antes de usar (TikTok)**, **Excepciones al estándar TikTok** (por ejemplo, departamentos con sus IDs de TikTok) y **Textos TikTok**: hasta 5, uno por línea, de hasta 100 caracteres, sin emojis, sin número ni enlace, y terminando con la invitación a completar el formulario.
 
 Lo que falte se marca `POR COMPLETAR`. Una configuración con `POR COMPLETAR` no se usa.

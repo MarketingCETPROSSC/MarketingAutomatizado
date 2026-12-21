@@ -70,3 +70,28 @@ WhatsApp: 987 289 910
 
 📝 ¡Completa el formulario y aprovecha esta gran oportunidad!
 ```
+
+## TikTok
+Usa [estandar-tiktok-formulario.md](estandar-tiktok-formulario.md), con la misma oferta de arriba.
+
+### Revisar antes de usar (TikTok)
+- Textos escritos por Claude el 2026-12-21 a partir de esta configuración: confirmarlos en la primera campaña de TikTok.
+
+### Excepciones al estándar TikTok
+Segmentación: solo el departamento de Ayacucho, como en Meta (las clases son presenciales en la sede).
+
+```json
+{
+  "targeting_optimization_mode": "AUTOMATIC",
+  "targeting_spec": {"location_ids": ["3947018"], "spc_audience_age": "OVER_EIGHTEEN"}
+}
+```
+
+### Textos TikTok
+Uno por línea, hasta 100 caracteres, sin emojis.
+
+```
+Ayacucho: estudia en STPOL con un pago único de S/80 por todo el curso. Completa el formulario.
+Cursos 100% presenciales de 4 meses en la sede Ayacucho de STPOL. Completa el formulario.
+Aprende desde cero en Ayacucho, con horarios flexibles. STPOL. Completa el formulario.
+```

@@ -45,6 +45,15 @@ Segunda forma de contacto, para configuraciones de formulario. Cada grupo con ca
 
 SYSTEM STPOL VIRTUAL también se conoce como "STPOL TODOS" o "general" (lo usa `YANI-FORMULARIO-STPOL-TODOS`); sirve para `general` desde el 2026-12-10. El grupo `virtual` aún no tiene subcarpeta en Drive ni configuración: hasta crearlas no se hacen campañas de ese grupo. IDs entregados por la persona usuaria el 2026-12-07 (nombre y número tal como aparecen en Meta Business Suite, Formularios instantáneos). El de presencial se probó con el conector de Meta el 2026-12-07 y fue aceptado. El ID `956981943758563`, que estaba antes, fue rechazado por Meta ("must be a valid Lead Gen Data id") y se quitó. Para cambiar el formulario de un grupo: agregar una fila con el nuevo como `ACTIVO` y quitar ese grupo de la fila anterior. Solo un formulario `ACTIVO` por grupo.
 
+### Formularios de TikTok
+Formularios instantáneos de la cuenta de TikTok (`CLAUDE.md`). Son distintos de los de Meta. Mismas reglas: solo `ACTIVO` se usa, uno por grupo. El ID es el `page_id` de TikTok.
+
+| Formulario | ID | Grupos | Estado |
+|---|---|---|---|
+| SYSTEM-STPOL_VIRTUAL_GENERAL_TIKTOK_001 | `7720425254132351252` | general | ACTIVO |
+
+Confirmado por la persona usuaria el 2026-12-21; es también el de la campaña de TikTok que ya funcionaba (`STPOL GENERAL - 01`). Faltan los de `convalidacion` y `presencial`.
+
 ## 5. Cursos
 Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.
 

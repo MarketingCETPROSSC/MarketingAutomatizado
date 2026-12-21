@@ -1,6 +1,6 @@
 # Aprobación y gasto
 
-Todo se hace solo en la cuenta publicitaria indicada en `CLAUDE.md` ("Dónde está cada cosa"). Ninguna acción de esta página aplica a otras cuentas.
+Todo se hace solo en las cuentas publicitarias indicadas en `CLAUDE.md` ("Dónde está cada cosa"): la de Meta y, para TikTok, la de TikTok (sección **TikTok**, al final). Ninguna acción de esta página aplica a otras cuentas.
 
 ## Sin pedir permiso
 - Leer Drive y los datos de Meta.
@@ -9,7 +9,7 @@ Todo se hace solo en la cuenta publicitaria indicada en `CLAUDE.md` ("Dónde est
 - En campañas de formulario, subir, bajar y pausar según el **Presupuesto automático (formularios)** (más abajo), y crear y publicar su campaña de reemplazo (tarea de reemplazo, punto 7). Si Meta deja un cambio de presupuesto como borrador, la revisión publica solo ese cambio y comprueba que quedó (decisión del 2026-12-11); eso no activa ni reactiva nada.
 - En cada ejecución de una tarea programada, crear un documento nuevo con el resultado en su subcarpeta de `Registro de tareas` (IDs en `CLAUDE.md`). Solo crear: no editar, mover, compartir ni borrar archivos.
 - El reporte de áreas (skill `reporte-areas`) crea sus documentos en `Reporte-Area` y en sus subcarpetas `Deysi` y `Anibal`, y solo lee `Descargas De Meta ads`.
-- Las investigaciones semanales (skill `investigar`), la verificación diaria de conexión (skill `verificar-conexion`) y el reporte de áreas (skill `reporte-areas`) solo leen: nunca pausan, activan ni cambian nada, aunque recomienden hacerlo.
+- Las investigaciones semanales (skill `investigar`), la verificación diaria de conexión (skills `verificar-conexion` y `tiktok-verificar-conexion`) y el reporte de áreas (skill `reporte-areas`) solo leen: nunca pausan, activan ni cambian nada, aunque recomienden hacerlo.
 
 ## Solo con una instrucción que lo pida
 - Crear campañas, conjuntos y anuncios y **activarlos** (decisión del 2026-12-05). El pedido de crear ya aprueba la activación: se preparan como borrador y, cuando todo quedó sin errores, se publican activos en el mismo pedido. Si algo falla, todo queda en pausa y se informa. Solo en una conversación con la persona usuaria. Las tareas programadas nunca crean ni activan, salvo la tarea de reemplazo del presupuesto automático de formularios (punto 7), que solo crea el reemplazo de una campaña de formulario pausada.
@@ -106,6 +106,23 @@ Cómo funciona, revisando cada 30 minutos con los datos de hoy (hora de Lima):
 11. **Nivel:** el presupuesto se cambia en la campaña (estándar de formulario). Si estuviera en los conjuntos, se aplica a cada conjunto activo en proporción a su presupuesto. La pausa es de la campaña completa.
 
 Las configuraciones de formulario se sacan de las configuraciones de WhatsApp de los asesores (decisión del 2026-12-07).
+
+## TikTok
+Desde el 2026-12-21 (decisión de la persona usuaria) se trabaja también en la cuenta de TikTok de `CLAUDE.md`, solo con campañas de formulario, para todas las marcas y desde la misma cuenta de TikTok. Todo lo de esta página vale igual para TikTok: las aprobaciones, las ofertas y el **Presupuesto automático (formularios)** completo, con los mismos umbrales, montos, topes, fases, escalera, piso, cierre del día anterior y reemplazo.
+
+Cada plataforma va por separado:
+- Tareas propias: skills `tiktok-revisar-costos` (revisión) y `tiktok-reemplazar-campana` (reemplazo), y sus documentos en `Registro de tareas / TikTok` (IDs en `CLAUDE.md`). Las tareas de Meta no tocan TikTok, ni al revés.
+- Una campaña se juzga solo con sus datos en su plataforma: el gasto y los formularios de TikTok no se suman a los de Meta.
+- El número de campañas por grupo (punto 9) se cuenta por plataforma.
+
+Lo que cambia por cómo funciona TikTok:
+- **Campaña de formulario:** objetivo `LEAD_GENERATION`. Formularios = métrica `conversion` del reporte de TikTok.
+- **Marca:** sale del nombre de la campaña; si no se reconoce, del nombre de su grupo de anuncios (las campañas del equipo en TikTok pueden llevar la marca solo ahí). Si tampoco, no se toca y se informa.
+- **Nivel del presupuesto (punto 11):** en el grupo de anuncios (estándar de TikTok). Si una campaña del equipo tiene el presupuesto en la campaña, se cambia ahí. La pausa es de la campaña completa (estado `DISABLE`).
+- **Mínimo de TikTok (punto 4c):** si un presupuesto calculado queda por debajo del mínimo diario que acepta TikTok, se usa ese mínimo y se informa.
+- **Presupuesto diario dinámico:** TikTok puede gastar hasta un 25 % más que el presupuesto en un día. No cambia las reglas: se juzga con lo gastado de verdad.
+- **Horario de las tareas:** revisión a los :05 y :35 de cada hora; reemplazo a los :15 y :45. Desfasadas de las de Meta (:00/:30 y :10/:40) para no correr a la vez.
+- **Datos de interesados:** las tareas nunca leen ni descargan los formularios recibidos (`lead_get` ni similares): solo cuentan cuántos hay.
 
 ## Ofertas
 Las ofertas (precios, promociones, duraciones como "12 meses" o "4 meses") son referenciales: van en el texto del anuncio, pero no son un plazo ni un motivo para bloquear un grupo, ni para pausar, cancelar o activar campañas.

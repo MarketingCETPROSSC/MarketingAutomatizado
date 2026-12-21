@@ -33,7 +33,7 @@ Cada cosa tiene un único lugar donde se define. Los demás archivos la usan o l
 | Ficha | `marcas/*.md` | Identidad, autorizaciones, números, asesores, formularios, cursos, carpeta, pendientes |
 | Moldes | `plantillas/` | Estructura de fichas, configuraciones y textos |
 | Procesos | `.claude/skills/` | Pasos para crear campañas, revisar costos y hacer reportes |
-| Tareas programadas | Rutinas en la nube (fuera del repositorio) | Ejecutan con lo que está en GitHub `revisar-costos` (dos tareas, a los :00 y :30), `reemplazar-campana` (dos tareas, a los :10 y :40), `verificar-conexion` (diaria) e `investigar` (5 temas, los lunes); usan los conectores Meta Ads y Google Drive. Cada una escribe en su subcarpeta de `Registro de tareas` (`CLAUDE.md`) |
+| Tareas programadas | Rutinas en la nube (fuera del repositorio) | Ejecutan con lo que está en GitHub `revisar-costos` (dos tareas, a los :00 y :30), `reemplazar-campana` (dos tareas, a los :10 y :40), `verificar-conexion` (diaria) e `investigar` (5 temas, los lunes); usan los conectores Meta Ads y Google Drive. Cada una escribe en su subcarpeta de `Registro de tareas / Facebook` (`CLAUDE.md`). TikTok tendrá sus propias tareas (`tiktok-revisar-costos`, `tiktok-reemplazar-campana`, `tiktok-verificar-conexion`), con el conector TikTok for Business, en `Registro de tareas / TikTok` |
 | Guía | `paraElUsuario.md` | Explicación para personas; no define reglas |
 | Registro | `historialDeCambios.md` | Cambios de construcción, el más reciente arriba, hora de Lima |
 
@@ -55,6 +55,10 @@ Conceptos que se repiten en varios archivos y deben cambiar juntos:
 | Reconocer la marca en nombres de Meta | Skill `revisar-costos` | Nombres de campaña de la skill `crear-campana` |
 | Número de una regla de revisión | `reglas/revision-antes-de-publicar.md` | Configuraciones y estándares que la citan ("regla 9") |
 | Estructura de la ficha | `plantillas/ficha-marca.md` | Las tres fichas (mismas secciones, mismo orden) |
+| Cuenta de TikTok, conector e identidad | `CLAUDE.md` (cuenta) y `config/estandar-tiktok-formulario.md` (identidad, botón) | Skills `tiktok-*`, `reglas/aprobacion-y-gasto.md` (sección TikTok), `paraElUsuario.md` |
+| Textos y segmentación de TikTok | Sección **TikTok** de cada configuración de formulario | `config/indice.md` (tabla TikTok), `plantillas/config-campana.md`, `plantillas/textos-anuncio.md` |
+| Formularios de TikTok | Ficha, sección 4, "Formularios de TikTok" | Skills `tiktok-crear-campana` y `tiktok-reemplazar-campana`, `plantillas/ficha-marca.md` |
+| Nombres de campaña de TikTok | Skill `tiktok-crear-campana` | `CLAUDE.md`, skills `tiktok-revisar-costos` y `tiktok-reemplazar-campana`, `paraElUsuario.md` |
 
 ## 3. Analizar el cambio
 1. Decir qué se quiere lograr y por qué, en palabras de la persona usuaria.

@@ -40,6 +40,13 @@ Segunda forma de contacto, para configuraciones de formulario. Cada grupo con ca
 |---|---|---|---|---|
 | | | | | POR CONFIRMAR |
 
+### Formularios de TikTok
+Formularios instantáneos de la cuenta de TikTok (`CLAUDE.md`). Son distintos de los de Meta. Mismas reglas: solo `ACTIVO` se usa, uno por grupo. El ID es el `page_id` de TikTok.
+
+| Formulario | ID | Grupos | Estado |
+|---|---|---|---|
+| | | | POR CONFIRMAR |
+
 ## 5. Cursos
 Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.
 

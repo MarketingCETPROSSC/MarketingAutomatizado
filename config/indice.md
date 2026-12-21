@@ -16,6 +16,8 @@ Referencias elegidas con los resultados del 2026-12-03.
 
 Desde el 2026-12-10 solo se trabaja con formularios: las configuraciones de asesor (WhatsApp) quedan `INACTIVA` y no se crean ni activan campañas de WhatsApp (decisión de la persona usuaria).
 
+TikTok tiene su propia tabla al final: el estado de Meta no decide el de TikTok, ni al revés. En TikTok se usa la misma configuración de formulario (su oferta y su sección **TikTok**) con [estandar-tiktok-formulario.md](estandar-tiktok-formulario.md).
+
 ## Stpol
 Asesores: [marcas/stpol.md](../marcas/stpol.md)
 
@@ -44,3 +46,16 @@ Asesores: [marcas/cintdel.md](../marcas/cintdel.md)
 |---|---|---|---|---|---|
 | INACTIVA | general | asesor | [Cintdel-config-general-asesor.md](Cintdel-config-general-asesor.md) | `YANI-SUSAN-CINTDEL-TODOS` | Todo el Perú. S/3.90 por conversación |
 | ACTIVA | general | formulario | [Cintdel-config-general-formulario.md](Cintdel-config-general-formulario.md) | `YANI-FORMULARIO-CINTDEL` | Todo el Perú. S/2.82 por formulario |
+
+## TikTok
+Solo formularios (decisión del 2026-12-21: todas las marcas y grupos, en la cuenta de TikTok de `CLAUDE.md`). Una sola `ACTIVA` por marca y grupo. Para crear, además de estar `ACTIVA`, el grupo necesita un formulario de TikTok `ACTIVO` en la ficha de la marca y que el estándar de TikTok no tenga nada `POR DECIDIR` ni `POR COMPLETAR`.
+
+| Estado | Marca | Grupo | Configuración (sección TikTok) | Para qué |
+|---|---|---|---|---|
+| ACTIVA | Stpol | general | [Stpol-config-general-formulario.md](Stpol-config-general-formulario.md) | Todo el Perú |
+| ACTIVA | Stpol | convalidacion | [Stpol-config-convalidacion-formulario.md](Stpol-config-convalidacion-formulario.md) | Todo el Perú |
+| ACTIVA | Stpol | presencial | [Stpol-config-presencial-formulario.md](Stpol-config-presencial-formulario.md) | Ayacucho |
+| ACTIVA | SantaFe | titulacion | [SantaFe-config-titulacion-formulario.md](SantaFe-config-titulacion-formulario.md) | Departamentos seleccionados |
+| ACTIVA | SantaFe | certificacion | [SantaFe-config-certificacion-formulario.md](SantaFe-config-certificacion-formulario.md) | Todo el Perú |
+| ACTIVA | SantaFe | convalidacion | [SantaFe-config-convalidacion-formulario.md](SantaFe-config-convalidacion-formulario.md) | Todo el Perú |
+| ACTIVA | Cintdel | general | [Cintdel-config-general-formulario.md](Cintdel-config-general-formulario.md) | Todo el Perú |

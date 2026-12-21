@@ -53,3 +53,21 @@ WhatsApp: 941 493 113
 
 📝 ¡Completa el formulario y aprovecha esta gran oportunidad!
 ```
+
+## TikTok
+Usa [estandar-tiktok-formulario.md](estandar-tiktok-formulario.md), con la misma oferta de arriba.
+
+### Revisar antes de usar (TikTok)
+- Textos escritos por Claude el 2026-12-21 a partir de esta configuración: confirmarlos en la primera campaña de TikTok.
+
+### Excepciones al estándar TikTok
+Ninguna.
+
+### Textos TikTok
+Uno por línea, hasta 100 caracteres, sin emojis.
+
+```
+Certifícate con el respaldo del Ministerio de Educación en Santa Fe. Completa el formulario.
+Certificado de Formación Continua: matrícula S/35 y pensión S/55. Completa el formulario.
+Aprende desde cero, virtual y presencial, con Santa Fe. Matrícula S/35. Completa el formulario.
+```

@@ -4,6 +4,28 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-21 12:31 — TikTok: decisiones del estándar y primer formulario
+
+**Modificado** (decisiones de la persona usuaria)
+- `config/estandar-tiktok-formulario.md`: solo ubicación TikTok; comentarios permitidos; sin creatividades por IA; mejoras solo de imagen (`IMAGE_QUALITY`, `IMAGE_RESIZE`); sin traducción ni doblaje; botón `7721811008695700486` ("Registrarse" y "Más información"), creado en TikTok para esto. Ya no tiene nada por decidir.
+- `marcas/stpol.md`: formulario de TikTok `7720425254132351252` (general) pasa a `ACTIVO`.
+- `paraElUsuario.md`: decisiones y qué grupo está listo.
+
+## 2026-12-21 12:18 — TikTok: estructura para formularios, separada de Meta
+
+**Nuevo** (pedido de la persona usuaria: duplicar la automatización de Meta para TikTok, con tareas separadas, mismos límites, mismos flyers, solo formularios, una sola cuenta de TikTok para todas las marcas)
+- `config/estandar-tiktok-formulario.md`: estándar de TikTok (Smart+, `LEAD_GENERATION`, formulario instantáneo, S/20 diarios dinámicos en el grupo de anuncios, Perú 18+ automático, cuenta `@instituto_stpol`, carrusel con música). Ubicaciones, comentarios y mejoras automáticas quedan `POR DECIDIR`; el botón, `POR COMPLETAR`.
+- Sección **TikTok** en las 7 configuraciones de formulario `ACTIVA`: textos de hasta 100 caracteres sin emojis ni número, y segmentación con IDs de TikTok en Stpol presencial (Ayacucho) y SantaFe titulación (departamentos).
+- Tabla **TikTok** en `config/indice.md`; "Formularios de TikTok" en las tres fichas y en `plantillas/ficha-marca.md` (Stpol general `7720425254132351252` `POR CONFIRMAR`; los demás `POR COMPLETAR`).
+- Sección **TikTok** en `reglas/aprobacion-y-gasto.md`: mismas reglas; formularios = `conversion`; marca por nombre de campaña o, si no, del grupo de anuncios; presupuesto en el grupo de anuncios; revisión :05/:35 y reemplazo :15/:45; nunca leer los formularios recibidos.
+- Skills `tiktok-crear-campana`, `tiktok-revisar-costos`, `tiktok-reemplazar-campana` y `tiktok-verificar-conexion`.
+- Drive: `Registro de tareas` dividido en `Facebook` y `TikTok`. Las 8 subcarpetas de Meta se movieron a `Facebook` (conservan su ID, las tareas de Meta siguen igual); `Reporte-Area` queda en la raíz (Drive no permite moverla con el conector). En `TikTok`: `Revisión de costos` y `Conexión TikTok`.
+
+**Modificado**
+- `CLAUDE.md`: cuenta de TikTok, nombres de TikTok, estándar de TikTok en el orden de lectura y tablas de `Registro de tareas` (Facebook y TikTok).
+- `plantillas/config-campana.md` y `plantillas/textos-anuncio.md`: cómo escribir la sección y los textos de TikTok.
+- `paraElUsuario.md` y skill `cambios-proyecto`: TikTok y la nueva estructura de Drive.
+
 ## 2026-12-17 12:55 — Prioridad del costo acumulado sobre los topes
 
 **Nuevo** (decisión de la persona usuaria: "se prioriza el costo por resultado", opción A)

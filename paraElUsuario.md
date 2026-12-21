@@ -19,6 +19,7 @@ MarketingAutomatizado/
 │   │   (nombre: Marca-config-grupo-tipo; tipo asesor = WhatsApp, formulario = formulario de Meta)
 │   ├── estandar-asesor.md ⚪            → lo que se repite en todas las de WhatsApp
 │   ├── estandar-formulario.md ⚪        → lo que se repite en todas las de formulario
+│   ├── estandar-tiktok-formulario.md 🔸 → lo que se repite en todas las de TikTok (cada configuración de formulario tiene su sección "TikTok" con textos de hasta 100 caracteres)
 │   ├── Stpol-config-general-asesor.md 🔸
 │   ├── Stpol-config-convalidacion-formulario.md 🔸
 │   ├── Stpol-config-presencial-formulario.md 🔸   → Ayacucho
@@ -41,6 +42,10 @@ MarketingAutomatizado/
     ├── revisar-costos ⚪                → cada 30 min: ajusta presupuesto de todos los formularios activos (WhatsApp, en pausa)
     ├── reemplazar-campana ⚪            → a los :10 y :40: crea el reemplazo de formularios pausados
     ├── verificar-conexion ⚪            → cada día comprueba que Meta sigue conectado
+    ├── tiktok-crear-campana ⚪          → pasos para crear y activar campañas de TikTok
+    ├── tiktok-revisar-costos ⚪         → a los :05 y :35: lo mismo que revisar-costos, en TikTok
+    ├── tiktok-reemplazar-campana ⚪     → a los :15 y :45: reemplazo de campañas de TikTok pausadas
+    ├── tiktok-verificar-conexion ⚪     → cada día comprueba que TikTok sigue conectado
     ├── investigar ⚪                    → cada lunes, 5 investigaciones de solo lectura
     ├── reporte-diario ⚪                → pasos para el reporte de costos
     └── reporte-areas                   → revisa a las 9, 11, 13, 15, 17 y 19 h: reportes por grupo de Deysi y Aníbal; el día 1, cierre del mes
@@ -66,18 +71,22 @@ MARKETING DIGITAL/
 ├── SantaFe/   → titulacion, certificacion, convalidacion
 ├── Cintdel/   → general
 └── Registro de tareas/          → un documento por cada ejecución, en la subcarpeta de su tarea
-    ├── Revisión de costos/      → a los :00 y :30: "Revisión AAAA-MM-DD HH:MM - N pausadas - M cambios"; a los :10 y :40: "Reemplazo …", solo si hubo algo que reemplazar ("FLAYER REPETIDO" si repitió flyers; "NO CREADO - ESPERA PIEZA" si falta un flyer válido)
-    ├── Reporte diario/          → cada día, 23:30: gasto, resultados y cambios de presupuesto
-    ├── Reporte-Area/            → una vez al día: "Reporte general …" (solo para ti); el día 1, "Cierre general AAAA-MM"
-    │   ├── Deysi/               → "Reporte Deysi …"; el día 1, "Cierre Deysi AAAA-MM"
-    │   ├── Anibal/              → "Reporte Aníbal …"; el día 1, "Cierre Aníbal AAAA-MM"
-    │   └── Descargas De Meta ads/ → tú subes aquí el PDF de cada pago de Meta y escribes cada cargo en el documento "Pagos BCP"
-    ├── Conexión Meta/           → cada día, 08:00: "Conexión OK …", "RECONECTAR PRONTO …" o "RECONECTAR META …"
-    ├── Competencia/             → lunes: anuncios de otros institutos en Perú
-    ├── Mejores flyers/          → lunes: qué piezas dan resultados más baratos por grupo
-    ├── Horarios y regiones/     → lunes: horas y departamentos más baratos
-    ├── Comparación con el sector/ → lunes: nuestros costos frente a anunciantes parecidos
-    └── Recomendaciones de Meta/ → lunes: lo que sugiere Meta (no se aplica solo)
+    ├── Facebook/                → todo lo de Meta (desde el 2026-12-21)
+    │   ├── Revisión de costos/  → a los :00 y :30: "Revisión AAAA-MM-DD HH:MM - N pausadas - M cambios"; a los :10 y :40: "Reemplazo …", solo si hubo algo que reemplazar ("FLAYER REPETIDO" si repitió flyers; "NO CREADO - ESPERA PIEZA" si falta un flyer válido)
+    │   ├── Reporte diario/      → cada día, 23:30: gasto, resultados y cambios de presupuesto
+    │   ├── Conexión Meta/       → cada día, 08:00: "Conexión OK …", "RECONECTAR PRONTO …" o "RECONECTAR META …"
+    │   ├── Competencia/         → lunes: anuncios de otros institutos en Perú
+    │   ├── Mejores flyers/      → lunes: qué piezas dan resultados más baratos por grupo
+    │   ├── Horarios y regiones/ → lunes: horas y departamentos más baratos
+    │   ├── Comparación con el sector/ → lunes: nuestros costos frente a anunciantes parecidos
+    │   └── Recomendaciones de Meta/ → lunes: lo que sugiere Meta (no se aplica solo)
+    ├── TikTok/                  → todo lo de TikTok (tareas aún no creadas)
+    │   ├── Revisión de costos/  → a los :05 y :35: "Revisión TikTok …"; a los :15 y :45: "Reemplazo TikTok …"
+    │   └── Conexión TikTok/     → cada día: "Conexión TikTok OK …" o "RECONECTAR TIKTOK …"
+    └── Reporte-Area/            → se queda aquí: una vez al día, "Reporte general …" (solo para ti); el día 1, "Cierre general AAAA-MM"
+        ├── Deysi/               → "Reporte Deysi …"; el día 1, "Cierre Deysi AAAA-MM"
+        ├── Anibal/              → "Reporte Aníbal …"; el día 1, "Cierre Aníbal AAAA-MM"
+        └── Descargas De Meta ads/ → tú subes aquí el PDF de cada pago de Meta y escribes cada cargo en el documento "Pagos BCP"
 ```
 
 Las investigaciones solo leen y sugieren: nada se cambia en Meta sin tu decisión.
@@ -122,6 +131,18 @@ Cada configuración solo guarda su oferta, título, texto y lo que la diferencia
   - Si una revisión de costos no puede conectarse, su documento se titula `RECONECTAR META - Revisión …`.
   En ambos casos, vuelve a conectarlo en **Plugins → Meta Ads → Conectar** y pide a Claude que actualice la fecha de conexión en `CLAUDE.md`.
 - Al crear, las campañas quedan primero como borrador en el Administrador de anuncios y se publican activas al terminar.
+
+## TikTok (en preparación desde el 2026-12-21)
+
+- Cuenta de TikTok Ads `7413823208966864912`, con el conector oficial `TikTok for Business`. Todo se anuncia desde la cuenta `@instituto_stpol`, para las tres marcas.
+- Solo formularios. Mismas reglas, límites, topes y reemplazos que en Meta, pero con tareas propias y documentos en `Registro de tareas / TikTok`. Lo de una plataforma no se mezcla con la otra.
+- Usa las mismas configuraciones de formulario y los mismos flyers de Drive. Cada configuración tiene una sección **TikTok** con textos cortos (hasta 100 caracteres, sin emojis ni número: el número ya va en el flyer).
+- Los flyers van como carrusel con música que recomienda TikTok.
+- Los formularios de TikTok son distintos de los de Meta: van en la sección "Formularios de TikTok" de cada ficha de marca.
+- Nombre de campaña: `Marca-TikTok-AAAAMMDD-grupo-NN`.
+- Decidido el 2026-12-21: anuncios solo en TikTok (sin Pangle), sin creatividades hechas por IA, con mejora de calidad y tamaño de imagen, sin traducción ni doblaje, con comentarios, y botones "Registrarse" y "Más información".
+- Listo para crear: Stpol general (su formulario está `ACTIVO`). Los demás grupos esperan su formulario de TikTok.
+- Las tareas de TikTok corren en la nube y leen GitHub: cada cambio del repositorio debe subirse a GitHub antes de que las tareas lo usen.
 
 ## Cómo agregar un grupo nuevo a cualquier marca
 
