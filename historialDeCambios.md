@@ -11,6 +11,12 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-21 12:53 — TikTok: revisión y reemplazo cada 45 minutos
+
+**Modificado**
+- Pedido de la persona usuaria: la revisión y el reemplazo de TikTok corren cada 45 minutos, no cada 30. Una tarea en la nube corre como mucho una vez por hora, así que ahora son cuatro tareas de revisión (:02 y :47 de una hora, :32 de la siguiente y :17 de la otra, y se repite cada 3 horas) y cuatro de reemplazo, 11 minutos después de cada revisión. Las dos de cada tipo que ya existían se reprogramaron y se crearon dos más de cada una. Ninguna coincide con los minutos de Meta.
+- `reglas/aprobacion-y-gasto.md` (sección TikTok, horario), `CLAUDE.md`, `paraElUsuario.md` y las descripciones de las skills `tiktok-revisar-costos` y `tiktok-reemplazar-campana`.
+
 ## 2026-12-21 12:47 — TikTok: tareas en la nube
 
 **Nuevo**

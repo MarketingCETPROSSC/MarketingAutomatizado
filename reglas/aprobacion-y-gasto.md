@@ -121,7 +121,7 @@ Lo que cambia por cómo funciona TikTok:
 - **Nivel del presupuesto (punto 11):** en el grupo de anuncios (estándar de TikTok). Si una campaña del equipo tiene el presupuesto en la campaña, se cambia ahí. La pausa es de la campaña completa (estado `DISABLE`).
 - **Mínimo de TikTok (punto 4c):** si un presupuesto calculado queda por debajo del mínimo diario que acepta TikTok, se usa ese mínimo y se informa.
 - **Presupuesto diario dinámico:** TikTok puede gastar hasta un 25 % más que el presupuesto en un día. No cambia las reglas: se juzga con lo gastado de verdad.
-- **Horario de las tareas:** revisión a los :05 y :35 de cada hora; reemplazo a los :15 y :45. Desfasadas de las de Meta (:00/:30 y :10/:40) para no correr a la vez.
+- **Horario de las tareas** (decisión del 2026-12-21): revisión cada 45 minutos y no cada 30 (por ejemplo 7:02, 7:47, 8:32, 9:17 de Lima), y reemplazo 11 minutos después de cada revisión. Son cuatro tareas de cada tipo, porque una tarea en la nube corre como mucho una vez por hora. Los minutos (:02, :17, :32, :47 y :13, :28, :43, :58) no coinciden con los de Meta (:00/:30 y :10/:40). Con menos revisiones al día, una campaña buena sube más despacio, porque las reglas no cambian.
 - **Datos de interesados:** las tareas nunca leen ni descargan los formularios recibidos (`lead_get` ni similares): solo cuentan cuántos hay.
 
 ## Ofertas

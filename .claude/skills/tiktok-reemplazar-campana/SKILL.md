@@ -1,6 +1,6 @@
 ---
 name: tiktok-reemplazar-campana
-description: Crea y activa en TikTok la campaña de reemplazo de cada campaña de formulario de TikTok que pausó la revisión de costos de TikTok, con otros flyers o texto y la misma oferta. La ejecutan dos tareas programadas propias de TikTok (:15 y :45); usar también cuando se pida reemplazar una campaña de TikTok pausada. Para Meta se usa `reemplazar-campana`.
+description: Crea y activa en TikTok la campaña de reemplazo de cada campaña de formulario de TikTok que pausó la revisión de costos de TikTok, con otros flyers o texto y la misma oferta. La ejecutan tareas programadas propias de TikTok, cada 45 minutos, 11 minutos después de cada revisión; usar también cuando se pida reemplazar una campaña de TikTok pausada. Para Meta se usa `reemplazar-campana`.
 ---
 
 # Reemplazar campañas de TikTok pausadas

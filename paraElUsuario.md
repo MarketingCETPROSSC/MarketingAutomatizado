@@ -43,8 +43,8 @@ MarketingAutomatizado/
     ├── reemplazar-campana ⚪            → a los :10 y :40: crea el reemplazo de formularios pausados
     ├── verificar-conexion ⚪            → cada día comprueba que Meta sigue conectado
     ├── tiktok-crear-campana ⚪          → pasos para crear y activar campañas de TikTok
-    ├── tiktok-revisar-costos ⚪         → a los :05 y :35: lo mismo que revisar-costos, en TikTok
-    ├── tiktok-reemplazar-campana ⚪     → a los :15 y :45: reemplazo de campañas de TikTok pausadas
+    ├── tiktok-revisar-costos ⚪         → cada 45 minutos: lo mismo que revisar-costos, en TikTok
+    ├── tiktok-reemplazar-campana ⚪     → cada 45 minutos, después de cada revisión: reemplazo de campañas de TikTok pausadas
     ├── tiktok-verificar-conexion ⚪     → cada día comprueba que TikTok sigue conectado
     ├── investigar ⚪                    → cada lunes, 5 investigaciones de solo lectura
     ├── reporte-diario ⚪                → pasos para el reporte de costos
@@ -80,9 +80,9 @@ MARKETING DIGITAL/
     │   ├── Horarios y regiones/ → lunes: horas y departamentos más baratos
     │   ├── Comparación con el sector/ → lunes: nuestros costos frente a anunciantes parecidos
     │   └── Recomendaciones de Meta/ → lunes: lo que sugiere Meta (no se aplica solo)
-    ├── TikTok/                  → todo lo de TikTok (tareas aún no creadas)
-    │   ├── Revisión de costos/  → a los :05 y :35: "Revisión TikTok …"; a los :15 y :45: "Reemplazo TikTok …"
-    │   └── Conexión TikTok/     → cada día: "Conexión TikTok OK …" o "RECONECTAR TIKTOK …"
+    ├── TikTok/                  → todo lo de TikTok (desde el 2026-12-21)
+    │   ├── Revisión de costos/  → cada 45 minutos: "Revisión TikTok …"; 11 minutos después: "Reemplazo TikTok …", solo si hubo algo que reemplazar
+    │   └── Conexión TikTok/     → cada día, 08:05: "Conexión TikTok OK …" o "RECONECTAR TIKTOK …"
     └── Reporte-Area/            → se queda aquí: una vez al día, "Reporte general …" (solo para ti); el día 1, "Cierre general AAAA-MM"
         ├── Deysi/               → "Reporte Deysi …"; el día 1, "Cierre Deysi AAAA-MM"
         ├── Anibal/              → "Reporte Aníbal …"; el día 1, "Cierre Aníbal AAAA-MM"
@@ -143,7 +143,7 @@ Cada configuración solo guarda su oferta, título, texto y lo que la diferencia
 - Decidido el 2026-12-21: anuncios solo en TikTok (sin Pangle), sin creatividades hechas por IA, con mejora de calidad y tamaño de imagen, sin traducción ni doblaje, con comentarios, y botones "Registrarse" y "Más información".
 - Primera campaña: `Stpol-TikTok-20261221-general-01` (2026-12-21). Los demás grupos esperan su formulario de TikTok.
 - La música del carrusel sale de la biblioteca comercial de TikTok, con licencia para anuncios dentro de TikTok. Nunca se sube música propia.
-- Las tareas de TikTok corren en la nube desde el 2026-12-21 y leen GitHub: cada cambio del repositorio debe subirse a GitHub antes de que las tareas lo usen. Son cinco: revisión de costos a los :05 y :35, reemplazo a los :15 y :45 (con Sonnet) y verificación de conexión a las 8:05 (con Haiku). Se ven y se pausan en claude.ai/code/routines.
+- Las tareas de TikTok corren en la nube desde el 2026-12-21 y leen GitHub: cada cambio del repositorio debe subirse a GitHub antes de que las tareas lo usen. Son nueve: cuatro de revisión de costos y cuatro de reemplazo, que juntas corren cada 45 minutos (con Sonnet), y la verificación de conexión a las 8:05 (con Haiku). Se ven y se pausan en claude.ai/code/routines.
 
 ## Cómo agregar un grupo nuevo a cualquier marca
 

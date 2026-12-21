@@ -1,6 +1,6 @@
 ---
 name: tiktok-revisar-costos
-description: Revisa en TikTok Ads el costo por formulario del día (y el cierre de ayer) de todas las campañas de formulario activas de la cuenta de TikTok y sube, baja o pausa su presupuesto según el presupuesto automático de `reglas/aprobacion-y-gasto.md` (sección TikTok). Deja un documento en Drive en cada revisión. La ejecutan dos tareas programadas propias de TikTok (:05 y :35); usar también cuando se pida revisar costos de TikTok. Para Meta se usa `revisar-costos`.
+description: Revisa en TikTok Ads el costo por formulario del día (y el cierre de ayer) de todas las campañas de formulario activas de la cuenta de TikTok y sube, baja o pausa su presupuesto según el presupuesto automático de `reglas/aprobacion-y-gasto.md` (sección TikTok). Deja un documento en Drive en cada revisión. La ejecutan tareas programadas propias de TikTok, cada 45 minutos; usar también cuando se pida revisar costos de TikTok. Para Meta se usa `revisar-costos`.
 ---
 
 # Revisar costos en TikTok
