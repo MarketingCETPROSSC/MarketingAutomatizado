@@ -11,6 +11,15 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-22 11:18 — Revisión completa de piezas, solo a pedido
+
+**Nuevo**
+- `reglas/revision-completa-de-piezas.md`: todas las reglas para revisar flyers y videos. Se usa solo cuando la persona usuaria lo pide y para ese pedido; las tareas programadas nunca la usan.
+
+**Modificado**
+- `reglas/revision-antes-de-publicar.md`: queda con el uso de las piezas tal cual y los controles de los textos, con los mismos números.
+- `CLAUDE.md`, `paraElUsuario.md` y skills `crear-campana`, `tiktok-crear-campana` y `cambios-proyecto`: citan el documento que corresponde.
+
 ## 2026-12-22 11:13 — Las piezas ya no se revisan por dentro
 
 **Modificado** (decisión de la persona usuaria)

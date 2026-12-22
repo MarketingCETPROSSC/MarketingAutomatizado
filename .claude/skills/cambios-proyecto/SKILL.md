@@ -11,7 +11,7 @@ Un cambio bien hecho deja el proyecto coherente: el dato queda en un solo lugar,
 Antes de proponer nada, leer en este orden:
 
 1. `CLAUDE.md`
-2. `reglas/aprobacion-y-gasto.md` y `reglas/revision-antes-de-publicar.md`
+2. `reglas/aprobacion-y-gasto.md`, `reglas/revision-antes-de-publicar.md` y `reglas/revision-completa-de-piezas.md`
 3. `config/indice.md`, `config/estandar-asesor.md`, `config/estandar-formulario.md` y las configuraciones que toque el cambio (si el cambio afecta a todas, todas)
 4. Las tres fichas de `marcas/`
 5. `plantillas/`
@@ -26,7 +26,7 @@ Cada cosa tiene un único lugar donde se define. Los demás archivos la usan o l
 | Capa | Dónde | Qué define |
 |---|---|---|
 | Entrada | `CLAUDE.md` | Orden de lectura, nombres de campaña, dónde está cada cosa, fuentes prohibidas |
-| Reglas | `reglas/` | Qué se aprueba, pausa automática por costo, ofertas referenciales, uso de las piezas y controles (numerados) |
+| Reglas | `reglas/` | Qué se aprueba, pausa automática por costo, ofertas referenciales, uso de las piezas, controles de los textos y revisión completa de piezas (solo a pedido) |
 | Estándar | `config/estandar-*.md` | Lo común a todas las campañas de un tipo |
 | Configuración | `config/Marca-config-grupo-tipo.md` | Origen, oferta, revisar, excepciones al estándar, título y texto |
 | Índice | `config/indice.md` | Qué configuración está `ACTIVA` por marca y grupo |
@@ -48,12 +48,12 @@ Conceptos que se repiten en varios archivos y deben cambiar juntos:
 | Formulario | Ficha, sección 4 | `config/estandar-formulario.md`, skill `crear-campana`, `plantillas/ficha-marca.md` |
 | Autorizaciones (UGEL, Ministerio, R.D.R.) | Ficha, sección 1 | Regla 4, textos de configuraciones |
 | Valores comunes de campaña | `config/estandar-*.md` | "Excepciones al estándar" de cada configuración, `plantillas/config-campana.md` |
-| Cantidad y uso de piezas | Skill `crear-campana` | Reglas 7 y 8, estándares, `paraElUsuario.md` |
+| Cantidad y uso de piezas | Skill `crear-campana` | `reglas/revision-antes-de-publicar.md` ("Piezas"), estándares, `paraElUsuario.md` |
 | Aprobaciones y gasto | `reglas/aprobacion-y-gasto.md` | Skills, `paraElUsuario.md` |
 | Límites de costo y pausa automática | `reglas/aprobacion-y-gasto.md` | Skills `revisar-costos` y `reporte-diario`, `paraElUsuario.md` |
 | Cuenta publicitaria y conector de Meta | `CLAUDE.md`, "Dónde está cada cosa" | Skills `crear-campana`, `revisar-costos` y `reporte-diario`, `plantillas/config-campana.md`, `reglas/aprobacion-y-gasto.md` |
 | Reconocer la marca en nombres de Meta | Skill `revisar-costos` | Nombres de campaña de la skill `crear-campana` |
-| Número de una regla de revisión | `reglas/revision-antes-de-publicar.md` | Configuraciones y estándares que la citan ("regla 9") |
+| Número de una regla de revisión | `reglas/revision-antes-de-publicar.md` (textos) y `reglas/revision-completa-de-piezas.md` (todas); mismos números en las dos | Configuraciones y estándares que la citan ("regla 9") |
 | Estructura de la ficha | `plantillas/ficha-marca.md` | Las tres fichas (mismas secciones, mismo orden) |
 | Cuenta de TikTok, conector e identidad | `CLAUDE.md` (cuenta) y `config/estandar-tiktok-formulario.md` (identidad, botón) | Skills `tiktok-*`, `reglas/aprobacion-y-gasto.md` (sección TikTok), `paraElUsuario.md` |
 | Textos y segmentación de TikTok | Sección **TikTok** de cada configuración de formulario | `config/indice.md` (tabla TikTok), `plantillas/config-campana.md`, `plantillas/textos-anuncio.md` |
