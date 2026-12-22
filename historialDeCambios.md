@@ -11,6 +11,29 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-22 11:13 — Las piezas ya no se revisan por dentro
+
+**Modificado** (decisión de la persona usuaria)
+- Las tareas publican lo que hay en la carpeta del grupo: eligen lo más reciente y distinto, sin abrir los flyers ni revisar los videos. El contenido y la autorización de rostros los comprueba quien sube la pieza. Motivo: ahorrar tiempo y tokens.
+- `reglas/revision-antes-de-publicar.md`: sección "Piezas"; los controles conservan su número y se aplican a los textos. Siguen los duplicados, ahora solo por tamaño en bytes.
+- Skills `crear-campana`, `reemplazar-campana`, `tiktok-crear-campana`, `tiktok-reemplazar-campana` y `cambios-proyecto`, y `paraElUsuario.md`. Si la plataforma rechaza una pieza, se usa la siguiente.
+- `reglas/aprobacion-y-gasto.md` (punto 7): la espera de pieza ya no depende de una revisión.
+
+## 2026-12-22 11:00 — TikTok: formularios de cuatro grupos
+
+**Modificado**
+- `marcas/stpol.md`, `marcas/santa-fe.md` y `marcas/cintdel.md`: formularios de TikTok `ACTIVO` entregados por la persona usuaria para Stpol `presencial`, SantaFe `titulacion` y `certificacion`, y Cintdel `general`. Faltan los de `convalidacion` (Stpol y SantaFe).
+- `config/estandar-tiktok-formulario.md`: TikTok rechaza los flyers cuadrados en el carrusel.
+- `paraElUsuario.md`: qué grupos esperan formulario.
+
+## 2026-12-22 08:15 — 2 flyers por campaña
+
+**Modificado** (decisión de la persona usuaria)
+- Cada campaña lleva 2 flyers en vez de hasta 4. En Meta, 2 anuncios (uno por flyer); en TikTok, un anuncio con un carrusel de 2. Motivo: con S/20 diarios, 4 anuncios reciben muy poco gasto cada uno, y así alcanzan más flyers para las otras campañas del grupo y los reemplazos. Si solo hay 1 flyer, se mantiene lo de antes.
+- Skills `crear-campana`, `reemplazar-campana`, `tiktok-crear-campana` y `tiktok-reemplazar-campana`; los tres estándares; `reglas/aprobacion-y-gasto.md` (punto 7) y `paraElUsuario.md`.
+- Skills `crear-campana` y `tiktok-crear-campana`: al elegir piezas de formulario se aplica el punto 9 de `reglas/aprobacion-y-gasto.md` (flyers distintos en cada campaña del grupo), que esos pasos no mencionaban.
+- Las campañas ya creadas no cambian.
+
 ## 2026-12-21 12:53 — TikTok: revisión y reemplazo cada 45 minutos
 
 **Modificado**

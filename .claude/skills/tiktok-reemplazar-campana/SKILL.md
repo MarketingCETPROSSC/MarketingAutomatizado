@@ -25,10 +25,10 @@ Igual que el paso 1 de `reemplazar-campana`, pero en la subcarpeta `TikTok / Rev
 - Si no se reconoce un solo grupo, no crear e informarlo.
 
 ## 3. Elegir piezas y texto
-- Seguir `tiktok-crear-campana` pasos 1 a 5: estándar sin pendientes, configuración `ACTIVA` con sección TikTok, formulario de TikTok `ACTIVO`, carpeta y revisión de piezas. Si falta algo, no crear e informarlo.
+- Seguir `tiktok-crear-campana` pasos 1 a 5: estándar sin pendientes, configuración `ACTIVA` con sección TikTok, formulario de TikTok `ACTIVO`, y piezas de la carpeta, sin revisar su contenido. Si falta algo, no crear e informarlo.
 - **Piezas usadas por la pausada:** leer su anuncio (`smart_plus_ad_get`, `filtering.campaign_ids`) y sacar los IDs de Drive del `material_name` de su carrusel. En campañas del equipo sin IDs de Drive, se toma como que no usó ninguna pieza de la carpeta.
 - **Uso de cada pieza:** como dice `tiktok-crear-campana` ("Cómo se cuenta el uso de una pieza"), solo en TikTok.
-- **Piezas:** hasta 4 y mínimo las que pida el estándar; primero las que no usó la pausada, de menos a más usadas y, si empatan, de la más reciente a la más antigua. Si no hay ninguna distinta, las mismas (**flyer repetido**).
+- **Piezas:** hasta 2 y mínimo las que pida el estándar; primero las que no usó la pausada, de menos a más usadas y, si empatan, de la más reciente a la más antigua. Si no hay ninguna distinta, las mismas (**flyer repetido**).
 - **Textos:**
   - Con al menos una pieza distinta, los "Textos TikTok" de la configuración.
   - Con flyer repetido, textos nuevos que digan lo mismo con otras palabras, con las reglas del estándar de TikTok (hasta 100 caracteres, sin emojis, sin número ni enlace, cierre del formulario), `plantillas/textos-anuncio.md` y `reglas/revision-antes-de-publicar.md`.

@@ -26,7 +26,7 @@ Cada cosa tiene un único lugar donde se define. Los demás archivos la usan o l
 | Capa | Dónde | Qué define |
 |---|---|---|
 | Entrada | `CLAUDE.md` | Orden de lectura, nombres de campaña, dónde está cada cosa, fuentes prohibidas |
-| Reglas | `reglas/` | Qué se aprueba, pausa automática por costo, ofertas referenciales, revisión de cada pieza (numerada) |
+| Reglas | `reglas/` | Qué se aprueba, pausa automática por costo, ofertas referenciales, uso de las piezas y controles (numerados) |
 | Estándar | `config/estandar-*.md` | Lo común a todas las campañas de un tipo |
 | Configuración | `config/Marca-config-grupo-tipo.md` | Origen, oferta, revisar, excepciones al estándar, título y texto |
 | Índice | `config/indice.md` | Qué configuración está `ACTIVA` por marca y grupo |

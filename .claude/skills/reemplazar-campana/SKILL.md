@@ -11,7 +11,7 @@ La regla está en `reglas/aprobacion-y-gasto.md`, sección "Presupuesto automát
 - Hora de Lima.
 - En la subcarpeta `Revisión de costos` (ID en `CLAUDE.md`), buscar con `search_files` los documentos de revisión de las últimas 24 horas y leerlos con `read_file_content`. Juntar sus líneas `REEMPLAZO PENDIENTE | id | nombre | marca | grupo`.
 - Descartar los ya atendidos: los que tienen en la misma carpeta un documento cuyo título contiene `Reemplazo` y el `id` de la campaña pausada. **Excepción:** si el documento más reciente de ese `id` es `NO CREADO - ESPERA PIEZA`, el pendiente sigue abierto (punto siguiente).
-- **Reintentos por falta de pieza:** buscar también los documentos `Reemplazo … - NO CREADO - ESPERA PIEZA` de los últimos 7 días cuyo `id` no tenga después otro documento `Reemplazo`. Cada uno vuelve a ser pendiente, aunque su revisión tenga más de 24 horas. Se intenta otra vez con las piezas que haya ahora en la carpeta del grupo (paso 3). Si sigue sin haber una pieza válida, no dejar otro documento: solo decirlo en el resumen.
+- **Reintentos por falta de pieza:** buscar también los documentos `Reemplazo … - NO CREADO - ESPERA PIEZA` de los últimos 7 días cuyo `id` no tenga después otro documento `Reemplazo`. Cada uno vuelve a ser pendiente, aunque su revisión tenga más de 24 horas. Se intenta otra vez con las piezas que haya ahora en la carpeta del grupo (paso 3). Si sigue sin haber una pieza que se pueda usar, no dejar otro documento: solo decirlo en el resumen.
 - Descartar también los que otra ejecución está atendiendo: si en Meta ya hay una campaña `Marca-Formulario-AAAAMMDD-grupo-NN` de la misma marca y grupo creada después de la pausa, el reemplazo ya existe. No crear otro.
 - Comprobar en Meta (`ads_get_ad_entities`, `object_ids`) que la campaña sigue pausada. Si está activa (alguien la reactivó), no reemplazarla e informarlo.
 - Si no hay pendientes, no dejar ningún documento en Drive: solo informar "Sin reemplazos pendientes" en el resumen y terminar.
@@ -27,12 +27,11 @@ La regla está en `reglas/aprobacion-y-gasto.md`, sección "Presupuesto automát
 - Seguir la skill `crear-campana` (pasos 1 a 6) para la marca y el grupo:
   - configuración de formulario `ACTIVA`;
   - formulario `ACTIVO` de la ficha;
-  - carpeta de Drive;
-  - revisión de piezas.
+  - piezas de la carpeta de Drive, sin revisar su contenido.
   - Si falta algo de esto, no crear e informarlo.
 - Leer los anuncios de la campaña pausada (`ads_get_ad_entities`, nivel `ad`) y sacar los IDs de Drive de sus nombres (`AD01 - <ID>`).
-- **Uso de cada pieza:** para cada pieza del grupo que pase la revisión, contar en Meta cuántos anuncios la usaron. Usar `ads_get_ad_entities` en nivel `ad`, con todos los estados, todas las páginas y `filtering` por nombre que contenga el ID de Drive: los anuncios se llaman `… - ADnn - <ID>`. No se guarda en ningún documento, porque Meta siempre tiene el dato al día.
-- **Piezas:** hasta 4, y mínimo 1.
+- **Uso de cada pieza:** para cada pieza del grupo, contar en Meta cuántos anuncios la usaron. Usar `ads_get_ad_entities` en nivel `ad`, con todos los estados, todas las páginas y `filtering` por nombre que contenga el ID de Drive: los anuncios se llaman `… - ADnn - <ID>`. No se guarda en ningún documento, porque Meta siempre tiene el dato al día.
+- **Piezas:** hasta 2, y mínimo 1.
   - Primero, las que no usó la campaña pausada, ordenadas de menos a más usadas y, si empatan, de la más reciente a la más antigua. Una pieza nueva (0 usos) siempre va primero.
   - Si no hay ninguna distinta, se repiten las mismas que usó la campaña pausada (**flyer repetido**).
 - **Texto:**
@@ -56,7 +55,7 @@ La regla está en `reglas/aprobacion-y-gasto.md`, sección "Presupuesto automát
   - Título, según el caso:
     - creada con piezas distintas: `Reemplazo AAAA-MM-DD HH:MM - <id pausada> - <nombre nuevo>`;
     - creada con flyer repetido: `Reemplazo AAAA-MM-DD HH:MM - <id pausada> - FLAYER REPETIDO - <nombre nuevo>`;
-    - no creada porque no hay ninguna pieza que pase la revisión: `Reemplazo AAAA-MM-DD HH:MM - <id pausada> - NO CREADO - ESPERA PIEZA`. Las próximas ejecuciones lo reintentan solas durante 7 días (paso 1);
+    - no creada porque no hay ninguna pieza en la carpeta que se pueda usar: `Reemplazo AAAA-MM-DD HH:MM - <id pausada> - NO CREADO - ESPERA PIEZA`. Las próximas ejecuciones lo reintentan solas durante 7 días (paso 1);
     - no creada por otro motivo (falta configuración, formulario, grupo, o un error de Meta): `Reemplazo AAAA-MM-DD HH:MM - <id pausada> - NO CREADO`. Este no se reintenta.
   - Contenido:
     - la campaña pausada;

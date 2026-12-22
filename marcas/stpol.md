@@ -51,8 +51,9 @@ Formularios instantáneos de la cuenta de TikTok (`CLAUDE.md`). Son distintos de
 | Formulario | ID | Grupos | Estado |
 |---|---|---|---|
 | SYSTEM-STPOL_VIRTUAL_GENERAL_TIKTOK_001 | `7720425254132351252` | general | ACTIVO |
+| SYSTEM-STPOL_PRESENCIAL_GENERAL_TIKTOK_001 | `7721791617199472914` | presencial | ACTIVO |
 
-Confirmado por la persona usuaria el 2026-12-21; es también el de la campaña de TikTok que ya funcionaba (`STPOL GENERAL - 01`). Faltan los de `convalidacion` y `presencial`.
+El de `general` lo confirmó la persona usuaria el 2026-12-21; es también el de la campaña de TikTok que ya funcionaba (`STPOL GENERAL - 01`). El de `presencial`, el 2026-12-22. Falta el de `convalidacion`.
 
 ## 5. Cursos
 Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.

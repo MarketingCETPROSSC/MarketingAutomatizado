@@ -13,7 +13,7 @@ MarketingAutomatizado/
 ├── historialDeCambios.md ⚪              → cambios de construcción; luego se elimina
 ├── reglas/
 │   ├── aprobacion-y-gasto.md 🔸         → qué apruebas tú y límites de costo por marca para pausar
-│   └── revision-antes-de-publicar.md ⚪  → controles de cada flyer
+│   └── revision-antes-de-publicar.md ⚪  → las piezas se usan como están en la carpeta; controles de los textos
 ├── config/
 │   ├── indice.md ✏️                     → eliges la configuración ACTIVA
 │   │   (nombre: Marca-config-grupo-tipo; tipo asesor = WhatsApp, formulario = formulario de Meta)
@@ -72,7 +72,7 @@ MARKETING DIGITAL/
 ├── Cintdel/   → general
 └── Registro de tareas/          → un documento por cada ejecución, en la subcarpeta de su tarea
     ├── Facebook/                → todo lo de Meta (desde el 2026-12-21)
-    │   ├── Revisión de costos/  → a los :00 y :30: "Revisión AAAA-MM-DD HH:MM - N pausadas - M cambios"; a los :10 y :40: "Reemplazo …", solo si hubo algo que reemplazar ("FLAYER REPETIDO" si repitió flyers; "NO CREADO - ESPERA PIEZA" si falta un flyer válido)
+    │   ├── Revisión de costos/  → a los :00 y :30: "Revisión AAAA-MM-DD HH:MM - N pausadas - M cambios"; a los :10 y :40: "Reemplazo …", solo si hubo algo que reemplazar ("FLAYER REPETIDO" si repitió flyers; "NO CREADO - ESPERA PIEZA" si no hay flyers que se puedan usar)
     │   ├── Reporte diario/      → cada día, 23:30: gasto, resultados y cambios de presupuesto
     │   ├── Conexión Meta/       → cada día, 08:00: "Conexión OK …", "RECONECTAR PRONTO …" o "RECONECTAR META …"
     │   ├── Competencia/         → lunes: anuncios de otros institutos en Perú
@@ -111,14 +111,15 @@ En resumen, revisando cada 30 minutos:
 - Cada pausa hace que otra tarea cree una campaña de reemplazo con otros flyers o texto, siempre con la misma oferta:
   - elige primero los flyers nuevos y los menos usados del grupo (lo cuenta en Meta, por el ID del flyer en el nombre del anuncio);
   - si no hay otros, repite los mismos con un texto nuevo, y el documento dice `FLAYER REPETIDO`;
-  - si ningún flyer pasa la revisión, el documento dice `NO CREADO - ESPERA PIEZA`. Al subir un flyer válido al grupo, el reemplazo sale solo en menos de 30 minutos (durante 7 días).
-- Los flyers pueden mostrar nombres de personas y certificados de la marca con nombre. No pueden mostrar DNI ni otros documentos de identidad, números de documento, direcciones ni firmas. La persona usuaria confirmó que las personas que aparecen en las piezas actuales cuentan con autorización documentada y privada; para piezas nuevas se debe comprobar la autorización.
+  - si no hay ningún flyer que se pueda usar, el documento dice `NO CREADO - ESPERA PIEZA`. Al subir un flyer al grupo, el reemplazo sale solo en menos de 30 minutos (durante 7 días).
+- **Las tareas no revisan el contenido de los flyers ni de los videos** (desde el 2026-12-22): publican lo que hay en la carpeta, primero lo más reciente y distinto. Antes de subir una pieza, comprueba precio, número, marca y grupo.
+- Los flyers pueden mostrar nombres de personas y certificados de la marca con nombre. No pueden mostrar DNI ni otros documentos de identidad, números de documento, direcciones ni firmas. La persona usuaria confirmó que las personas que aparecen en las piezas actuales cuentan con autorización documentada y privada; para piezas nuevas, compruébala antes de subirlas.
 - Sin topes de presupuesto: el control lo hace el costo por resultado.
 - Tres campañas por grupo (Stpol general: cinco), con flyers y textos distintos, compitiendo entre ellas.
 
 Funciona desde el 2026-12-07. La pausa automática de WhatsApp está suspendida.
 
-Se usan los 4 flyers subidos más recientemente a cada grupo; si hay menos, los que haya (mínimo 1). Los videos solo se usan cuando tú lo indicas. Los mismos flyers se repiten en las campañas de todos los asesores y en otros días.
+Cada campaña lleva 2 flyers (desde el 2026-12-22; antes, hasta 4): los más recientes del grupo; si solo hay uno, ese. En Facebook son 2 anuncios, uno por flyer; en TikTok, un solo anuncio con los 2 flyers en carrusel. Las campañas de formulario de un mismo grupo llevan flyers distintos: con 3 campañas se necesitan 6 flyers, y con 5 (Stpol general), 10, más algunos de reserva para los reemplazos. Los videos solo se usan cuando tú lo indicas. En campañas de asesor, los mismos flyers se repiten en las de todos los asesores y en otros días.
 
 Cada configuración solo guarda su oferta, título, texto y lo que la diferencia del estándar (por ejemplo, otra segmentación). Lo común (objetivo, presupuesto, botón, página) está en `estandar-asesor.md` o `estandar-formulario.md`: si cambias algo ahí, cambia para todas las marcas.
 
@@ -137,11 +138,11 @@ Cada configuración solo guarda su oferta, título, texto y lo que la diferencia
 - Cuenta de TikTok Ads `7413823208966864912`, con el conector oficial `TikTok for Business`. Todo se anuncia desde la cuenta `@instituto_stpol`, para las tres marcas.
 - Solo formularios. Mismas reglas, límites, topes y reemplazos que en Meta, pero con tareas propias y documentos en `Registro de tareas / TikTok`. Lo de una plataforma no se mezcla con la otra.
 - Usa las mismas configuraciones de formulario y los mismos flyers de Drive. Cada configuración tiene una sección **TikTok** con textos cortos (hasta 100 caracteres, sin emojis ni número: el número ya va en el flyer).
-- Los flyers van como carrusel con música que recomienda TikTok.
+- Cada campaña lleva un anuncio: un carrusel de 2 flyers, con música que recomienda TikTok.
 - Los formularios de TikTok son distintos de los de Meta: van en la sección "Formularios de TikTok" de cada ficha de marca.
 - Nombre de campaña: `Marca-TikTok-AAAAMMDD-grupo-NN`.
 - Decidido el 2026-12-21: anuncios solo en TikTok (sin Pangle), sin creatividades hechas por IA, con mejora de calidad y tamaño de imagen, sin traducción ni doblaje, con comentarios, y botones "Registrarse" y "Más información".
-- Primera campaña: `Stpol-TikTok-20261221-general-01` (2026-12-21). Los demás grupos esperan su formulario de TikTok.
+- Primera campaña: `Stpol-TikTok-20261221-general-01` (2026-12-21). Solo los grupos `convalidacion` (Stpol y SantaFe) esperan todavía su formulario de TikTok.
 - La música del carrusel sale de la biblioteca comercial de TikTok, con licencia para anuncios dentro de TikTok. Nunca se sube música propia.
 - Las tareas de TikTok corren en la nube desde el 2026-12-21 y leen GitHub: cada cambio del repositorio debe subirse a GitHub antes de que las tareas lo usen. Son nueve: cuatro de revisión de costos y cuatro de reemplazo, que juntas corren cada 45 minutos (con Sonnet), y la verificación de conexión a las 8:05 (con Haiku). Se ven y se pausan en claude.ai/code/routines.
 
@@ -159,9 +160,7 @@ Cada configuración solo guarda su oferta, título, texto y lo que la diferencia
 CAMPAÑA    Stpol-Carlos-20261203-general-01        → marca, asesor, fecha, grupo y número
 └── CONJUNTO    ... - general                      → público, S/30 diarios y WhatsApp de Carlos
     ├── AD01 - ID del flyer 1
-    ├── AD02 - ID del flyer 2
-    ├── AD03 - ID del flyer 3
-    └── AD04 - ID del flyer 4                      → mismo texto y botón, distinto flyer (hasta 4)
+    └── AD02 - ID del flyer 2                      → mismo texto y botón, distinto flyer (hasta 2)
 ```
 
 - `AD01` significa Anuncio número 01.
@@ -174,7 +173,7 @@ En las configuraciones de **formulario** no hay asesores: se crea una sola campa
 ```
 CAMPAÑA    Stpol-Formulario-20261204-convalidacion-01   → marca, "Formulario", fecha, grupo y número
 └── CONJUNTO    ... - convalidacion-formulario          → público
-    ├── AD01 … AD04 - ID del flyer                      → botón que abre el formulario del grupo
+    ├── AD01 y AD02 - ID del flyer                      → botón que abre el formulario del grupo
 ```
 
 El texto lleva el número de la marca: 976 344 774 en certificaciones, convalidaciones y UGEL; 987 289 910 en Stpol; 941 493 113 en SantaFe; 941 092 442 en Cintdel.
@@ -187,7 +186,7 @@ El texto lleva el número de la marca: 976 344 774 en certificaciones, convalida
 - **Ordenar:** los nombres muestran marca, asesor, fecha y grupo.
 - **Comparar:** resultados por asesor, grupo y flyer.
 - **Controlar el gasto:** nada se activa sin tu aprobación.
-- **Detectar problemas:** números que no son del asesor, precios que no coinciden, ofertas por aclarar.
+- **Detectar problemas:** números que no son del asesor y ofertas por aclarar en los textos.
 - **Prepararse para la nube:** las instrucciones están listas para subir a GitHub.
 
 ## Lo que todavía no está probado (2026-12-03)

@@ -39,7 +39,7 @@ Segmentación (Advantage+ va dentro, en `targeting_automation`). Si la configura
 ```
 
 ## Anuncios
-Un anuncio por pieza, hasta 4 (ver la skill `crear-campana`). Todos con el mismo título, texto y botón.
+Un anuncio por pieza, hasta 2 (ver la skill `crear-campana`). Todos con el mismo título, texto y botón.
 
 | Campo | Valor |
 |---|---|

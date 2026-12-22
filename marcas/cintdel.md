@@ -45,9 +45,9 @@ Formularios instantáneos de la cuenta de TikTok (`CLAUDE.md`). Son distintos de
 
 | Formulario | ID | Grupos | Estado |
 |---|---|---|---|
-| POR COMPLETAR | | general | POR COMPLETAR |
+| SYSTEM-CINTDEL_VIRTUAL_GENERAL_TIKTOK_001 | `7721853894980239634` | general | ACTIVO |
 
-Lo entregará la persona usuaria (2026-12-21).
+Confirmado por la persona usuaria el 2026-12-22.
 
 ## 5. Cursos
 Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.
