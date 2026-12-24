@@ -108,7 +108,7 @@ Cómo funciona, revisando cada 30 minutos con los datos de hoy (hora de Lima):
 Las configuraciones de formulario se sacan de las configuraciones de WhatsApp de los asesores (decisión del 2026-12-07).
 
 ## TikTok
-Desde el 2026-12-21 (decisión de la persona usuaria) se trabaja también en la cuenta de TikTok de `CLAUDE.md`, solo con campañas de formulario, para todas las marcas y desde la misma cuenta de TikTok. Todo lo de esta página vale igual para TikTok: las aprobaciones, las ofertas y el **Presupuesto automático (formularios)** completo, con los mismos umbrales, montos, topes, fases, escalera, piso, cierre del día anterior y reemplazo.
+Desde el 2026-12-21 (decisión de la persona usuaria) se trabaja también en la cuenta de TikTok de `CLAUDE.md`, solo con campañas de formulario, para todas las marcas y desde la misma cuenta de TikTok. Todo lo de esta página vale igual para TikTok: las aprobaciones, las ofertas y el **Presupuesto automático (formularios)** completo, con los mismos umbrales, montos, topes, fases, escalera, piso, cierre del día anterior y reemplazo, salvo lo que se indica abajo.
 
 Cada plataforma va por separado:
 - Tareas propias: skills `tiktok-revisar-costos` (revisión) y `tiktok-reemplazar-campana` (reemplazo), y sus documentos en `Registro de tareas / TikTok` (IDs en `CLAUDE.md`). Las tareas de Meta no tocan TikTok, ni al revés.
@@ -119,6 +119,7 @@ Lo que cambia por cómo funciona TikTok:
 - **Campaña de formulario:** objetivo `LEAD_GENERATION`. Formularios = métrica `conversion` del reporte de TikTok.
 - **Marca:** sale del nombre de la campaña; si no se reconoce, del nombre de su grupo de anuncios (las campañas del equipo en TikTok pueden llevar la marca solo ahí). Si tampoco, no se toca y se informa.
 - **Nivel del presupuesto (punto 11):** en el grupo de anuncios (estándar de TikTok). Si una campaña del equipo tiene el presupuesto en la campaña, se cambia ahí. La pausa es de la campaña completa (estado `DISABLE`).
+- **Sin formularios desde la creación** (decisión del 2026-12-24, solo TikTok): además de los S/10 del día, se pausa y se crea un reemplazo cuando la campaña suma S/10 o más **desde que se creó** (hoy incluido) sin ningún formulario en todo ese tiempo, en cualquier revisión y fase, aunque hoy haya gastado menos. Así el conteo no vuelve a cero a medianoche. En cuanto la campaña tiene su primer formulario, este punto ya no se aplica y valen los demás topes.
 - **Mínimo de TikTok (punto 4c):** si un presupuesto calculado queda por debajo del mínimo diario que acepta TikTok, se usa ese mínimo y se informa.
 - **Presupuesto diario dinámico:** TikTok puede gastar hasta un 25 % más que el presupuesto en un día. No cambia las reglas: se juzga con lo gastado de verdad.
 - **Horario de las tareas** (decisión del 2026-12-21): revisión cada 45 minutos y no cada 30 (por ejemplo 7:02, 7:47, 8:32, 9:17 de Lima), y reemplazo 11 minutos después de cada revisión. Son cuatro tareas de cada tipo, porque una tarea en la nube corre como mucho una vez por hora. Los minutos (:02, :17, :32, :47 y :13, :28, :43, :58) no coinciden con los de Meta (:00/:30 y :10/:40). Con menos revisiones al día, una campaña buena sube más despacio, porque las reglas no cambian.

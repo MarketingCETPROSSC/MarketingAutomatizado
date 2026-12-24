@@ -138,6 +138,7 @@ Cada configuración solo guarda su oferta, título, texto y lo que la diferencia
 
 - Cuenta de TikTok Ads `7413823208966864912`, con el conector oficial `TikTok for Business`. Todo se anuncia desde la cuenta `@instituto_stpol`, para las tres marcas.
 - Solo formularios. Mismas reglas, límites, topes y reemplazos que en Meta, pero con tareas propias y documentos en `Registro de tareas / TikTok`. Lo de una plataforma no se mezcla con la otra.
+- Solo en TikTok (desde el 2026-12-24): los S/10 sin ningún formulario se cuentan también desde que se creó la campaña, no solo en el día. Si gastó S/5 ayer y S/5 hoy sin resultados, se pausa y se reemplaza.
 - Usa las mismas configuraciones de formulario y los mismos flyers de Drive. Cada configuración tiene una sección **TikTok** con textos cortos (hasta 100 caracteres, sin emojis ni número: el número ya va en el flyer).
 - Cada campaña lleva un anuncio: un carrusel de 2 flyers, con música que recomienda TikTok.
 - Los formularios de TikTok son distintos de los de Meta: van en la sección "Formularios de TikTok" de cada ficha de marca.

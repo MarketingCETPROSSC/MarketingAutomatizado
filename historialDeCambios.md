@@ -11,6 +11,11 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-24 09:14 — TikTok: S/10 sin formularios desde la creación
+
+**Modificado** (decisión de la persona usuaria)
+- `reglas/aprobacion-y-gasto.md` (sección TikTok), skill `tiktok-revisar-costos` y `paraElUsuario.md`: una campaña de TikTok se pausa y se reemplaza cuando suma S/10 o más sin ningún formulario desde que se creó, y no solo en el día. Motivo: el conteo volvía a cero a medianoche y una campaña podía seguir activa con más de S/10 gastados y ningún resultado. Se mantiene la pausa por S/10 en el día. Meta no cambia.
+
 ## 2026-12-22 11:18 — Revisión completa de piezas, solo a pedido
 
 **Nuevo**
