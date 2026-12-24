@@ -11,6 +11,29 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-24 13:23 — TikTok: techo de S/45 por campaña
+
+**Nuevo** (decisión de la persona usuaria; Meta no cambia)
+- `reglas/aprobacion-y-gasto.md` (sección TikTok) y skill `tiktok-revisar-costos`: la revisión nunca sube una campaña de TikTok por encima de S/45 al día, ni con +S/25, +S/50 ni con el piso. Las que ya tenían más no se bajan por el techo, pero tampoco suben. Las bajadas, topes y pausas no cambian. Una campaña buena frenada por el techo se anota como `TECHO`, para que la persona usuaria decida si le da más.
+- Motivo: desde S/45 una campaña puede gastar S/10 entre dos revisiones, y sin techo subía S/50 cada vez sin límite. En una simulación de una semana, sin techo una campaña llegó a gastar S/192 en un día (supuesto prudente); con techo de S/45, S/47. Se comparó con un techo de S/100: casi los mismos leads y el doble de riesgo.
+- `paraElUsuario.md`: lo mismo, explicado.
+
+**Pendiente**
+- Después de una o dos semanas con S/45 funcionando, decidir si el techo sube a S/100. En ese caso, extender también la bajada en dos pasos, que hoy solo actúa desde S/45.
+
+## 2026-12-24 12:00 — TikTok: primera subida de presupuesto y bajada en dos pasos
+
+**Nuevo** (decisión de la persona usuaria; Meta no cambia; corregido el mismo día, antes de subirlo a GitHub)
+- `reglas/aprobacion-y-gasto.md` (sección TikTok) y skill `tiktok-revisar-costos`:
+  - **Primera subida:** de S/20 a S/45 si, desde que se creó, la campaña gastó S/10 o más, tiene 5 formularios o más y costo dentro del límite, y si hoy gastó S/5 o más con costo dentro del límite. No pide S/20 en el día ni S/10 de gasto nuevo.
+  - **Bajada desde S/45, en dos pasos:** con S/20 o más gastados hoy y costo entre el límite y el corte, ese día baja a lo gastado + S/10 y al día siguiente vuelve a S/20, sin escalera ni piso.
+  - Motivo: con S/20 repartidos en el día, ninguna campaña buena juntaba S/10 entre dos revisiones, así que no subía. `Stpol-TikTok-20261222-general-03` cerró el 22 con S/20.09 a S/0.96 por formulario y siguió en S/20. El control de hoy evita subir en un mal día: el 24, `Stpol-TikTok-20261222-general-02` tenía S/0.92 acumulado, pero S/2.24 ese día.
+- Skill `tiktok-revisar-costos`, "Estado anterior": si una campaña del sistema falta en la tabla, su estado se deduce por su presupuesto (S/45: ya subió; entre S/20 y S/45: estaba en la bajada). Motivo: el 24 a las 10:02 faltó `Stpol-TikTok-20261222-general-02`; si le pasa a una en S/45, la tarea olvidaría que subió y no la bajaría.
+- `paraElUsuario.md`: lo mismo, explicado.
+
+**Pendiente**
+- En Meta la regla es la misma de antes y tiene el mismo problema (el 2026-12-15 hubo campañas buenas con más de S/20 que no subieron). No se cambia hasta que la persona usuaria lo decida.
+
 ## 2026-12-24 10:36 — TikTok: los reemplazos cuentan todas las piezas de la carpeta
 
 **Modificado**
