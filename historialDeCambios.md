@@ -11,6 +11,11 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-24 10:12 — TikTok: las tareas de reemplazo pueden subir videos nuevos
+
+**Modificado** (decisión de la persona usuaria)
+- Las cuatro tareas `tiktok-reemplazar-campana` de la nube: ahora pueden subir a TikTok los videos nuevos de la carpeta del grupo en Drive y obtener su portada (`file_video_ad_upload`, `file_video_ad_info_get`, `file_video_ad_search` y `file_video_suggestcover_get`). Horario, modelo y demás límites no cambian. Resuelve el pendiente de la entrada de las 09:31.
+
 ## 2026-12-24 09:31 — TikTok: 3 anuncios por campaña, con videos, y nuevo número de campañas
 
 **Modificado** (decisión de la persona usuaria; Meta no cambia)
