@@ -97,5 +97,5 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 - [ ] Documento que recibe el alumno en los cursos
 - [ ] Autorización del nombre que se ve en un diploma de una pieza de convalidación
 - [ ] Nombre completo de Carlos
-- [ ] Los flyers de `convalidacion` imprimen 902 463 838 (celular de Mayra, asesora de SantaFe), no el número de la marca 976 344 774: comprobado en 4 de los 10 actuales el 2026-12-24. Los 10 son cuadrados y TikTok no los acepta. Falta comprobar el número en sus 3 videos
+- [ ] Los flyers de `convalidacion` imprimen 902 463 838 (celular de Mayra, asesora de SantaFe), no el número de la marca 976 344 774: comprobado en 4 de los 10 actuales el 2026-12-24. Los 10 son cuadrados y TikTok no los acepta
 - [ ] Logo

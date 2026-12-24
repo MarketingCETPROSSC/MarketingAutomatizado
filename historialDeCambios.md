@@ -11,6 +11,11 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-24 10:36 — TikTok: los reemplazos cuentan todas las piezas de la carpeta
+
+**Modificado**
+- Skill `tiktok-reemplazar-campana`: en cada ejecución y reintento se cuentan de nuevo todos los videos y flyers de la carpeta, no solo los nuevos. Motivo: a las 10:13 la tarea no creó las 2 campañas de SantaFe `certificacion` porque solo buscó archivos nuevos, aunque había 5 videos.
+
 ## 2026-12-24 10:31 — TikTok: formularios de convalidación
 
 **Modificado** (IDs entregados por la persona usuaria; los dos comprobados como publicados en la cuenta de TikTok)
