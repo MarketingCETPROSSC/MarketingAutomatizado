@@ -116,11 +116,11 @@ En resumen, revisando cada 30 minutos:
 - **Las tareas no revisan el contenido de los flyers ni de los videos** (desde el 2026-12-22): publican lo que hay en la carpeta, primero lo más reciente y distinto. Antes de subir una pieza, comprueba precio, número, marca y grupo. Si quieres que Claude las revise, pídelo (por ejemplo, "revisa los videos de Stpol general"): usa [revision-completa-de-piezas.md](reglas/revision-completa-de-piezas.md) solo para ese pedido.
 - Los flyers pueden mostrar nombres de personas y certificados de la marca con nombre. No pueden mostrar DNI ni otros documentos de identidad, números de documento, direcciones ni firmas. La persona usuaria confirmó que las personas que aparecen en las piezas actuales cuentan con autorización documentada y privada; para piezas nuevas, compruébala antes de subirlas.
 - Sin topes de presupuesto: el control lo hace el costo por resultado.
-- Tres campañas por grupo (Stpol general: cinco), con flyers y textos distintos, compitiendo entre ellas.
+- Tres campañas por grupo (Stpol general: cinco), con flyers y textos distintos, compitiendo entre ellas. En TikTok el número es otro: ver la sección TikTok.
 
 Funciona desde el 2026-12-07. La pausa automática de WhatsApp está suspendida.
 
-Cada campaña lleva 2 flyers (desde el 2026-12-22; antes, hasta 4): los más recientes del grupo; si solo hay uno, ese. En Facebook son 2 anuncios, uno por flyer; en TikTok, un solo anuncio con los 2 flyers en carrusel. Las campañas de formulario de un mismo grupo llevan flyers distintos: con 3 campañas se necesitan 6 flyers, y con 5 (Stpol general), 10, más algunos de reserva para los reemplazos. Los videos solo se usan cuando tú lo indicas. En campañas de asesor, los mismos flyers se repiten en las de todos los asesores y en otros días.
+Cada campaña lleva 2 flyers (desde el 2026-12-22; antes, hasta 4): los más recientes del grupo; si solo hay uno, ese. En Facebook son 2 anuncios, uno por flyer; en TikTok son 3 anuncios (ver la sección TikTok). Las campañas de formulario de un mismo grupo llevan flyers distintos: con 3 campañas se necesitan 6 flyers, y con 5 (Stpol general), 10, más algunos de reserva para los reemplazos. En Facebook, los videos solo se usan cuando tú lo indicas. En campañas de asesor, los mismos flyers se repiten en las de todos los asesores y en otros días.
 
 Cada configuración solo guarda su oferta, título, texto y lo que la diferencia del estándar (por ejemplo, otra segmentación). Lo común (objetivo, presupuesto, botón, página) está en `estandar-asesor.md` o `estandar-formulario.md`: si cambias algo ahí, cambia para todas las marcas.
 
@@ -139,8 +139,10 @@ Cada configuración solo guarda su oferta, título, texto y lo que la diferencia
 - Cuenta de TikTok Ads `7413823208966864912`, con el conector oficial `TikTok for Business`. Todo se anuncia desde la cuenta `@instituto_stpol`, para las tres marcas.
 - Solo formularios. Mismas reglas, límites, topes y reemplazos que en Meta, pero con tareas propias y documentos en `Registro de tareas / TikTok`. Lo de una plataforma no se mezcla con la otra.
 - Solo en TikTok (desde el 2026-12-24): los S/10 sin ningún formulario se cuentan también desde que se creó la campaña, no solo en el día. Si gastó S/5 ayer y S/5 hoy sin resultados, se pausa y se reemplaza.
-- Usa las mismas configuraciones de formulario y los mismos flyers de Drive. Cada configuración tiene una sección **TikTok** con textos cortos (hasta 100 caracteres, sin emojis ni número: el número ya va en el flyer).
-- Cada campaña lleva un anuncio: un carrusel de 2 flyers, con música que recomienda TikTok.
+- Usa las mismas configuraciones de formulario y las mismas piezas de Drive. Cada configuración tiene una sección **TikTok** con textos cortos (hasta 100 caracteres, sin emojis ni número: el número ya va en el flyer).
+- Campañas por grupo (desde el 2026-12-24): 4 en Stpol general, Stpol presencial y SantaFe titulación; 2 en SantaFe certificación, Cintdel general y los demás. Si un grupo tiene de más, no se apagan: las que se pausen no se reemplazan hasta quedar en su número.
+- Cada campaña nueva lleva 3 anuncios (desde el 2026-12-24): 2 videos y 1 carrusel de 2 flyers, con música que recomienda TikTok. Si no hay videos, son carruseles; si no hay flyers que sirvan, son videos. Si las piezas no alcanzan, se repiten entre campañas. Los reemplazos también usan los videos de la carpeta, sin que lo pidas.
+- **Sube flyers verticales** (por ejemplo, 1080x1920): TikTok rechaza los cuadrados. Un grupo sin videos y solo con flyers cuadrados no puede tener campañas.
 - Los formularios de TikTok son distintos de los de Meta: van en la sección "Formularios de TikTok" de cada ficha de marca.
 - Nombre de campaña: `Marca-TikTok-AAAAMMDD-grupo-NN`.
 - Decidido el 2026-12-21: anuncios solo en TikTok (sin Pangle), sin creatividades hechas por IA, con mejora de calidad y tamaño de imagen, sin traducción ni doblaje, con comentarios, y botones "Registrarse" y "Más información".

@@ -14,7 +14,7 @@ Solo la cuenta de TikTok de `CLAUDE.md`, con el conector `TikTok for Business`. 
 ## 1. Traer los datos del día
 - Fecha y hora de hoy en hora de Lima (la cuenta de TikTok también usa `America/Lima`).
 - **Campañas activas:**
-  - `smart_plus_campaign_get` con `filtering.effective_statuses: ["ACTIVE"]`, `include_effective_status: true`, `page_size: 1000`; campos `campaign_id`, `campaign_name`, `objective_type`, `budget_optimize_on`, `budget`, `operation_status`, `create_time`.
+  - `smart_plus_campaign_get` con `filtering.effective_statuses: ["ACTIVE", "PARTIAL_DELIVERY"]`, `include_effective_status: true`, `page_size: 1000`; campos `campaign_id`, `campaign_name`, `objective_type`, `budget_optimize_on`, `budget`, `operation_status`, `create_time`. `PARTIAL_DELIVERY` es una campaña que gasta con solo una parte de sus anuncios aprobada: se juzga igual que las demás.
   - Las campañas que no son Smart+ (si el equipo crea alguna): `campaign_get` vía `tool_execute`, y quedarse con las de `operation_status: ENABLE` que estén entregando.
   - Recorrer todas las páginas (`page_info.total_page`).
 - **Grupos de anuncios:** `smart_plus_adgroup_get` con `filtering.campaign_ids` = las campañas activas; campos `campaign_id`, `adgroup_id`, `adgroup_name`, `budget`, `budget_mode`, `operation_status`, `effective_status`, `optimization_goal`.

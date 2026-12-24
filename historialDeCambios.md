@@ -11,6 +11,19 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-24 09:31 — TikTok: 3 anuncios por campaña, con videos, y nuevo número de campañas
+
+**Modificado** (decisión de la persona usuaria; Meta no cambia)
+- `reglas/aprobacion-y-gasto.md` (sección TikTok): 4 campañas por grupo en Stpol `general`, Stpol `presencial` y SantaFe `titulacion`; 2 en SantaFe `certificacion`, Cintdel `general` y los demás. Cada campaña nueva lleva 3 anuncios: 2 videos y 1 carrusel de 2 flyers, completando con lo que haya. Los videos ya no necesitan un pedido.
+- `config/estandar-tiktok-formulario.md` y skill `tiktok-crear-campana`: cómo se sube o reutiliza un video y su portada, los 3 anuncios en un solo `creative_list` y las piezas preparadas antes de crear la campaña. Motivo: quedaron tres campañas sin anuncio porque TikTok rechazó los flyers cuadrados después de crearlas.
+- Skill `tiktok-reemplazar-campana`: usa videos y no pasa del número del grupo (`NO CREADO - GRUPO COMPLETO`). Una campaña en pausa o sin anuncio ya no cuenta como reemplazo hecho. Motivo: SantaFe `certificacion` se quedó sin campañas porque sus flyers son cuadrados y el reemplazo no podía usar sus videos.
+- Skill `tiktok-revisar-costos`: también revisa las campañas en `PARTIAL_DELIVERY` (solo una parte de sus anuncios aprobada). `Stpol-TikTok-20261222-general-02` gastaba sin control de costos por ese motivo, y con 3 anuncios puede pasar más veces.
+- `paraElUsuario.md` y skill `cambios-proyecto`: lo mismo, explicado y ubicado.
+
+**Pendiente**
+- Las tareas de reemplazo en la nube no tienen permiso para subir videos nuevos; sí pueden reutilizar los ya subidos a TikTok.
+- Cintdel `general` no tiene videos ni flyers verticales.
+
 ## 2026-12-24 09:14 — TikTok: S/10 sin formularios desde la creación
 
 **Modificado** (decisión de la persona usuaria)

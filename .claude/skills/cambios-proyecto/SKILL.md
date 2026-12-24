@@ -49,6 +49,7 @@ Conceptos que se repiten en varios archivos y deben cambiar juntos:
 | Autorizaciones (UGEL, Ministerio, R.D.R.) | Ficha, sección 1 | Regla 4, textos de configuraciones |
 | Valores comunes de campaña | `config/estandar-*.md` | "Excepciones al estándar" de cada configuración, `plantillas/config-campana.md` |
 | Cantidad y uso de piezas | Skill `crear-campana` | `reglas/revision-antes-de-publicar.md` ("Piezas"), estándares, `paraElUsuario.md` |
+| Campañas por grupo y anuncios por campaña en TikTok | `reglas/aprobacion-y-gasto.md`, sección TikTok | `config/estandar-tiktok-formulario.md`, skills `tiktok-crear-campana` y `tiktok-reemplazar-campana`, `paraElUsuario.md` |
 | Aprobaciones y gasto | `reglas/aprobacion-y-gasto.md` | Skills, `paraElUsuario.md` |
 | Límites de costo y pausa automática | `reglas/aprobacion-y-gasto.md` | Skills `revisar-costos` y `reporte-diario`, `paraElUsuario.md` |
 | Cuenta publicitaria y conector de Meta | `CLAUDE.md`, "Dónde está cada cosa" | Skills `crear-campana`, `revisar-costos` y `reporte-diario`, `plantillas/config-campana.md`, `reglas/aprobacion-y-gasto.md` |
