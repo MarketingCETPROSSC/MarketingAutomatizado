@@ -55,9 +55,9 @@ Formularios instantáneos de la cuenta de TikTok (`CLAUDE.md`). Son distintos de
 |---|---|---|---|
 | SYSTEM-SANTAFE_TITULACION_GENERAL_TIKTOK_001 | `7721875890140987666` | titulacion | ACTIVO |
 | SYSTEM-SANTAFE_FC_GENERAL_TIKTOK_001 | `7721863753251291399` | certificacion | ACTIVO |
-| POR COMPLETAR | | convalidacion | POR COMPLETAR |
+| SYSTEM-SANTAFE_CONVALIDACION_GENERAL_TIKTOK_001 | `7722302236134768917` | convalidacion | ACTIVO |
 
-Los de `titulacion` y `certificacion` los confirmó la persona usuaria el 2026-12-22. Falta el de `convalidacion`.
+Los de `titulacion` y `certificacion` los confirmó la persona usuaria el 2026-12-22. El de `convalidacion`, el 2026-12-24.
 
 ## 5. Cursos
 Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.

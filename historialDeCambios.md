@@ -11,6 +11,13 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-24 10:31 — TikTok: formularios de convalidación
+
+**Modificado** (IDs entregados por la persona usuaria; los dos comprobados como publicados en la cuenta de TikTok)
+- `marcas/stpol.md` y `marcas/santa-fe.md`: formulario de TikTok `ACTIVO` para `convalidacion`. Los siete grupos ya tienen el suyo.
+- `marcas/stpol.md`, pendientes: los flyers actuales de `convalidacion` siguen con el celular de Mayra.
+- `paraElUsuario.md`: ya no dice que falten formularios.
+
 ## 2026-12-24 10:12 — TikTok: las tareas de reemplazo pueden subir videos nuevos
 
 **Modificado** (decisión de la persona usuaria)

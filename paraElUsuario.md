@@ -146,7 +146,7 @@ Cada configuración solo guarda su oferta, título, texto y lo que la diferencia
 - Los formularios de TikTok son distintos de los de Meta: van en la sección "Formularios de TikTok" de cada ficha de marca.
 - Nombre de campaña: `Marca-TikTok-AAAAMMDD-grupo-NN`.
 - Decidido el 2026-12-21: anuncios solo en TikTok (sin Pangle), sin creatividades hechas por IA, con mejora de calidad y tamaño de imagen, sin traducción ni doblaje, con comentarios, y botones "Registrarse" y "Más información".
-- Primera campaña: `Stpol-TikTok-20261221-general-01` (2026-12-21). Solo los grupos `convalidacion` (Stpol y SantaFe) esperan todavía su formulario de TikTok.
+- Primera campaña: `Stpol-TikTok-20261221-general-01` (2026-12-21). Los siete grupos ya tienen su formulario de TikTok (los de `convalidacion`, desde el 2026-12-24).
 - La música del carrusel sale de la biblioteca comercial de TikTok, con licencia para anuncios dentro de TikTok. Nunca se sube música propia.
 - Las tareas de TikTok corren en la nube desde el 2026-12-21 y leen GitHub: cada cambio del repositorio debe subirse a GitHub antes de que las tareas lo usen. Son nueve: cuatro de revisión de costos y cuatro de reemplazo, que juntas corren cada 45 minutos (con Sonnet), y la verificación de conexión a las 8:05 (con Haiku). Se ven y se pausan en claude.ai/code/routines.
 

@@ -52,8 +52,9 @@ Formularios instantáneos de la cuenta de TikTok (`CLAUDE.md`). Son distintos de
 |---|---|---|---|
 | SYSTEM-STPOL_VIRTUAL_GENERAL_TIKTOK_001 | `7720425254132351252` | general | ACTIVO |
 | SYSTEM-STPOL_PRESENCIAL_GENERAL_TIKTOK_001 | `7721791617199472914` | presencial | ACTIVO |
+| SYSTEM-STPOL_CONVALIDACION_GENERAL_TIKTOK_001 | `7722476830485430529` | convalidacion | ACTIVO |
 
-El de `general` lo confirmó la persona usuaria el 2026-12-21; es también el de la campaña de TikTok que ya funcionaba (`STPOL GENERAL - 01`). El de `presencial`, el 2026-12-22. Falta el de `convalidacion`.
+El de `general` lo confirmó la persona usuaria el 2026-12-21; es también el de la campaña de TikTok que ya funcionaba (`STPOL GENERAL - 01`). El de `presencial`, el 2026-12-22. El de `convalidacion`, el 2026-12-24.
 
 ## 5. Cursos
 Estado: `VIGENTE`, `POR VERIFICAR` o `NO DISPONIBLE`. Los precios y beneficios van en la configuración de cada campaña.
@@ -96,5 +97,5 @@ Cada subcarpeta es un grupo y se llama igual que el grupo. Para un grupo nuevo b
 - [ ] Documento que recibe el alumno en los cursos
 - [ ] Autorización del nombre que se ve en un diploma de una pieza de convalidación
 - [ ] Nombre completo de Carlos
-- [ ] El flyer de `convalidacion` del 2026-12-03 imprime 902 463 838 (celular de Mayra, asesora de SantaFe), no el número de la marca 976 344 774
+- [ ] Los flyers de `convalidacion` imprimen 902 463 838 (celular de Mayra, asesora de SantaFe), no el número de la marca 976 344 774: comprobado en 4 de los 10 actuales el 2026-12-24. Los 10 son cuadrados y TikTok no los acepta. Falta comprobar el número en sus 3 videos
 - [ ] Logo
