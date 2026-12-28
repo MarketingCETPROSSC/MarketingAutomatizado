@@ -29,6 +29,8 @@ Lo creado queda en `DISABLE` (no gasta) hasta el último paso.
 9. **Crear**, en este orden, cada paso con `operation_status: DISABLE`:
    - Campaña con `smart_plus_campaign_create` (estándar, sección Campaña).
    - Grupo de anuncios con `smart_plus_adgroup_create`: estándar, segmentación de la configuración si la trae, `schedule_start_time` = ahora en UTC (`AAAA-MM-DD HH:MM:SS`).
+     - Sacar la hora con `date -u '+%Y-%m-%d %H:%M:%S'` justo antes de crear cada grupo. No usar la hora de Lima ni la que aparece en los `request_id` de TikTok, que va 8 horas adelantada.
+     - Después de crearlo, leerlo con `smart_plus_adgroup_get` (`create_time` y `schedule_start_time`, las dos en UTC). El inicio no puede ser más de 10 minutos posterior a la creación. Si lo es, corregirlo antes de activar con `smart_plus_adgroup_update`, solo `schedule_start_time`, a 20 minutos desde ahora en UTC (TikTok no acepta menos de 15). Las tareas programadas no tienen permiso para ese cambio. Si no se puede, activar igual y anotar `INICIO TARDE | campaña | hora de inicio en Lima`.
    - Anuncios con una sola llamada a `smart_plus_ad_create`: `ad_text_list` con los textos; `page_list: [{page_id}]` con el formulario; `ad_configuration` con `call_to_action_id`, `creative_auto_add_toggle` y `creative_auto_enhancement_strategy_list` del estándar; y `creative_list` con los 3 anuncios, cada uno en su `creative_info` con `identity_type`/`identity_id` del estándar:
      - video: `ad_format: SINGLE_VIDEO`, `video_info: {video_id, file_name: "<campaña> - ADnn - <ID de Drive>"}` e `image_info: [{web_uri: <portada>}]`;
      - carrusel: `ad_format: CAROUSEL_ADS`, `image_info: [{web_uri: <image_id>}, …]`, `music_info.music_id` y `material_name: ADnn <ID de Drive> | <ID de Drive>`.

@@ -9,16 +9,19 @@ Es la versión TikTok de la skill `revisar-costos`. Las reglas están solo en `r
 
 Solo la cuenta de TikTok de `CLAUDE.md`, con el conector `TikTok for Business`. No toca Meta.
 
-**Qué revisa:** todas las campañas activas de formulario (objetivo `LEAD_GENERATION`) de la cuenta, del sistema (`Marca-TikTok-AAAAMMDD-grupo-NN`) y del equipo. Nunca lee los formularios recibidos (`lead_get` ni similares): solo cuenta cuántos hay.
+**Qué revisa:** todas las campañas activas de formulario (objetivo `LEAD_GENERATION`) de la cuenta, es decir, las encendidas (`ENABLE`), gasten o no (regla, sección TikTok, "Campaña activa"), del sistema (`Marca-TikTok-AAAAMMDD-grupo-NN`) y del equipo. Nunca lee los formularios recibidos (`lead_get` ni similares): solo cuenta cuántos hay.
 
 ## 1. Traer los datos del día
 - Fecha y hora de hoy en hora de Lima (la cuenta de TikTok también usa `America/Lima`).
-- **Campañas activas:**
-  - `smart_plus_campaign_get` con `filtering.effective_statuses: ["ACTIVE", "PARTIAL_DELIVERY"]`, `include_effective_status: true`, `page_size: 1000`; campos `campaign_id`, `campaign_name`, `objective_type`, `budget_optimize_on`, `budget`, `operation_status`, `create_time`. `PARTIAL_DELIVERY` es una campaña que gasta con solo una parte de sus anuncios aprobada: se juzga igual que las demás.
-  - Las campañas que no son Smart+ (si el equipo crea alguna): `campaign_get` vía `tool_execute`, y quedarse con las de `operation_status: ENABLE` que estén entregando.
+- **Campañas activas** (todas las encendidas):
+  - `smart_plus_campaign_get` con `filtering.effective_statuses: ["ACTIVE", "PARTIAL_DELIVERY", "NOT_DELIVERED", "UNDER_REVIEW", "SCHEDULED"]`, `include_effective_status: true`, `page_size: 1000`; campos `campaign_id`, `campaign_name`, `objective_type`, `budget_optimize_on`, `budget`, `operation_status`, `create_time`. Quedarse con todas las de `operation_status: ENABLE`. No filtrar solo por `ACTIVE`: cuando la cuenta se para, TikTok pasa las campañas a `NOT_DELIVERED` y parecería que no hay ninguna. `PARTIAL_DELIVERY` es una campaña que gasta con solo una parte de sus anuncios aprobada: se juzga igual que las demás.
+  - Las campañas que no son Smart+ (si el equipo crea alguna): `campaign_get` vía `tool_execute`, y quedarse con las de `operation_status: ENABLE` que no hayan venido ya en la consulta anterior (mismo `campaign_id`).
   - Recorrer todas las páginas (`page_info.total_page`).
+  - **Comparar con la tabla `ESTADO FORMULARIOS` anterior:** si una campaña de la tabla no vino, consultarla con `filtering.campaign_ids`. Si sigue en `ENABLE`, se revisa como las demás.
 - **Grupos de anuncios:** `smart_plus_adgroup_get` con `filtering.campaign_ids` = las campañas activas; campos `campaign_id`, `adgroup_id`, `adgroup_name`, `budget`, `budget_mode`, `operation_status`, `effective_status`, `optimization_goal`.
 - **Gasto y formularios de hoy:** `report_integrated_get` con `report_type: BASIC`, `data_level: AUCTION_CAMPAIGN`, `dimensions: ["campaign_id"]`, `metrics: ["campaign_name","objective_type","spend","conversion","cost_per_conversion"]`, `start_date` = `end_date` = hoy, `page_size: 1000`, y `filtering` con `campaign_ids` (hasta 100 por consulta).
+- **Gasto de la cuenta por hora:** `report_integrated_get` con `report_type: BASIC`, `data_level: AUCTION_ADVERTISER`, `dimensions: ["advertiser_id","stat_time_hour"]`, `metrics: ["spend"]` y `start_date` = `end_date` = hoy. Sumar la hora actual y la hora anterior completa. Entre las 00:00 y las 00:59, la hora anterior es la de las 23:00 de ayer: hacer una segunda consulta con la fecha de ayer.
+- **Cuenta sin entrega:** aplicar la regla (sección TikTok, "Cuenta sin entrega") con esa suma. Solo si se cumple, consultar `advertiser_info_get` (`status` y `balance`). Si no se cumple, no consultar ni mencionar el saldo. Si falla la consulta por hora, decirlo y no afirmar que la cuenta está parada.
 - Formularios = `conversion` (no `result`). Gasto = `spend`, en soles. Una campaña sin fila en el reporte tiene 0 de gasto y 0 formularios.
 - Identificar cada campaña por su `campaign_id`, nunca por su nombre.
 - Si una consulta falla o la cuenta no se puede consultar: no cambiar nada e informarlo.
@@ -31,7 +34,7 @@ Solo la cuenta de TikTok de `CLAUDE.md`, con el conector `TikTok for Business`. 
   - "CINTDEL" → Cintdel.
   - Si no hay ninguna o hay más de una, no tocarla e informar.
 - Costo por formulario = gasto / formularios, redondeado a 2 decimales.
-- **Presupuesto de la campaña:** si `budget_optimize_on` es `true`, está en la campaña (`budget`); si no, es la suma de los `budget` de sus grupos de anuncios activos.
+- **Presupuesto de la campaña:** si `budget_optimize_on` es `true`, está en la campaña (`budget`); si no, es la suma de los `budget` de sus grupos de anuncios encendidos (`operation_status: ENABLE`).
 
 ## 3. Presupuesto automático
 Igual que el paso 4 de la skill `revisar-costos` (cierre del día anterior, estado anterior, decisiones, piso, prioridad del costo acumulado), con estos cambios:
@@ -44,6 +47,11 @@ Igual que el paso 4 de la skill `revisar-costos` (cierre del día anterior, esta
   - **Paso 1, el mismo día:** si `subida_hecha` es `sí`, el presupuesto es S/45, gastó S/20 o más hoy y su costo de hoy es malo: presupuesto = gastado hoy + S/10 (máximo S/45), `CRECIMIENTO`, `escalon` = 0 y `subida_hecha` = `bajada AAAA-MM-DD` con la fecha de hoy, sin pedir S/10 nuevos y sin escalera ni piso. Anotar `BAJADA PASO 1 | id | nombre | antes → nuevo | gasto, formularios y costo de hoy | límite`. Con la fecha de hoy en esa columna, ese día no se sube ni se baja más y no se cuenta como mala; solo se aplican los topes y la pausa por sobre corte. Copiar el valor en las revisiones siguientes.
   - **Paso 2, el día siguiente:** si `subida_hecha` es `bajada` con una fecha anterior a hoy, antes de evaluar hoy: presupuesto a S/20, `PRUEBA`, `base` = 20, `escalon` = 0 y `subida_hecha` = `no`. No hacer la primera subida en esa misma revisión. Anotar `BAJADA PASO 2 | id | nombre | antes → 20`. Si TikTok rechaza el monto, anotar `PRESUPUESTO NO APLICADO`, dejar la columna como estaba y reintentar en la revisión siguiente.
 - **Estado anterior:** el documento de revisión más reciente en la subcarpeta `TikTok / Revisión de costos` (ID en `CLAUDE.md`), título que empieza con `Revisión TikTok ` o `RECONECTAR TIKTOK - Revisión`; no los de `Reemplazo`. Misma tabla `ESTADO FORMULARIOS` y mismas columnas. Una campaña que no está en la tabla: con más de un día desde `create_time` es `CRECIMIENTO` con escalón 0; si no, `PRUEBA`.
+  - **La tabla nunca se pierde:**
+    - Leer siempre el estado anterior antes de escribir el documento nuevo.
+    - Escribir una fila por cada campaña activa, cada una en su línea y con todas sus columnas, aunque sean 48 y ninguna haya gastado. Nunca dejarla vacía, agrupar varias en una línea ni escribir "ver el documento anterior".
+    - Una fila sale de la tabla solo cuando TikTok confirma que la campaña está en `DISABLE` o borrada. Que no haya venido en la consulta no basta.
+    - Si la tabla más reciente está vacía, agrupada o incompleta, buscar las filas que faltan en los documentos anteriores, del más reciente al más antiguo (hasta 15), y anotar `TABLA RECUPERADA | título del documento usado`. Lo que no aparezca sigue la regla de "no está en la tabla".
   - **Si falta en la tabla y ya había subido:** en una campaña del sistema (`Marca-TikTok-AAAAMMDD-grupo-NN`, que siempre empieza en S/20), deducir el estado por su presupuesto actual. Con S/45: `CRECIMIENTO`, `subida_hecha` = `sí`, `base` = 45, `escalon` = 0. Con más de S/20 y menos de S/45, estaba en la bajada: si hoy gastó menos de S/20, aplicar ahora el paso 2; si gastó S/20 o más, `subida_hecha` = `bajada AAAA-MM-DD` con la fecha de hoy, para que el paso 2 se haga mañana. Anotar `ESTADO RECUPERADO | id | nombre | presupuesto | estado`. No vale para las campañas del equipo, que pueden empezar con otro presupuesto.
 - **Techo de S/45 por campaña** (regla, sección TikTok): antes de aplicar cualquier aumento (+S/25, +S/50, piso o día nuevo), recortar el monto a S/45. Si el presupuesto actual ya es S/45 o más, no aumentarlo. Las bajadas, los topes y las pausas no cambian. Si una campaña buena no sube por el techo (gastó S/20 o más hoy y ya tiene S/45 o más), dejar su presupuesto igual, `escalon` = 0, y anotar `TECHO | id | nombre | presupuesto | gasto, formularios y costo de hoy`, sin contarlo como cambio: así la persona usuaria ve a cuáles podría darles más. Nunca pasar de S/45 aunque un documento anterior lo pida.
 - **Mínimo de TikTok:** si un presupuesto calculado queda por debajo del mínimo diario que acepta TikTok, usar el mínimo e informarlo. Si TikTok rechaza un monto por mínimo, leer el mínimo del mensaje de error y usarlo.
@@ -58,7 +66,7 @@ Igual que el paso 4 de la skill `revisar-costos` (cierre del día anterior, esta
 - Nunca usar `ENABLE`, ni borrar (`DELETE`), ni cambiar otros campos (segmentación, puja, horario, textos).
 
 ## 5. Informar
-Resumen breve: fecha y hora de Lima; lo pausado (nombre, marca, gasto, formularios, costo y límite); los cambios de presupuesto (de cuánto a cuánto y por qué); los reemplazos pendientes; lo no evaluado y por qué.
+Si la cuenta está sin entrega, el resumen empieza por eso. Resumen breve: fecha y hora de Lima; lo pausado (nombre, marca, gasto, formularios, costo y límite); los cambios de presupuesto (de cuánto a cuánto y por qué); los reemplazos pendientes; lo no evaluado y por qué.
 
 No modificar el repositorio.
 
@@ -66,10 +74,14 @@ No modificar el repositorio.
 En **cada** revisión, aunque no se haya cambiado nada o los datos hayan fallado:
 - Crear un documento nuevo con `create_file` en la subcarpeta `TikTok / Revisión de costos` (ID en `CLAUDE.md`), con `contentMimeType: text/plain`.
 - **Título:** `Revisión TikTok AAAA-MM-DD HH:MM - N pausadas - M cambios`, con la hora de Lima.
+- **Si la cuenta está sin entrega** (paso 1):
+  - título `Revisión TikTok AAAA-MM-DD HH:MM - CUENTA SIN ENTREGA - N pausadas - M cambios`;
+  - segunda línea del documento: `CUENTA SIN ENTREGA | campañas encendidas | gasto de la hora actual y la anterior | estado y saldo de la cuenta`, y debajo: "Revisar en TikTok Ads Manager el método de pago, el saldo y los avisos de la cuenta.";
+  - no afirmar la causa ni decir que hay que recargar: solo se sabe que no está gastando.
 - **Si falla la conexión con TikTok** (el conector no está, pide volver a conectarse, o da error de autorización o permisos):
   - título `RECONECTAR TIKTOK - Revisión AAAA-MM-DD HH:MM`;
   - el contenido explica el error e indica: "Volver a conectar en Claude: Conectores → TikTok for Business → Conectar.";
   - se copia la tabla de estado anterior sin cambios, si se pudo leer.
-- **Contenido:** igual que en `revisar-costos` (primera línea con fecha, hora y campañas activas recibidas; pausas; cambios; `REEMPLAZO PENDIENTE | id | nombre | marca | grupo si se reconoce`; `CIERRE DEL DÍA ANTERIOR: <fecha de ayer>`; "Sin cambios." si no hubo; tabla `ESTADO FORMULARIOS`; y al final "Reactivar requiere aprobación.").
+- **Contenido:** igual que en `revisar-costos` (primera línea con fecha, hora, campañas encendidas y cuántas de ellas están entregando, `ACTIVE` o `PARTIAL_DELIVERY`; pausas; cambios; `REEMPLAZO PENDIENTE | id | nombre | marca | grupo si se reconoce`; `CIERRE DEL DÍA ANTERIOR: <fecha de ayer>`; "Sin cambios." si no hubo; tabla `ESTADO FORMULARIOS` completa, como dice el paso 3; y al final "Reactivar requiere aprobación."). "Sin campañas de formulario activas" se escribe solo si no hay ninguna encendida, después de comparar con la tabla anterior.
 - No incluir datos de personas.
 - No editar, mover, compartir ni borrar archivos de Drive. Si el documento no se puede crear, decirlo en el resumen; lo hecho en TikTok no se deshace.

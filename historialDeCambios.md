@@ -11,6 +11,23 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-28 13:05 — TikTok: la revisión detecta la cuenta parada y no pierde su tabla
+
+Cinco correcciones aprobadas por la persona usuaria, después de comparar los documentos del 26 al 28/12 con los datos de TikTok. Meta no cambia.
+
+### Modificado
+- `reglas/aprobacion-y-gasto.md` (sección TikTok) y skill `tiktok-revisar-costos`:
+  - **Campaña activa** = encendida (`ENABLE`), gaste o no. Antes solo se pedían `ACTIVE` y `PARTIAL_DELIVERY`: el 27/12, con la cuenta parada, los documentos decían "sin campañas activas" con 20 encendidas.
+  - **Cuenta sin entrega:** aviso en el título del documento cuando la cuenta gasta menos de S/1 entre la hora actual y la anterior. Simulado con el gasto por hora del 22 al 28/12: habría avisado de las tres paradas (23, 24 y 26/12) y ninguna vez por error.
+  - **Saldo:** solo se mira y se menciona si la cuenta está sin entrega. El 28/12 los documentos decían "ninguna campaña puede gastar hasta recargar" y la cuenta ya gastaba con el saldo en 0.
+  - **Tabla `ESTADO FORMULARIOS`:** una fila por campaña encendida, siempre. Una fila sale solo si TikTok confirma `DISABLE` o borrada, y si falta se recupera de documentos anteriores. El 27/12 se vació y `Stpol-TikTok-20261222-general-04` volvió de `CRECIMIENTO` a `PRUEBA`.
+- Skills `tiktok-crear-campana` y `tiktok-reemplazar-campana`: la hora de inicio se saca con `date -u` y se comprueba después de crear. El 26/12, los cuatro reemplazos de las 15:28 quedaron programados para las 23:31, 8 horas tarde.
+- `paraElUsuario.md`: qué hacer si aparece `CUENTA SIN ENTREGA`.
+- Skill `cambios-proyecto`: fila nueva en la tabla de conceptos.
+
+### Pendiente
+- Decidir si el gasto mínimo para juzgar el costo en TikTok baja de S/20 a S/10: con S/20 de presupuesto, una campaña cara puede seguir encendida varios días sin llegar a juzgarse.
+
 ## 2026-12-28 10:55 — TikTok: más campañas por grupo
 
 ### Modificado

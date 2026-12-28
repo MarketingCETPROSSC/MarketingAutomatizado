@@ -37,6 +37,7 @@ Igual que el paso 1 de `reemplazar-campana`, pero en la subcarpeta `TikTok / Rev
 
 ## 4. Crear y activar
 - Seguir `tiktok-crear-campana` pasos 7 a 12, con el nombre `Marca-TikTok-AAAAMMDD-grupo-NN` (siguiente `NN` del día) y el presupuesto inicial del estándar de TikTok.
+- **Hora de inicio:** comprobarla en cada reemplazo como dice el paso 9 de `tiktok-crear-campana`. El 2026-12-26, cuatro reemplazos quedaron programados 8 horas tarde y no gastaron en ese tiempo.
 - Activar solo si la campaña, el grupo y el anuncio quedaron sin errores. Si algo falla, queda en `DISABLE` y se informa.
 - La campaña nueva empieza en fase `PRUEBA`.
 - No reactivar ni cambiar la campaña pausada.
@@ -49,7 +50,7 @@ Un documento por reemplazo, con `create_file` en `TikTok / Revisión de costos` 
 - `Reemplazo TikTok AAAA-MM-DD HH:MM - <id pausada> - NO CREADO - GRUPO COMPLETO` (el grupo ya tiene su número de campañas; no se reintenta);
 - `Reemplazo TikTok AAAA-MM-DD HH:MM - <id pausada> - NO CREADO` (otro motivo; no se reintenta).
 
-Contenido: la campaña pausada; la nueva con id, piezas y cuántas veces se había usado cada una, y si los textos son los de la configuración o nuevos; los textos completos si son nuevos; o el motivo por el que no se creó. Sin pendientes, no se crea documento. No editar, mover, compartir ni borrar archivos de Drive.
+Contenido: la campaña pausada; la nueva con id, hora de inicio en Lima (con `INICIO TARDE` si pasó), piezas y cuántas veces se había usado cada una, y si los textos son los de la configuración o nuevos; los textos completos si son nuevos; o el motivo por el que no se creó. Sin pendientes, no se crea documento. No editar, mover, compartir ni borrar archivos de Drive.
 
 ## 6. Informar
 Resumen breve en español: campañas creadas con sus IDs, las que no se crearon y por qué, y errores.
