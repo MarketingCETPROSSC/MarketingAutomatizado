@@ -11,6 +11,12 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-28 10:55 — TikTok: más campañas por grupo
+
+### Modificado
+- `reglas/aprobacion-y-gasto.md` (sección TikTok, "Campañas por grupo") y `paraElUsuario.md`: 10 campañas en Stpol `general`, Stpol `presencial`, SantaFe `titulacion` y SantaFe `certificacion`; 3 en Stpol `convalidacion` y SantaFe `convalidacion`; 2 en Cintdel `general` y los demás (antes 4 y 2). Total: Stpol 23, SantaFe 23, Cintdel 2.
+- Motivo: la persona usuaria quiere completar cada grupo hasta ese número. La tarea de reemplazo solo repone campañas pausadas hasta el número del grupo; completar los grupos se hace con `tiktok-crear-campana`, a pedido.
+
 ## 2026-12-24 13:23 — TikTok: techo de S/45 por campaña
 
 **Nuevo** (decisión de la persona usuaria; Meta no cambia)
