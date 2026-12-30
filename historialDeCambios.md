@@ -25,7 +25,7 @@ Pedido de la persona usuaria: las tareas editan un documento en vez de crear uno
 - `CLAUDE.md`, `paraElUsuario.md` y skill `cambios-proyecto`: carpeta `Revisión por día` y su explicación.
 
 ### Pendiente
-- Conectar Google Docs con la cuenta `mktstpol` y probar una edición real: el 2026-12-30 Google la rechazó por falta de permiso.
+- Hecho el 2026-12-30 a las 09:15: Google Docs conectado con `mktstpol` y edición real probada en un documento de prueba (dos revisiones y un reemplazo, sin errores).
 - Revisar en claude.ai/code/routines que las ocho tareas de TikTok tengan el conector Google Docs y que su texto no prohíba editar.
 
 ## 2026-12-28 13:05 — TikTok: la revisión detecta la cuenta parada y no pierde su tabla
