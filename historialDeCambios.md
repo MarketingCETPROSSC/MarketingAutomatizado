@@ -11,6 +11,23 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-30 09:11 — TikTok: un solo documento por día
+
+Pedido de la persona usuaria: las tareas editan un documento en vez de crear uno en cada ejecución. Meta no cambia.
+
+### Nuevo
+- `reglas/documento-del-dia-tiktok.md`: qué documento se edita, qué contiene, cómo se lee, se escribe y se comprueba, y qué hacer si no se puede editar (documento suelto, como antes).
+- `.claude/skills/tiktok-revisar-costos/documento_del_dia.py`: prepara la edición y se detiene si falta la fila de una campaña.
+
+### Modificado
+- `reglas/aprobacion-y-gasto.md`: excepción a "solo crear", únicamente para ese documento.
+- Skills `tiktok-revisar-costos`, `tiktok-reemplazar-campana` y `tiktok-crear-campana`: leen y escriben el documento del día, y siguen leyendo los sueltos anteriores.
+- `CLAUDE.md`, `paraElUsuario.md` y skill `cambios-proyecto`: carpeta `Revisión por día` y su explicación.
+
+### Pendiente
+- Conectar Google Docs con la cuenta `mktstpol` y probar una edición real: el 2026-12-30 Google la rechazó por falta de permiso.
+- Revisar en claude.ai/code/routines que las ocho tareas de TikTok tengan el conector Google Docs y que su texto no prohíba editar.
+
 ## 2026-12-28 13:05 — TikTok: la revisión detecta la cuenta parada y no pierde su tabla
 
 Cinco correcciones aprobadas por la persona usuaria, después de comparar los documentos del 26 al 28/12 con los datos de TikTok. Meta no cambia.
