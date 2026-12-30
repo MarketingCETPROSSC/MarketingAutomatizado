@@ -11,6 +11,21 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-30 09:56 — TikTok: un solo documento por día
+
+Pedido de la persona usuaria: menos documentos y solo lo importante. Meta no cambia.
+
+### Nuevo
+- `.claude/skills/tiktok-revisar-costos/documento-del-dia.md`: partes del documento `Revisión TikTok AAAA-MM-DD`, qué se escribe y cómo se edita con Google Docs.
+- `.claude/skills/tiktok-revisar-costos/leer_documento.py`: lector que da los índices, los conteos, el estado y los reemplazos pendientes.
+
+### Modificado
+- Skills `tiktok-revisar-costos` y `tiktok-reemplazar-campana`: escriben en el documento del día. Si no pueden editar, crean un documento suelto.
+- Estado de una campaña del sistema que falta en la tabla: con S/20 o menos es `PRUEBA`, aunque tenga más de un día. Motivo: el 2026-12-30 se borraron los documentos anteriores y el estado se dedujo del presupuesto en TikTok.
+- `reglas/aprobacion-y-gasto.md`: excepción para editar solo ese documento. `CLAUDE.md`, `paraElUsuario.md`, `tiktok-crear-campana` y `cambios-proyecto`: mismas referencias.
+- Tareas de revisión y reemplazo de TikTok: se crean de nuevo, con Google Docs y Sonnet 5.6; las anteriores se detienen.
+- `CLAUDE.md`: nuevo ID de `TikTok / Revisión de costos` (la carpeta anterior se borró y la persona usuaria creó otra).
+
 ## 2026-12-28 13:05 — TikTok: la revisión detecta la cuenta parada y no pierde su tabla
 
 Cinco correcciones aprobadas por la persona usuaria, después de comparar los documentos del 26 al 28/12 con los datos de TikTok. Meta no cambia.

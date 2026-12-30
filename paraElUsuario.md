@@ -71,7 +71,7 @@ MARKETING DIGITAL/
 ├── Stpol/     → general, presencial, convalidacion
 ├── SantaFe/   → titulacion, certificacion, convalidacion
 ├── Cintdel/   → general
-└── Registro de tareas/          → un documento por cada ejecución, en la subcarpeta de su tarea
+└── Registro de tareas/          → un documento por cada ejecución, en la subcarpeta de su tarea (TikTok: uno por día)
     ├── Facebook/                → todo lo de Meta (desde el 2026-12-21)
     │   ├── Revisión de costos/  → a los :00 y :30: "Revisión AAAA-MM-DD HH:MM - N pausadas - M cambios"; a los :10 y :40: "Reemplazo …", solo si hubo algo que reemplazar ("FLAYER REPETIDO" si repitió flyers; "NO CREADO - ESPERA PIEZA" si no hay flyers que se puedan usar)
     │   ├── Reporte diario/      → cada día, 23:30: gasto, resultados y cambios de presupuesto
@@ -82,7 +82,7 @@ MARKETING DIGITAL/
     │   ├── Comparación con el sector/ → lunes: nuestros costos frente a anunciantes parecidos
     │   └── Recomendaciones de Meta/ → lunes: lo que sugiere Meta (no se aplica solo)
     ├── TikTok/                  → todo lo de TikTok (desde el 2026-12-21)
-    │   ├── Revisión de costos/  → cada 45 minutos: "Revisión TikTok …"; 11 minutos después: "Reemplazo TikTok …", solo si hubo algo que reemplazar
+    │   ├── Revisión de costos/  → un documento por día, "Revisión TikTok AAAA-MM-DD": arriba el resumen, un título por revisión (cada 45 minutos) con sus pausas y reemplazos, y al final el estado de las campañas
     │   └── Conexión TikTok/     → cada día, 08:05: "Conexión TikTok OK …" o "RECONECTAR TIKTOK …"
     └── Reporte-Area/            → se queda aquí: una vez al día, "Reporte general …" (solo para ti); el día 1, "Cierre general AAAA-MM"
         ├── Deysi/               → "Reporte Deysi …"; el día 1, "Cierre Deysi AAAA-MM"
@@ -139,8 +139,8 @@ Cada configuración solo guarda su oferta, título, texto y lo que la diferencia
 - Cuenta de TikTok Ads `7413823208966864912`, con el conector oficial `TikTok for Business`. Todo se anuncia desde la cuenta `@instituto_stpol`, para las tres marcas.
 - Solo formularios. Mismas reglas, límites, topes y reemplazos que en Meta, pero con tareas propias y documentos en `Registro de tareas / TikTok`. Lo de una plataforma no se mezcla con la otra.
 - Solo en TikTok (desde el 2026-12-24): los S/10 sin ningún formulario se cuentan también desde que se creó la campaña, no solo en el día. Si gastó S/5 ayer y S/5 hoy sin resultados, se pausa y se reemplaza.
-- Solo en TikTok (desde el 2026-12-24): una campaña buena sube de S/20 a S/45 al día si, desde que se creó, gastó S/10 o más, tiene 5 formularios o más y su costo está dentro del límite de su marca; y si hoy ya gastó S/5 o más y su costo de hoy también está dentro del límite. Si con S/45 gasta S/20 en el día y su costo queda entre el límite y el corte, ese día baja a lo gastado + S/10 para seguir trabajando, y al día siguiente vuelve a S/20. Si pasa del corte, se pausa. S/45 es el techo: la tarea nunca sube una campaña por encima de eso (TikTok puede gastar hasta S/56 algún día). Si una va muy bien, el documento de la revisión lo marca con `TECHO` y tú decides si le das más.
-- Si la cuenta de TikTok deja de gastar (desde el 2026-12-28), el documento de la revisión lleva `CUENTA SIN ENTREGA` en el título. Entra a TikTok Ads Manager y revisa el método de pago, el saldo y los avisos. La revisión sigue mirando todas las campañas encendidas, aunque no gasten. Que el saldo marque 0 no siempre es un problema: la cuenta ha gastado con el saldo en 0.
+- Solo en TikTok (desde el 2026-12-24): una campaña buena sube de S/20 a S/45 al día si, desde que se creó, gastó S/10 o más, tiene 5 formularios o más y su costo está dentro del límite de su marca; y si hoy ya gastó S/5 o más y su costo de hoy también está dentro del límite. Si con S/45 gasta S/20 en el día y su costo queda entre el límite y el corte, ese día baja a lo gastado + S/10 para seguir trabajando, y al día siguiente vuelve a S/20. Si pasa del corte, se pausa. S/45 es el techo: la tarea nunca sube una campaña por encima de eso (TikTok puede gastar hasta S/56 algún día). Si una va muy bien, se ve en la tabla de estado del documento del día y tú decides si le das más.
+- Si la cuenta de TikTok deja de gastar (desde el 2026-12-28), el documento del día lo dice en el resumen y en el título de la revisión: `CUENTA SIN ENTREGA`. Entra a TikTok Ads Manager y revisa el método de pago, el saldo y los avisos. La revisión sigue mirando todas las campañas encendidas, aunque no gasten. Que el saldo marque 0 no siempre es un problema: la cuenta ha gastado con el saldo en 0.
 - Usa las mismas configuraciones de formulario y las mismas piezas de Drive. Cada configuración tiene una sección **TikTok** con textos cortos (hasta 100 caracteres, sin emojis ni número: el número ya va en el flyer).
 - Campañas por grupo (desde el 2026-12-28): 10 en Stpol general, Stpol presencial, SantaFe titulación y SantaFe certificación; 3 en Stpol convalidación y SantaFe convalidación; 2 en Cintdel general y los demás. En total, Stpol 23, SantaFe 23 y Cintdel 2. Si un grupo tiene de más, no se apagan: las que se pausen no se reemplazan hasta quedar en su número.
 - Cada campaña nueva lleva 3 anuncios (desde el 2026-12-24): 2 videos y 1 carrusel de 2 flyers, con música que recomienda TikTok. Si no hay videos, son carruseles; si no hay flyers que sirvan, son videos. Si las piezas no alcanzan, se repiten entre campañas. Los reemplazos también usan los videos de la carpeta, sin que lo pidas.
@@ -150,7 +150,8 @@ Cada configuración solo guarda su oferta, título, texto y lo que la diferencia
 - Decidido el 2026-12-21: anuncios solo en TikTok (sin Pangle), sin creatividades hechas por IA, con mejora de calidad y tamaño de imagen, sin traducción ni doblaje, con comentarios, y botones "Registrarse" y "Más información".
 - Primera campaña: `Stpol-TikTok-20261221-general-01` (2026-12-21). Los siete grupos ya tienen su formulario de TikTok (los de `convalidacion`, desde el 2026-12-24).
 - La música del carrusel sale de la biblioteca comercial de TikTok, con licencia para anuncios dentro de TikTok. Nunca se sube música propia.
-- Las tareas de TikTok corren en la nube desde el 2026-12-21 y leen GitHub: cada cambio del repositorio debe subirse a GitHub antes de que las tareas lo usen. Son nueve: cuatro de revisión de costos y cuatro de reemplazo, que juntas corren cada 45 minutos (con Sonnet), y la verificación de conexión a las 8:05 (con Haiku). Se ven y se pausan en claude.ai/code/routines.
+- Las tareas de TikTok corren en la nube desde el 2026-12-21 y leen GitHub: cada cambio del repositorio debe subirse a GitHub antes de que las tareas lo usen. Son nueve: cuatro de revisión de costos y cuatro de reemplazo, que juntas corren cada 45 minutos (con Sonnet 5.6), y la verificación de conexión a las 8:05 (con Haiku). Se ven y se pausan en claude.ai/code/routines.
+- **No borres el documento del día ni el de ayer** de `TikTok / Revisión de costos`: las tareas leen ahí en qué fase está cada campaña y qué reemplazos faltan. Los más antiguos (de más de 7 días) sí se pueden borrar.
 
 ## Cómo agregar un grupo nuevo a cualquier marca
 
