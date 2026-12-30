@@ -83,7 +83,7 @@ MARKETING DIGITAL/
     │   └── Recomendaciones de Meta/ → lunes: lo que sugiere Meta (no se aplica solo)
     ├── TikTok/                  → todo lo de TikTok (desde el 2026-12-21)
     │   ├── Revisión de costos/  → documentos sueltos anteriores y de respaldo
-    │   │   └── Revisión por día/ → un documento por día, "TikTok AAAA-MM-DD", que las tareas van editando
+    │   ├── Revisión por día/    → un documento por día, "TikTok AAAA-MM-DD", que las tareas van editando
     │   └── Conexión TikTok/     → cada día, 08:05: "Conexión TikTok OK …" o "RECONECTAR TIKTOK …"
     └── Reporte-Area/            → se queda aquí: una vez al día, "Reporte general …" (solo para ti); el día 1, "Cierre general AAAA-MM"
         ├── Deysi/               → "Reporte Deysi …"; el día 1, "Cierre Deysi AAAA-MM"

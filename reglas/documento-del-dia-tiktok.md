@@ -5,7 +5,7 @@ Las tareas de revisión y de reemplazo de TikTok no crean un documento en cada e
 Este documento también es la memoria de las tareas: guarda el estado de cada campaña y los reemplazos pendientes. Por eso se edita solo como dice esta página.
 
 ## Cuál es
-- Carpeta: `TikTok / Revisión de costos / Revisión por día` (ID en `CLAUDE.md`).
+- Carpeta: `TikTok / Revisión por día` (ID en `CLAUDE.md`).
 - Título exacto: `TikTok AAAA-MM-DD`, con la fecha de Lima. Si hay dos con el mismo título, usar siempre el más antiguo.
 - Tiene la línea `DATOS PARA LAS TAREAS (no editar)`. Los que no la tienen son resúmenes para la persona usuaria (del 21 al 30/12): no se leen ni se editan.
 
