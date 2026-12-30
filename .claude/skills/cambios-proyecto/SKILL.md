@@ -57,6 +57,7 @@ Conceptos que se repiten en varios archivos y deben cambiar juntos:
 | Reconocer la marca en nombres de Meta | Skill `revisar-costos` | Nombres de campaña de la skill `crear-campana` |
 | Número de una regla de revisión | `reglas/revision-antes-de-publicar.md` (textos) y `reglas/revision-completa-de-piezas.md` (todas); mismos números en las dos | Configuraciones y estándares que la citan ("regla 9") |
 | Estructura de la ficha | `plantillas/ficha-marca.md` | Las tres fichas (mismas secciones, mismo orden) |
+| Documento del día de TikTok | `reglas/documento-del-dia-tiktok.md` y `documento_del_dia.py` (skill `tiktok-revisar-costos`) | Skills `tiktok-revisar-costos`, `tiktok-reemplazar-campana` y `tiktok-crear-campana`, `reglas/aprobacion-y-gasto.md`, `CLAUDE.md`, `paraElUsuario.md` |
 | Cuenta de TikTok, conector e identidad | `CLAUDE.md` (cuenta) y `config/estandar-tiktok-formulario.md` (identidad, botón) | Skills `tiktok-*`, `reglas/aprobacion-y-gasto.md` (sección TikTok), `paraElUsuario.md` |
 | Textos y segmentación de TikTok | Sección **TikTok** de cada configuración de formulario | `config/indice.md` (tabla TikTok), `plantillas/config-campana.md`, `plantillas/textos-anuncio.md` |
 | Formularios de TikTok | Ficha, sección 4, "Formularios de TikTok" | Skills `tiktok-crear-campana` y `tiktok-reemplazar-campana`, `plantillas/ficha-marca.md` |

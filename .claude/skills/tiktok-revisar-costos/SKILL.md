@@ -1,6 +1,6 @@
 ---
 name: tiktok-revisar-costos
-description: Revisa en TikTok Ads el costo por formulario del día (y el cierre de ayer) de todas las campañas de formulario activas de la cuenta de TikTok y sube, baja o pausa su presupuesto según el presupuesto automático de `reglas/aprobacion-y-gasto.md` (sección TikTok). Deja un documento en Drive en cada revisión. La ejecutan tareas programadas propias de TikTok, cada 45 minutos; usar también cuando se pida revisar costos de TikTok. Para Meta se usa `revisar-costos`.
+description: Revisa en TikTok Ads el costo por formulario del día (y el cierre de ayer) de todas las campañas de formulario activas de la cuenta de TikTok y sube, baja o pausa su presupuesto según el presupuesto automático de `reglas/aprobacion-y-gasto.md` (sección TikTok). Anota cada revisión en un solo documento de Drive por día. La ejecutan tareas programadas propias de TikTok, cada 45 minutos; usar también cuando se pida revisar costos de TikTok. Para Meta se usa `revisar-costos`.
 ---
 
 # Revisar costos en TikTok
@@ -46,12 +46,12 @@ Igual que el paso 4 de la skill `revisar-costos` (cierre del día anterior, esta
 - **Bajada desde S/45, en dos pasos** (regla, sección TikTok):
   - **Paso 1, el mismo día:** si `subida_hecha` es `sí`, el presupuesto es S/45, gastó S/20 o más hoy y su costo de hoy es malo: presupuesto = gastado hoy + S/10 (máximo S/45), `CRECIMIENTO`, `escalon` = 0 y `subida_hecha` = `bajada AAAA-MM-DD` con la fecha de hoy, sin pedir S/10 nuevos y sin escalera ni piso. Anotar `BAJADA PASO 1 | id | nombre | antes → nuevo | gasto, formularios y costo de hoy | límite`. Con la fecha de hoy en esa columna, ese día no se sube ni se baja más y no se cuenta como mala; solo se aplican los topes y la pausa por sobre corte. Copiar el valor en las revisiones siguientes.
   - **Paso 2, el día siguiente:** si `subida_hecha` es `bajada` con una fecha anterior a hoy, antes de evaluar hoy: presupuesto a S/20, `PRUEBA`, `base` = 20, `escalon` = 0 y `subida_hecha` = `no`. No hacer la primera subida en esa misma revisión. Anotar `BAJADA PASO 2 | id | nombre | antes → 20`. Si TikTok rechaza el monto, anotar `PRESUPUESTO NO APLICADO`, dejar la columna como estaba y reintentar en la revisión siguiente.
-- **Estado anterior:** el documento de revisión más reciente en la subcarpeta `TikTok / Revisión de costos` (ID en `CLAUDE.md`), título que empieza con `Revisión TikTok ` o `RECONECTAR TIKTOK - Revisión`; no los de `Reemplazo`. Misma tabla `ESTADO FORMULARIOS` y mismas columnas. Una campaña que no está en la tabla: con más de un día desde `create_time` es `CRECIMIENTO` con escalón 0; si no, `PRUEBA`.
+- **Estado anterior:** el más reciente, buscado como dice `reglas/documento-del-dia-tiktok.md` ("Leer"). El cierre del día anterior ya está hecho si el documento del día de hoy, o un documento suelto de hoy, tiene `CIERRE DEL DÍA ANTERIOR: <fecha de ayer>`. Misma tabla `ESTADO FORMULARIOS` y mismas columnas. Una campaña que no está en la tabla: con más de un día desde `create_time` es `CRECIMIENTO` con escalón 0; si no, `PRUEBA`.
   - **La tabla nunca se pierde:**
-    - Leer siempre el estado anterior antes de escribir el documento nuevo.
+    - Leer siempre el estado anterior antes de escribir en el documento del día.
     - Escribir una fila por cada campaña activa, cada una en su línea y con todas sus columnas, aunque sean 48 y ninguna haya gastado. Nunca dejarla vacía, agrupar varias en una línea ni escribir "ver el documento anterior".
     - Una fila sale de la tabla solo cuando TikTok confirma que la campaña está en `DISABLE` o borrada. Que no haya venido en la consulta no basta.
-    - Si la tabla más reciente está vacía, agrupada o incompleta, buscar las filas que faltan en los documentos anteriores, del más reciente al más antiguo (hasta 15), y anotar `TABLA RECUPERADA | título del documento usado`. Lo que no aparezca sigue la regla de "no está en la tabla".
+    - Si la tabla más reciente está vacía, agrupada o incompleta, buscar las filas que faltan en los documentos de los días anteriores y en los sueltos, del más reciente al más antiguo (hasta 15), y anotar `TABLA RECUPERADA | título del documento usado`. Lo que no aparezca sigue la regla de "no está en la tabla".
   - **Si falta en la tabla y ya había subido:** en una campaña del sistema (`Marca-TikTok-AAAAMMDD-grupo-NN`, que siempre empieza en S/20), deducir el estado por su presupuesto actual. Con S/45: `CRECIMIENTO`, `subida_hecha` = `sí`, `base` = 45, `escalon` = 0. Con más de S/20 y menos de S/45, estaba en la bajada: si hoy gastó menos de S/20, aplicar ahora el paso 2; si gastó S/20 o más, `subida_hecha` = `bajada AAAA-MM-DD` con la fecha de hoy, para que el paso 2 se haga mañana. Anotar `ESTADO RECUPERADO | id | nombre | presupuesto | estado`. No vale para las campañas del equipo, que pueden empezar con otro presupuesto.
 - **Techo de S/45 por campaña** (regla, sección TikTok): antes de aplicar cualquier aumento (+S/25, +S/50, piso o día nuevo), recortar el monto a S/45. Si el presupuesto actual ya es S/45 o más, no aumentarlo. Las bajadas, los topes y las pausas no cambian. Si una campaña buena no sube por el techo (gastó S/20 o más hoy y ya tiene S/45 o más), dejar su presupuesto igual, `escalon` = 0, y anotar `TECHO | id | nombre | presupuesto | gasto, formularios y costo de hoy`, sin contarlo como cambio: así la persona usuaria ve a cuáles podría darles más. Nunca pasar de S/45 aunque un documento anterior lo pida.
 - **Mínimo de TikTok:** si un presupuesto calculado queda por debajo del mínimo diario que acepta TikTok, usar el mínimo e informarlo. Si TikTok rechaza un monto por mínimo, leer el mínimo del mensaje de error y usarlo.
@@ -71,17 +71,15 @@ Si la cuenta está sin entrega, el resumen empieza por eso. Resumen breve: fecha
 No modificar el repositorio.
 
 ## 6. Dejar registro en Drive
-En **cada** revisión, aunque no se haya cambiado nada o los datos hayan fallado:
-- Crear un documento nuevo con `create_file` en la subcarpeta `TikTok / Revisión de costos` (ID en `CLAUDE.md`), con `contentMimeType: text/plain`.
-- **Título:** `Revisión TikTok AAAA-MM-DD HH:MM - N pausadas - M cambios`, con la hora de Lima.
-- **Si la cuenta está sin entrega** (paso 1):
-  - título `Revisión TikTok AAAA-MM-DD HH:MM - CUENTA SIN ENTREGA - N pausadas - M cambios`;
-  - segunda línea del documento: `CUENTA SIN ENTREGA | campañas encendidas | gasto de la hora actual y la anterior | estado y saldo de la cuenta`, y debajo: "Revisar en TikTok Ads Manager el método de pago, el saldo y los avisos de la cuenta.";
-  - no afirmar la causa ni decir que hay que recargar: solo se sabe que no está gastando.
-- **Si falla la conexión con TikTok** (el conector no está, pide volver a conectarse, o da error de autorización o permisos):
-  - título `RECONECTAR TIKTOK - Revisión AAAA-MM-DD HH:MM`;
-  - el contenido explica el error e indica: "Volver a conectar en Claude: Conectores → TikTok for Business → Conectar.";
-  - se copia la tabla de estado anterior sin cambios, si se pudo leer.
-- **Contenido:** igual que en `revisar-costos` (primera línea con fecha, hora, campañas encendidas y cuántas de ellas están entregando, `ACTIVE` o `PARTIAL_DELIVERY`; pausas; cambios; `REEMPLAZO PENDIENTE | id | nombre | marca | grupo si se reconoce`; `CIERRE DEL DÍA ANTERIOR: <fecha de ayer>`; "Sin cambios." si no hubo; tabla `ESTADO FORMULARIOS` completa, como dice el paso 3; y al final "Reactivar requiere aprobación."). "Sin campañas de formulario activas" se escribe solo si no hay ninguna encendida, después de comparar con la tabla anterior.
-- No incluir datos de personas.
-- No editar, mover, compartir ni borrar archivos de Drive. Si el documento no se puede crear, decirlo en el resumen; lo hecho en TikTok no se deshace.
+En **cada** revisión, aunque no se haya cambiado nada o los datos hayan fallado, editar el documento del día siguiendo `reglas/documento-del-dia-tiktok.md` (`revision`). No crear un documento por revisión.
+
+- **Sección nueva:** el programa pone el título `Revisión TikTok HH:MM · N pausadas · M cambios`, con la hora de Lima. Las pausas no se cuentan como cambios.
+- **Contenido, solo lo importante:**
+  - `pausadas`: una línea por campaña, con nombre, gasto, formularios, costo y motivo (y si fue por el cierre de ayer);
+  - `cambios`: una línea por cambio de presupuesto aplicado, con nombre, antes → nuevo y motivo;
+  - `notas`: las demás anotaciones del paso 3 y 4 (`TECHO`, `TOPE OMITIDO POR ACUMULADO`, `PRESUPUESTO NO APLICADO`, `TABLA RECUPERADA`, `ESTADO RECUPERADO`…), lo no evaluado y por qué. "Sin campañas de formulario activas" se escribe solo si no hay ninguna encendida, después de comparar con la tabla anterior.
+- **Datos:** una fila por campaña encendida (`filas`), como dice el paso 3; `pendientes` con cada campaña pausada; y `cierre_de` con la fecha de ayer si esta revisión hizo el cierre.
+- **Si la cuenta está sin entrega** (paso 1): `aviso` = `CUENTA SIN ENTREGA`; primera nota con las campañas encendidas, el gasto de la hora actual y la anterior, y el estado y saldo de la cuenta; segunda nota: "Revisar en TikTok Ads Manager el método de pago, el saldo y los avisos de la cuenta.". No afirmar la causa ni decir que hay que recargar: solo se sabe que no está gastando.
+- **Si falla la conexión con TikTok** (el conector no está, pide volver a conectarse, o da error de autorización o permisos): `aviso` = `RECONECTAR TIKTOK`; una nota con el error y otra con "Volver a conectar en Claude: Conectores → TikTok for Business → Conectar."; y las filas del estado anterior sin cambios, si se pudo leer.
+- **Respaldo:** si no se puede editar el documento del día, crear el documento suelto que indica la regla, con título `Revisión TikTok AAAA-MM-DD HH:MM - N pausadas - M cambios` (con `CUENTA SIN ENTREGA` después de la hora si aplica) o `RECONECTAR TIKTOK - Revisión AAAA-MM-DD HH:MM`, y el mismo contenido que en `revisar-costos`: pausas, cambios, `REEMPLAZO PENDIENTE | id | nombre | marca | grupo`, `CIERRE DEL DÍA ANTERIOR: <fecha de ayer>` y la tabla `ESTADO FORMULARIOS` completa.
+- No incluir datos de personas. Reactivar requiere aprobación. Si no se puede dejar ningún registro, decirlo en el resumen; lo hecho en TikTok no se deshace.

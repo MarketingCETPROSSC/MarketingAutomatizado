@@ -10,12 +10,12 @@ Es la versión TikTok de la skill `reemplazar-campana`. La regla está en `regla
 Solo la cuenta de TikTok de `CLAUDE.md`. No toca Meta.
 
 ## 1. Buscar los pendientes
-Igual que el paso 1 de `reemplazar-campana`, pero en la subcarpeta `TikTok / Revisión de costos` (ID en `CLAUDE.md`):
-- Líneas `REEMPLAZO PENDIENTE | id | nombre | marca | grupo` de los documentos `Revisión TikTok …` de las últimas 24 horas.
-- Descartar los que ya tienen un documento `Reemplazo TikTok …` con ese `id`, salvo que el más reciente sea `NO CREADO - ESPERA PIEZA` (se reintenta durante 7 días).
-- **Número del grupo:** contar las campañas encendidas (`ENABLE`) de esa marca y grupo (`smart_plus_campaign_get`). Crear reemplazos, del pendiente más antiguo al más nuevo, solo hasta llegar a su número (`reglas/aprobacion-y-gasto.md`, sección TikTok, "Campañas por grupo"). Los pendientes que sobran se cierran con un documento `NO CREADO - GRUPO COMPLETO`. Una campaña en `DISABLE` o sin anuncio no cuenta como reemplazo ya hecho.
+Igual que el paso 1 de `reemplazar-campana`, pero en el documento del día de hoy y el de ayer (`reglas/documento-del-dia-tiktok.md`) y en los documentos sueltos de `TikTok / Revisión de costos` (ID en `CLAUDE.md`):
+- Líneas `REEMPLAZO PENDIENTE | id | nombre | marca | grupo` de las últimas 24 horas (la hora va al final de la línea; en los sueltos, en el título).
+- Descartar los que ya tienen una línea `REEMPLAZO HECHO` o un documento suelto `Reemplazo TikTok …` con ese `id`, salvo que lo más reciente sea `NO CREADO - ESPERA PIEZA`: esos se reintentan durante 7 días, así que se buscan en los documentos del día y en los sueltos de los últimos 7 días.
+- **Número del grupo:** contar las campañas encendidas (`ENABLE`) de esa marca y grupo (`smart_plus_campaign_get`). Crear reemplazos, del pendiente más antiguo al más nuevo, solo hasta llegar a su número (`reglas/aprobacion-y-gasto.md`, sección TikTok, "Campañas por grupo"). Los pendientes que sobran se cierran con el resultado `NO CREADO - GRUPO COMPLETO`. Una campaña en `DISABLE` o sin anuncio no cuenta como reemplazo ya hecho.
 - Comprobar con `smart_plus_campaign_get` (`filtering.campaign_ids`) que la campaña sigue en `DISABLE`. Si está activa, no reemplazarla e informarlo.
-- Si no hay pendientes, no dejar documento: solo "Sin reemplazos pendientes" en el resumen.
+- Si no hay pendientes, no editar ni crear nada: solo "Sin reemplazos pendientes" en el resumen.
 
 ## 2. Saber marca y grupo
 - La marca viene de la línea pendiente.
@@ -28,7 +28,7 @@ Igual que el paso 1 de `reemplazar-campana`, pero en la subcarpeta `TikTok / Rev
 - Seguir `tiktok-crear-campana` pasos 1 a 5: estándar sin pendientes, configuración `ACTIVA` con sección TikTok, formulario de TikTok `ACTIVO`, y piezas de la carpeta, sin revisar su contenido. Si falta algo, no crear e informarlo.
 - **Piezas usadas por la pausada:** leer su anuncio (`smart_plus_ad_get`, `filtering.campaign_ids`) y sacar los IDs de Drive de su `creative_list` (`material_name` y `video_info.file_name`). En campañas del equipo sin IDs de Drive, se toma como que no usó ninguna pieza de la carpeta.
 - **Uso de cada pieza:** como dice `tiktok-crear-campana` ("Cómo se cuenta el uso de una pieza"), solo en TikTok.
-- **Piezas:** 3 anuncios, 2 videos y 1 carrusel de 2 flyers, completando como dice `tiktok-crear-campana`, paso 4. Dentro de cada tipo, primero las que no usó la pausada, de menos a más usadas y, si empatan, de la más reciente a la más antigua. Si no hay ninguna distinta que TikTok acepte, las mismas (**flyer repetido**, también si son videos). `NO CREADO - ESPERA PIEZA` es solo para cuando no hay ningún video ni flyer que TikTok acepte. En cada ejecución y en cada reintento se cuentan de nuevo **todos** los videos y flyers de la carpeta, no solo los nuevos: lo que diga un documento `Reemplazo TikTok` anterior solo sirve para descartar un archivo que TikTok rechazó (error 40002), nunca para descartar un video que no se intentó publicar.
+- **Piezas:** 3 anuncios, 2 videos y 1 carrusel de 2 flyers, completando como dice `tiktok-crear-campana`, paso 4. Dentro de cada tipo, primero las que no usó la pausada, de menos a más usadas y, si empatan, de la más reciente a la más antigua. Si no hay ninguna distinta que TikTok acepte, las mismas (**flyer repetido**, también si son videos). `NO CREADO - ESPERA PIEZA` es solo para cuando no hay ningún video ni flyer que TikTok acepte. En cada ejecución y en cada reintento se cuentan de nuevo **todos** los videos y flyers de la carpeta, no solo los nuevos: lo que diga un reemplazo anterior solo sirve para descartar un archivo que TikTok rechazó (error 40002), nunca para descartar un video que no se intentó publicar.
 - **Textos:**
   - Con al menos una pieza distinta, los "Textos TikTok" de la configuración.
   - Con flyer repetido, textos nuevos que digan lo mismo con otras palabras, con las reglas del estándar de TikTok (hasta 100 caracteres, sin emojis, sin número ni enlace, cierre del formulario), `plantillas/textos-anuncio.md` y `reglas/revision-antes-de-publicar.md`.
@@ -43,14 +43,20 @@ Igual que el paso 1 de `reemplazar-campana`, pero en la subcarpeta `TikTok / Rev
 - No reactivar ni cambiar la campaña pausada.
 
 ## 5. Dejar registro en Drive
-Un documento por reemplazo, con `create_file` en `TikTok / Revisión de costos` y `contentMimeType: text/plain`. Títulos:
-- `Reemplazo TikTok AAAA-MM-DD HH:MM - <id pausada> - <nombre nuevo>`;
-- `Reemplazo TikTok AAAA-MM-DD HH:MM - <id pausada> - FLAYER REPETIDO - <nombre nuevo>`;
-- `Reemplazo TikTok AAAA-MM-DD HH:MM - <id pausada> - NO CREADO - ESPERA PIEZA` (se reintenta 7 días);
-- `Reemplazo TikTok AAAA-MM-DD HH:MM - <id pausada> - NO CREADO - GRUPO COMPLETO` (el grupo ya tiene su número de campañas; no se reintenta);
-- `Reemplazo TikTok AAAA-MM-DD HH:MM - <id pausada> - NO CREADO` (otro motivo; no se reintenta).
+Editar el documento del día siguiendo `reglas/documento-del-dia-tiktok.md` (`reemplazo`), con todos los reemplazos de esta ejecución en una sola edición. No crear un documento por reemplazo. Si el pendiente viene del documento de ayer, se anota igual en el de hoy.
 
-Contenido: la campaña pausada; la nueva con id, hora de inicio en Lima (con `INICIO TARDE` si pasó), piezas y cuántas veces se había usado cada una, y si los textos son los de la configuración o nuevos; los textos completos si son nuevos; o el motivo por el que no se creó. Sin pendientes, no se crea documento. No editar, mover, compartir ni borrar archivos de Drive.
+`resultado` de cada uno:
+- `CREADO`;
+- `FLAYER REPETIDO` (creado con las mismas piezas);
+- `NO CREADO - ESPERA PIEZA` (se reintenta 7 días);
+- `NO CREADO - GRUPO COMPLETO` (el grupo ya tiene su número de campañas; no se reintenta);
+- `NO CREADO` (otro motivo; no se reintenta).
+
+En `notas`, líneas cortas: id nuevo y hora de inicio en Lima (con `INICIO TARDE` si pasó); piezas y cuántas veces se había usado cada una; piezas que TikTok rechazó, con su ID de Drive y el error; los textos completos solo si son nuevos; o el motivo por el que no se creó. Un reintento que sigue en `ESPERA PIEZA` por el mismo motivo no se vuelve a anotar ese día.
+
+**Respaldo:** si no se puede editar el documento del día, un documento suelto por reemplazo en `TikTok / Revisión de costos`, con título `Reemplazo TikTok AAAA-MM-DD HH:MM - <id pausada> - <nombre nuevo>` (con `FLAYER REPETIDO - ` antes del nombre si aplica) o `… - <id pausada> - NO CREADO…`, y el mismo contenido.
+
+Sin pendientes, no se edita ni se crea nada. No mover, compartir ni borrar archivos de Drive.
 
 ## 6. Informar
 Resumen breve en español: campañas creadas con sus IDs, las que no se crearon y por qué, y errores.
