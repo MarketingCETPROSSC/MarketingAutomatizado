@@ -11,14 +11,14 @@ Solo la cuenta de TikTok de `CLAUDE.md`. No toca Meta.
 
 ## 1. Buscar los pendientes
 Igual que el paso 1 de `reemplazar-campana`, pero en la subcarpeta `TikTok / Revisión de costos` (ID en `CLAUDE.md`):
-- Líneas `REEMPLAZO PENDIENTE | id | nombre | marca | grupo` de las últimas 24 horas: en los documentos del día de hoy y de ayer (`Revisión TikTok AAAA-MM-DD`) y, si los hay, en los documentos sueltos `Revisión TikTok AAAA-MM-DD HH:MM …`. El lector de [documento-del-dia.md](../tiktok-revisar-costos/documento-del-dia.md) da los que siguen abiertos.
-- Descartar los que ya tienen una línea `REEMPLAZO | id | …` o un documento suelto `Reemplazo TikTok …` con ese `id`, salvo que lo más reciente sea `NO CREADO - ESPERA PIEZA`: esos se reintentan durante 7 días, buscándolos en los documentos de esos días. En un reintento que sigue sin pieza no se escribe otra línea.
+- Pausas con el reemplazo `Pendiente` de las últimas 24 horas (id, nombre, marca y grupo): en los documentos del día de hoy y de ayer (`Revisión TikTok AAAA-MM-DD`) y, si los hay, en los documentos sueltos `Revisión TikTok AAAA-MM-DD HH:MM …`. El programa `documento.py leer` ([documento-del-dia.md](../tiktok-revisar-costos/documento-del-dia.md)) da los que siguen abiertos en `pendientes`.
+- Descartar los que ya tienen escrito su reemplazo o un documento suelto `Reemplazo TikTok …` con ese `id`, salvo que diga `Espera pieza` (`NO CREADO - ESPERA PIEZA`): esos se reintentan durante 7 días, buscándolos en los documentos de esos días. En un reintento que sigue sin pieza no se escribe nada más.
 - **Número del grupo:** contar las campañas encendidas (`ENABLE`) de esa marca y grupo (`smart_plus_campaign_get`). Crear reemplazos, del pendiente más antiguo al más nuevo, solo hasta llegar a su número (`reglas/aprobacion-y-gasto.md`, sección TikTok, "Campañas por grupo"). Los pendientes que sobran se cierran con el resultado `NO CREADO - GRUPO COMPLETO`. Una campaña en `DISABLE` o sin anuncio no cuenta como reemplazo ya hecho.
 - Comprobar con `smart_plus_campaign_get` (`filtering.campaign_ids`) que la campaña sigue en `DISABLE`. Si está activa, no reemplazarla e informarlo.
 - Si no hay pendientes, no escribir nada en Drive: solo "Sin reemplazos pendientes" en el resumen.
 
 ## 2. Saber marca y grupo
-- La marca viene de la línea pendiente.
+- La marca viene de la fila pendiente.
 - El grupo:
   - En campañas del sistema, la parte de grupo de `Marca-TikTok-AAAAMMDD-grupo-NN`.
   - En campañas del equipo, se busca en el nombre de la campaña y de sus grupos de anuncios un grupo de la marca `ACTIVA` en la tabla **TikTok** de `config/indice.md` (por ejemplo, "STPOL GENERAL - 01" → `general`).
@@ -43,7 +43,7 @@ Igual que el paso 1 de `reemplazar-campana`, pero en la subcarpeta `TikTok / Rev
 - No reactivar ni cambiar la campaña pausada.
 
 ## 5. Dejar registro en Drive
-Una línea `REEMPLAZO | …` por cada reemplazo, creado o no, debajo de su línea `REEMPLAZO PENDIENTE`, como dice [documento-del-dia.md](../tiktok-revisar-costos/documento-del-dia.md), sección "Reemplazos". Escribirla apenas termina cada reemplazo, antes de empezar el siguiente. Sin pendientes, no se escribe nada. Fuera de esa línea, no editar, mover, compartir ni borrar archivos de Drive.
+El resultado de cada reemplazo, creado o no, en la columna **Reemplazo** de su fila, como dice [documento-del-dia.md](../tiktok-revisar-costos/documento-del-dia.md), sección "Reemplazos". Escribirla apenas termina cada reemplazo, antes de empezar el siguiente. Sin pendientes, no se escribe nada. Fuera de esa celda, no editar, mover, compartir ni borrar archivos de Drive.
 
 ## 6. Informar
 Resumen breve en español: campañas creadas con sus IDs, las que no se crearon y por qué, y errores.

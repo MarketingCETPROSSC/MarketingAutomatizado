@@ -11,6 +11,21 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2026-12-30 10:22 — TikTok: el documento del día, en tablas
+
+Pedido de la persona usuaria: que sea agradable a la vista, en tablas y con letra más pequeña, también los datos que usan las tareas.
+
+### Nuevo
+- `.claude/skills/tiktok-revisar-costos/documento.py`: lee el documento, crea el del día y prepara cada edición ya con formato; comprueba que quedó bien.
+
+### Modificado
+- `documento-del-dia.md`: cuatro tablas (resumen, revisiones, pausas y reemplazos, campañas encendidas), datos que entrega la tarea y pasos. La tarea ya no calcula índices ni escribe a mano.
+- El estado de las campañas pasa a la tabla **Campañas encendidas**, con los formularios de hoy.
+- Skills `tiktok-revisar-costos`, `tiktok-reemplazar-campana`, `tiktok-crear-campana` y `cambios-proyecto`, `CLAUDE.md`, `paraElUsuario.md` y `reglas/aprobacion-y-gasto.md`: mismas referencias.
+
+### Eliminado
+- `leer_documento.py`: lo reemplaza `documento.py`.
+
 ## 2026-12-30 09:56 — TikTok: un solo documento por día
 
 Pedido de la persona usuaria: menos documentos y solo lo importante. Meta no cambia.

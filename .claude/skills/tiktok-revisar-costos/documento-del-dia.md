@@ -1,61 +1,65 @@
 # Documento del día (TikTok)
 
-Decisión de la persona usuaria del 2026-12-30: un solo documento por día en `TikTok / Revisión de costos` (ID en `CLAUDE.md`), corto y con un título por revisión. Lo usan las skills `tiktok-revisar-costos` y `tiktok-reemplazar-campana`.
+Decisiones de la persona usuaria del 2026-12-30: un solo documento por día en `TikTok / Revisión de costos` (ID en `CLAUDE.md`), corto, en tablas y con letra pequeña. Lo usan las skills `tiktok-revisar-costos` y `tiktok-reemplazar-campana`.
 
 Título exacto: `Revisión TikTok AAAA-MM-DD` (fecha de Lima). Es el único archivo de Drive que se puede editar, siempre con el conector **Google Docs** (`read_doc`, `update_doc`).
 
-## Partes, en este orden
+**El formato lo pone el programa `documento.py`** (en esta carpeta). La tarea solo le da los datos: nunca escribir a mano en el documento, ni calcular índices, ni cambiar letras o colores.
+
+## Partes
+| Parte | Qué tiene |
+|---|---|
+| Resumen | Revisiones, gasto, formularios, costo, pausas, cambios y reemplazos del día; debajo, si la cuenta entrega y el cierre de ayer |
+| Revisiones de hoy | Una fila por revisión (`Revisión HH:MM`), la más reciente arriba |
+| Pausas, presupuestos y reemplazos | Una fila por hecho. En las pausas, la columna **Reemplazo** dice `Pendiente` hasta que la tarea de reemplazo la completa |
+| Campañas encendidas | El **estado**: una fila por campaña. Es la tabla que las skills llaman `ESTADO FORMULARIOS` |
+
+Equivalencias con lo que dicen las skills y las tareas:
+- Línea `REEMPLAZO PENDIENTE` = fila de una pausa con `Pendiente` en la columna Reemplazo.
+- Línea `REEMPLAZO` = lo que se escribe en esa misma celda.
+- Pausas, `PRIMERA SUBIDA`, `BAJADA PASO 1`, `BAJADA PASO 2`, `PRESUPUESTO NO APLICADO`, `ESTADO RECUPERADO` y errores = `eventos` (abajo).
+
+## Datos de una revisión
+Un archivo JSON. Armarlo con un script de Python a partir de las respuestas de TikTok guardadas en archivos, no copiando números a mano.
+```json
+{"fecha": "2026-12-30", "hora": "09:20",
+ "gasto": 85.20, "formularios": 24, "encendidas": 48, "entregando": 48,
+ "sin_entrega": false,
+ "ayer": {"fecha": "2026-12-29", "gasto": 820.54, "formularios": 248},
+ "eventos": [
+  {"tipo": "PAUSA", "id": "1885…", "nombre": "SantaFe-TikTok-20261229-titulacion-04", "marca": "SantaFe", "grupo": "titulacion", "motivo": "S/7.78 con 1 formulario: sobre S/5"},
+  {"tipo": "SUBE", "id": "1885…", "nombre": "…", "marca": "Stpol", "grupo": "general", "detalle": "S/20 → S/45", "motivo": "12 formularios a S/0.90"}],
+ "estado": ["1885292362518706 | Stpol-TikTok-20261222-general-02 | CRECIMIENTO | sí | 45 | 0 | 2026-12-30 | 9.26 | 45 | 16"]}
 ```
-Revisión TikTok 2026-12-30                                        (HEADING_1)
-RESUMEN | última revisión 09:20 | 12 revisiones                   (un solo párrafo)
-Pausas 3 | Cambios de presupuesto 1 | Reemplazos creados 2
-Gasto de hoy S/85.20 | 24 formularios | S/3.55 cada uno
-Cuenta entregando
-REVISIONES                                                        (HEADING_1)
-Revisión 09:20 - 1 pausada - 0 cambios                            (HEADING_2, la más reciente arriba)
-Gasto de hoy S/85.20 | 24 formularios | S/3.55 cada uno | 48 encendidas, 48 entregando
-REEMPLAZO PENDIENTE | id | nombre | marca | grupo | S/6.10, 1 formulario | tope de S/5
-REEMPLAZO | id de la pausada | CREADO | 09:28 | nombre nuevo | id nuevo
-Revisión 08:32 - 0 pausadas - 0 cambios                           (HEADING_2)
-Gasto de hoy S/70.10 | 20 formularios | S/3.51 cada uno | 48 encendidas, 48 entregando
-ESTADO                                                            (HEADING_1)
-ESTADO FORMULARIOS | 2026-12-30 09:20 | 48 campañas               (un solo párrafo, letra 7)
-id | nombre | fase | subida_hecha | base | escalon | fecha | gasto_hoy | presupuesto
-1885292362518706 | Stpol-TikTok-20261222-general-02 | CRECIMIENTO | sí | 45 | 0 | 2026-12-30 | 9.26 | 45
-```
-- `RESUMEN` y `ESTADO FORMULARIOS` son **un párrafo cada uno**: sus líneas se separan con el carácter `\u000b`, no con `\n`. Así se reemplazan enteros.
-- `ESTADO FORMULARIOS` es siempre el último párrafo del documento.
+- `hora`: la de inicio de la revisión. `gasto` y `formularios`: los de toda la cuenta hoy. `entregando`: campañas encendidas en `ACTIVE` o `PARTIAL_DELIVERY`.
+- `ayer`: solo en la primera revisión del día (o si el documento dice `pendiente`); si no, `null`.
+- `eventos`, solo lo que pasó, con el motivo en pocas palabras. `tipo`: `PAUSA`, `SUBE`, `BAJA`, `NO APLICADO`, `ERROR` (algo falló o no se pudo evaluar) o `AVISO` (por ejemplo, `ESTADO RECUPERADO`). Una `PAUSA` siempre lleva `id`, `nombre`, `marca` y `grupo`: con eso trabaja la tarea de reemplazo. Los `TOPE OMITIDO` y `TECHO` no se anotan.
+- `estado`: una línea por campaña encendida **después** de las acciones (sin las pausadas), con 10 columnas: `id | nombre | fase | subida_hecha | base | escalon | fecha | gasto_hoy | presupuesto | formularios_hoy`. Tantas líneas como `encendidas`.
+- Si falla la conexión con TikTok: `{"fecha", "hora", "reconectar": "el error"}`, sin lo demás.
+- Sin datos de personas.
 
-## Qué se escribe en cada revisión
-Solo lo importante. Siempre: el título y la línea de gasto. Además, solo si pasó, una línea por hecho:
-- `REEMPLAZO PENDIENTE | …` por cada campaña pausada: es a la vez el registro de la pausa y su motivo;
-- `PRIMERA SUBIDA | …`, `BAJADA PASO 1 | …`, `BAJADA PASO 2 | …` o `PRESUPUESTO | id | nombre | antes → nuevo | motivo`; también `PRESUPUESTO NO APLICADO | …`;
-- `CUENTA SIN ENTREGA | encendidas | gasto de la hora actual y la anterior | estado y saldo`, y ` - CUENTA SIN ENTREGA` al final del título de la revisión;
-- `CIERRE DEL DÍA ANTERIOR: AAAA-MM-DD | gasto | formularios | costo`, solo en la primera revisión del día;
-- `ERROR | …` por lo que falló o no se pudo evaluar, y `ESTADO RECUPERADO | cuántas campañas | de dónde`.
+## Cómo escribir una revisión
+Rutas desde la raíz del repositorio; `P` = `.claude/skills/tiktok-revisar-costos/documento.py`.
 
-`N pausadas` son las pausas; `M cambios`, solo los cambios de presupuesto (las pausas no se cuentan otra vez). No escribir lo que no pasó, ni explicaciones de campañas que siguen igual, ni `TECHO` (se ve en la columna de presupuesto). Sin datos de personas.
-
-## Cómo escribir
 1. **Buscar** con Google Drive: `parentId = '<carpeta>' and title = 'Revisión TikTok AAAA-MM-DD'`. Si hay más de uno, usar el más antiguo e informarlo.
-2. **Si no existe**, crearlo con `create_file` (`contentMimeType: text/plain`) y solo el texto `Revisión TikTok AAAA-MM-DD`. Leerlo y, con `update_doc`, insertar en el índice 1 todas las partes de arriba (la última línea que quede del texto inicial se borra). El estado se copia del último documento anterior.
-3. **Leer** con `read_doc` y `_save_result_to_file: true`, y pasar el archivo a `python3 .claude/skills/tiktok-revisar-costos/leer_documento.py <archivo>`: da los índices, el conteo, la tabla de estado y los reemplazos pendientes. Si la respuesta no se guarda en un archivo, copiarla a uno con Write o tomar los índices del propio JSON.
-4. **Escribir en una sola llamada** a `update_doc`, con `writeControl.requiredRevisionId` = el `revisionId` leído y las peticiones **de abajo hacia arriba**, para que los índices no se muevan:
-   1. Estado: `deleteContentRange` de `estado.startIndex` a `estado.endIndex` y `insertText` en `estado.startIndex` con el párrafo nuevo, sin `\n` al final.
-   2. Revisión nueva: `insertText` en `insertar_revision_en` con el título, sus líneas y un `\n` al final de cada una; `updateParagraphStyle` a `NORMAL_TEXT` en todo lo insertado y después a `HEADING_2` en el título (`fields: "namedStyleType"`).
-   3. Resumen: `deleteContentRange` de `resumen.startIndex` a `resumen.endIndex` y `insertText` en `resumen.startIndex`, sin `\n` al final. Los conteos son los que dio el lector más los de esta revisión.
-5. **Comprobar:** volver a leer y pasar el lector. `errores` debe estar vacío, la revisión nueva debe ser la primera y `estado.filas` debe ser igual al número de campañas encendidas.
-6. **Si `update_doc` falla** porque el documento cambió, volver a leer y repetir, hasta 3 veces. Las acciones en TikTok nunca se repiten.
+2. **Leer** el documento del día (o, si no existe, el del día anterior) con `read_doc` y `_save_result_to_file: true`, y pasar el archivo guardado a `python3 P leer <doc.json>`: da el `estado` anterior, los reemplazos `pendientes`, los conteos y los `errores`. El JSON es muy grande: no leerlo directamente.
+3. **Si no existe el documento de hoy:** `python3 P crear <datos.json> <salida.html>` y `create_file` con `title`, `parentId` de la carpeta, `contentMimeType: text/html` y `textContent` = el contenido del archivo. Si la sesión permite pasar un texto largo por archivo, `textContent` = `sha256:<hash del archivo>:<ruta absoluta>`. Con `reconectar`, agregar a los datos el `estado` del último documento y `estado_de` con su fecha y hora.
+4. **Si ya existe:** volver a leerlo justo antes de escribir, `python3 P revision <doc.json> <datos.json>` y llamar a `update_doc` **una sola vez** con exactamente lo que imprime (`documentId`, `writeControl` y `requests`, en el mismo orden y sin quitar nada).
+5. **Comprobar:** volver a leer con `read_doc` y `python3 P comprobar <doc.json> <datos.json>`. Debe decir `"bien": true`.
+6. **Si `update_doc` falla**, nada se escribió: volver al punto 4, hasta 3 veces. Las acciones en TikTok nunca se repiten.
 
-Los índices de Google Docs cuentan unidades UTF-16: usar solo los que da el lector y, para el largo de lo insertado, la cuenta de caracteres del texto (sin emojis).
+Si el programa termina con `ERROR:`, corregir los datos que indica; no saltarse la comprobación.
 
 ## Reemplazos
-La tarea de reemplazo solo agrega una línea debajo de su `REEMPLAZO PENDIENTE`, en el documento donde está esa línea (puede ser el de ayer): `insertText` en `insertar_reemplazo_en` con la línea y un `\n`, y `updateParagraphStyle` a `NORMAL_TEXT` en lo insertado. Con varios reemplazos, de abajo hacia arriba. No toca el resumen ni el estado: la revisión siguiente actualiza el conteo.
-
-`REEMPLAZO | id de la pausada | RESULTADO | HH:MM | nombre nuevo | id nuevo | detalle`
-
-- `RESULTADO`: `CREADO`, `CREADO FLAYER REPETIDO`, `NO CREADO - ESPERA PIEZA` (se reintenta 7 días), `NO CREADO - GRUPO COMPLETO` o `NO CREADO` (estos dos no se reintentan).
+Por cada reemplazo, en el documento donde está su fila `Pendiente` (puede ser el de ayer), leerlo y usar `python3 P reemplazo <doc.json> <datos.json>`; llamar a `update_doc` con exactamente lo que imprime y volver a leer para comprobar. No toca nada más: la revisión siguiente actualiza el conteo.
+```json
+{"id": "id de la pausada", "hora": "09:28", "resultado": "CREADO", "nombre": "nombre nuevo", "id_nuevo": "id nuevo", "detalle": "opcional"}
+```
+- `resultado`: `CREADO`, `CREADO FLAYER REPETIDO`, `NO CREADO - ESPERA PIEZA` (se reintenta 7 días), `NO CREADO - GRUPO COMPLETO` o `NO CREADO` (estos dos no se reintentan).
 - `detalle`, solo si hace falta: el motivo, `INICIO TARDE` con la hora, o `rechazados:` con los ID de Drive que TikTok no aceptó.
+- `pendientes` del lector son los que siguen abiertos: los `Pendiente` y los `Espera pieza`.
 
 ## Si no se puede editar
-Si no está el conector Google Docs, la tarea tiene prohibido editar o `update_doc` falla 3 veces, crear un documento suelto con `create_file`, con el mismo contenido corto y la tabla `ESTADO FORMULARIOS` completa. Títulos: `Revisión TikTok AAAA-MM-DD HH:MM - N pausadas - M cambios` o `Reemplazo TikTok AAAA-MM-DD HH:MM - <id pausada> - <resultado o nombre nuevo>`. Así nunca se pierde el registro.
+Si no está el conector Google Docs, la tarea tiene prohibido editar o `update_doc` falla 3 veces, crear un documento suelto con `create_file` en la misma carpeta. Así nunca se pierde el registro:
+- Revisión: el mismo HTML de `crear`, con título `Revisión TikTok AAAA-MM-DD HH:MM - N pausadas - M cambios`.
+- Reemplazo: texto simple con los datos del reemplazo, con título `Reemplazo TikTok AAAA-MM-DD HH:MM - <id pausada> - <resultado o nombre nuevo>`.

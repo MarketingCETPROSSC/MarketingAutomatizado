@@ -51,7 +51,7 @@ Conceptos que se repiten en varios archivos y deben cambiar juntos:
 | Cantidad y uso de piezas | Skill `crear-campana` | `reglas/revision-antes-de-publicar.md` ("Piezas"), estándares, `paraElUsuario.md` |
 | Campañas por grupo y anuncios por campaña en TikTok | `reglas/aprobacion-y-gasto.md`, sección TikTok | `config/estandar-tiktok-formulario.md`, skills `tiktok-crear-campana` y `tiktok-reemplazar-campana`, `paraElUsuario.md` |
 | Campaña activa y cuenta sin entrega en TikTok | `reglas/aprobacion-y-gasto.md`, sección TikTok | Skill `tiktok-revisar-costos`, `paraElUsuario.md` |
-| Documento del día de TikTok (partes y líneas) | `.claude/skills/tiktok-revisar-costos/documento-del-dia.md` (y su lector `leer_documento.py`) | Skills `tiktok-revisar-costos` y `tiktok-reemplazar-campana`, `CLAUDE.md`, `paraElUsuario.md` |
+| Documento del día de TikTok (partes, datos y formato) | `.claude/skills/tiktok-revisar-costos/documento-del-dia.md` (y su programa `documento.py`) | Skills `tiktok-revisar-costos` y `tiktok-reemplazar-campana`, `CLAUDE.md`, `paraElUsuario.md` |
 | Aprobaciones y gasto | `reglas/aprobacion-y-gasto.md` | Skills, `paraElUsuario.md` |
 | Límites de costo y pausa automática | `reglas/aprobacion-y-gasto.md` | Skills `revisar-costos` y `reporte-diario`, `paraElUsuario.md` |
 | Cuenta publicitaria y conector de Meta | `CLAUDE.md`, "Dónde está cada cosa" | Skills `crear-campana`, `revisar-costos` y `reporte-diario`, `plantillas/config-campana.md`, `reglas/aprobacion-y-gasto.md` |
