@@ -153,6 +153,17 @@ Cada configuración solo guarda su oferta, título, texto y lo que la diferencia
 - Las tareas de TikTok corren en la nube desde el 2026-12-21 y leen GitHub: cada cambio del repositorio debe subirse a GitHub antes de que las tareas lo usen. Son nueve: cuatro de revisión de costos y cuatro de reemplazo, que juntas corren cada 45 minutos (con Sonnet 5.6), y la verificación de conexión a las 8:05 (con Haiku). Se ven y se pausan en claude.ai/code/routines.
 - **No borres el documento del día ni el de ayer** de `TikTok / Revisión de costos`: las tareas leen ahí en qué fase está cada campaña y qué reemplazos faltan. Los más antiguos (de más de 7 días) sí se pueden borrar.
 
+## Si cambias de cuenta de Claude
+
+Las tareas automáticas no pasan solas a otra cuenta. Todo lo necesario para volver a crearlas está en [tareas-programadas.md](tareas-programadas.md).
+
+1. En la cuenta actual, pausa las 9 tareas de TikTok (o pide: "pausa las tareas programadas de TikTok"). Con las dos cuentas encendidas se duplican reemplazos y gasto.
+2. En la cuenta nueva, conecta TikTok for Business (con acceso a la misma cuenta publicitaria), y Google Drive y Google Docs con **mktstpol@gmail.com**. Revisa que el plan aguante unas 65 ejecuciones al día.
+3. Abre una sesión con este repositorio de GitHub y escribe: **nueva cuenta de claude**.
+4. Al final, pon tú a mano el esfuerzo "medio" en cada tarea, si la pantalla lo permite.
+
+Las tareas de Facebook y de reportes están apagadas y no se crean con esa frase.
+
 ## Cómo agregar un grupo nuevo a cualquier marca
 
 1. Crear en Drive la subcarpeta dentro de la marca, en minúsculas y sin tildes.

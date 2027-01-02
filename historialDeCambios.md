@@ -11,6 +11,18 @@ Registra los cambios hechos **durante la construcción** de la estructura. No re
 
 Hora de Lima.
 
+## 2027-01-02 08:50 — Cambio de cuenta de Claude: tareas guardadas en el repositorio
+
+Pedido de la persona usuaria: que otra cuenta de Claude pueda crear las tareas y seguir la automatización al decirle "nueva cuenta de claude".
+
+### Nuevo
+- `tareas-programadas.md`: instrucciones, horarios, modelos y conectores de las 9 tareas de TikTok (copiadas de las activas), pasos del cambio de cuenta y lista de las tareas de Facebook apagadas.
+
+### Modificado
+- `CLAUDE.md`: qué hacer ante "nueva cuenta de claude" y dónde están las tareas.
+- Skill `cambios-proyecto`: las tareas y `tareas-programadas.md` cambian juntos.
+- `paraElUsuario.md`: sección "Si cambias de cuenta de Claude".
+
 ## 2026-12-30 10:22 — TikTok: el documento del día, en tablas
 
 Pedido de la persona usuaria: que sea agradable a la vista, en tablas y con letra más pequeña, también los datos que usan las tareas.

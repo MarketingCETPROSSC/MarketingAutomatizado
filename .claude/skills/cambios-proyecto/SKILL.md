@@ -16,7 +16,8 @@ Antes de proponer nada, leer en este orden:
 4. Las tres fichas de `marcas/`
 5. `plantillas/`
 6. Las skills de `.claude/skills/`
-7. `paraElUsuario.md` y las últimas entradas de `historialDeCambios.md`
+7. `tareas-programadas.md`
+8. `paraElUsuario.md` y las últimas entradas de `historialDeCambios.md`
 
 No cambiar nada en Drive ni en Meta: esta skill solo trabaja sobre el repositorio.
 
@@ -33,7 +34,7 @@ Cada cosa tiene un único lugar donde se define. Los demás archivos la usan o l
 | Ficha | `marcas/*.md` | Identidad, autorizaciones, números, asesores, formularios, cursos, carpeta, pendientes |
 | Moldes | `plantillas/` | Estructura de fichas, configuraciones y textos |
 | Procesos | `.claude/skills/` | Pasos para crear campañas, revisar costos y hacer reportes |
-| Tareas programadas | Rutinas en la nube (fuera del repositorio) | Ejecutan con lo que está en GitHub `revisar-costos` (dos tareas, a los :00 y :30), `reemplazar-campana` (dos tareas, a los :10 y :40), `verificar-conexion` (diaria) e `investigar` (5 temas, los lunes); usan los conectores Meta Ads y Google Drive. Cada una escribe en su subcarpeta de `Registro de tareas / Facebook` (`CLAUDE.md`). TikTok tiene sus propias tareas (`tiktok-revisar-costos`, `tiktok-reemplazar-campana`, `tiktok-verificar-conexion`), con el conector TikTok for Business, en `Registro de tareas / TikTok`. Las de TikTok corren en la nube desde el 2026-12-21, leyendo la rama `main` de GitHub: revisión y reemplazo con Sonnet 5.6 (reglas finas), verificación de conexión con Haiku. Las de Meta existen en la nube pero están apagadas; la persona usuaria pidió no reactivarlas ni crearlas aún (2026-12-21) |
+| Tareas programadas | Rutinas en la nube (fuera del repositorio); su copia, en `tareas-programadas.md` | Ejecutan con lo que está en GitHub `revisar-costos` (dos tareas, a los :00 y :30), `reemplazar-campana` (dos tareas, a los :10 y :40), `verificar-conexion` (diaria) e `investigar` (5 temas, los lunes); usan los conectores Meta Ads y Google Drive. Cada una escribe en su subcarpeta de `Registro de tareas / Facebook` (`CLAUDE.md`). TikTok tiene sus propias tareas (`tiktok-revisar-costos`, `tiktok-reemplazar-campana`, `tiktok-verificar-conexion`), con el conector TikTok for Business, en `Registro de tareas / TikTok`. Las de TikTok corren en la nube desde el 2026-12-21, leyendo la rama `main` de GitHub: revisión y reemplazo con Sonnet 5.6 (reglas finas), verificación de conexión con Haiku. Las de Meta existen en la nube pero están apagadas; la persona usuaria pidió no reactivarlas ni crearlas aún (2026-12-21) |
 | Guía | `paraElUsuario.md` | Explicación para personas; no define reglas |
 | Registro | `historialDeCambios.md` | Cambios de construcción, el más reciente arriba, hora de Lima |
 
@@ -41,6 +42,7 @@ Conceptos que se repiten en varios archivos y deben cambiar juntos:
 
 | Concepto | Se define en | También aparece en |
 |---|---|---|
+| Instrucciones, horarios, modelo y conectores de cada tarea | `tareas-programadas.md` | Las tareas de la nube (cambiar los dos a la vez), `CLAUDE.md`, `paraElUsuario.md` |
 | Grupo | Subcarpeta de Drive y ficha | `CLAUDE.md`, `config/indice.md`, nombres de configuración, `paraElUsuario.md` |
 | Nombres de campaña, conjunto y anuncio | Skill `crear-campana` | `CLAUDE.md`, `paraElUsuario.md`, skill `reporte-diario` |
 | Números de marca | Ficha, sección 2 | Regla 2, textos de configuraciones de formulario, `paraElUsuario.md` |

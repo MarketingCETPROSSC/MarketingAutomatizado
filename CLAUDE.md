@@ -2,6 +2,10 @@
 
 Instrucciones de trabajo para crear campañas de Meta Ads y de TikTok Ads de tres marcas: STPOL, Los Ángeles de Santa Fe y CINTDEL. Cada plataforma tiene sus propias skills y tareas: las de TikTok empiezan con `tiktok-`.
 
+## "Nueva cuenta de Claude"
+
+Si la persona usuaria dice **"nueva cuenta de claude"** (o pide pasar la automatización a otra cuenta), leer [tareas-programadas.md](tareas-programadas.md) y seguir su sección "Nueva cuenta de Claude: qué hacer". Lo primero: confirmar que las tareas de la cuenta anterior están pausadas.
+
 ## Orden de lectura
 
 1. `reglas/aprobacion-y-gasto.md`
@@ -25,6 +29,7 @@ Las configuraciones se extraen de una campaña de Meta elegida como referencia, 
 | Qué | Dónde |
 |---|---|
 | Cómo trabajar (reglas, skills, configuración) | Este repositorio |
+| Tareas programadas: instrucciones, horarios, modelos, conectores y cambio de cuenta | [tareas-programadas.md](tareas-programadas.md) |
 | Flyers y videos | Drive, MARKETING DIGITAL (`18-u2GKTVjlzRAXXgQhkqNJUcXqfxoA-z`) / `Stpol`, `SantaFe` o `Cintdel` / grupo. Las demás carpetas no se usan |
 | Control de campañas | Hoja `1BCirTZ727e4gEW5lyl9baJS5QgtEGeK3n1vwMBKP7rI` |
 | Reportes | Hojas de reporte en Drive |
